@@ -1,0 +1,56 @@
+[
+  {
+    "recipient_id": "r_dani_brother",
+    "name": "דני",
+    "label": "דני (אח)",
+    "aliases": ["דניאל"],
+    "relations": [{"value": "brother", "learned_at": "2023-03-01", "source": "user"}],
+    "birth_date": "1996-04-12",
+    "birth_year": null,
+    "birth_year_estimated": false,
+    "hebrew_calendar": false,
+    "constraints": [],
+    "unchecked_constraints": [],
+    "owns": [{"value": "אוזניות אלחוטיות", "learned_at": "2025-04-12", "source": "user"}],
+    "dislikes": [],
+    "interests": [
+      {"value": "טיולים", "learned_at": "2023-03-01", "source": "user"},
+      {"value": "קפה", "learned_at": "2025-04-12", "source": "user"}
+    ],
+    "sizes": []
+  },
+  {
+    "recipient_id": "r_dani_friend",
+    "name": "דני",
+    "label": "דני (חבר מהכיתה)",
+    "aliases": [],
+    "relations": [{"value": "friend", "learned_at": "2024-09-01", "source": "user"}],
+    "birth_date": null,
+    "birth_year": 2008,
+    "birth_year_estimated": true,
+    "hebrew_calendar": false,
+    "constraints": [{"value": "nut_allergy", "learned_at": "2024-09-01", "source": "user"}],
+    "unchecked_constraints": [],
+    "owns": [],
+    "dislikes": [],
+    "interests": [{"value": "כדורגל", "learned_at": "2024-09-01", "source": "user"}],
+    "sizes": []
+  },
+  {
+    "recipient_id": "r_yitzhak",
+    "name": "יצחק",
+    "label": "יצחק (עמית לעבודה)",
+    "aliases": ["איציק"],
+    "relations": [{"value": "colleague", "learned_at": "2022-01-10", "source": "user"}],
+    "birth_date": null,
+    "birth_year": null,
+    "birth_year_estimated": false,
+    "hebrew_calendar": false,
+    "constraints": [{"value": "kosher", "learned_at": "2022-01-10", "source": "user"}],
+    "unchecked_constraints": [],
+    "owns": [],
+    "dislikes": [{"value": "גאדג'טים", "learned_at": "2022-01-10", "source": "user"}],
+    "interests": [{"value": "ספרים", "learned_at": "2022-01-10", "source": "user"}],
+    "sizes": []
+  }
+]
