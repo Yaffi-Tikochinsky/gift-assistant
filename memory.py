@@ -6,11 +6,14 @@ key = recipient_id, value = one recipient profile document.
 
 import json
 import sqlite3
+import uuid
 from datetime import date
 from pathlib import Path
 
 from langgraph.checkpoint.sqlite import SqliteSaver
 from langgraph.store.sqlite import SqliteStore
+
+from catalog import BY_ID, CONSTRAINT_RULES
 
 DATA_DIR = Path(__file__).parent / "data"
 DEMO_RECIPIENTS = DATA_DIR / "demo_recipients.json"
@@ -81,6 +84,58 @@ def find_candidates(store, user_id, name=None, relation=None):
     if relation:
         return [p for p in profiles if current_relation(p) == relation]
     return []
+
+
+def save_closing(store, user_id, today, state, decision):
+    """Write to the Store only what the closing gate approved (decision 7). Returns what was written.
+
+    - A new recipient that the user chose not to save: nothing is stored about them (no facts, no gift).
+    - Approved facts go to the profile list of their kind; a constraint outside the vocabulary
+      goes to unchecked_constraints.
+    - A chosen card or "bought something else" becomes a gift record with status "planned".
+    """
+    written = {"recipient_id": None, "facts": [], "gift": None}
+    is_new = state["recipient_is_new"]
+    if is_new and not decision["save_recipient"]:
+        return written
+
+    recipient = dict(state["recipient"])
+    if is_new:
+        recipient["recipient_id"] = f"r_{uuid.uuid4().hex[:8]}"  # the temporary id becomes a permanent one
+        if decision["label"]:
+            recipient["label"] = decision["label"]
+    approved = [state["learned_facts"][i] for i in decision["approved_facts"]]
+    for f in approved:
+        if f["kind"] == "constraint":
+            key = "constraints" if f["value"] in CONSTRAINT_RULES else "unchecked_constraints"
+        else:
+            key = f["kind"]
+        recipient[key] = recipient[key] + [{"value": f["value"], "learned_at": f["learned_at"], "source": f["source"]}]
+    if is_new or approved:
+        store.put(recipients_ns(user_id), recipient["recipient_id"], recipient)
+        written["recipient_id"], written["facts"] = recipient["recipient_id"], approved
+
+    if decision["choice"] in ("card", "other"):
+        product = BY_ID[decision["catalog_id"]] if decision["choice"] == "card" else None
+        fields = state["fields"]
+        gift = {
+            "gift_id": f"g_{uuid.uuid4().hex[:8]}",
+            "recipient_id": recipient["recipient_id"],
+            "date": fields["event_date"]["value"],
+            "occasion": fields["occasion"]["value"],
+            "relation_at_time": current_relation(recipient),
+            "item": product["name"] if product else decision["other_item"],
+            "catalog_id": product["id"] if product else None,
+            "category": product["category"] if product else None,
+            "amount": product["price_ils"] if product else decision["other_amount"],
+            "status": "planned",
+            "reaction": {"value": "unknown", "date": None},
+            "source": "agent" if product else "user",
+            "recorded_at": today.isoformat(),
+        }
+        store.put(gifts_ns(user_id), gift["gift_id"], gift)
+        written["gift"] = gift
+    return written
 
 
 def age(profile, today):

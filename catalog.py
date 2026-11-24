@@ -37,8 +37,12 @@ def violations(product, constraint_codes, age):
     return broken
 
 
-def constraint_codes(recipient):
-    return [fact["value"] for fact in recipient["constraints"]]
+def constraint_codes(recipient, learned_facts=()):
+    """Stored constraints, plus constraints stated in this conversation (they apply right away).
+    A stated constraint outside the vocabulary cannot be checked in code; it is saved as unchecked."""
+    stored = [fact["value"] for fact in recipient["constraints"]]
+    stated = [f["value"] for f in learned_facts if f["kind"] == "constraint" and f["value"] in CONSTRAINT_RULES]
+    return stored + stated
 
 
 def filter_catalog(catalog, category=None, tags=None, max_price=None):
@@ -77,11 +81,13 @@ def search_catalog(
     config: RunnableConfig,
     recipient: Annotated[dict, InjectedState("recipient")],
     recipient_age: Annotated[int | None, InjectedState("recipient_age")],
+    learned_facts: Annotated[list, InjectedState("learned_facts")],
+    shown_ids: Annotated[list, InjectedState("shown_ids")],
     category: str | None = None,
     tags: list[str] | None = None,
     max_price: float | None = None,
 ):
-    # config, recipient and recipient_age are injected by LangChain/LangGraph and hidden
+    # config and the State values (recipient, age, stated facts, shown ids) are injected and hidden
     # from the model. The model cannot pass or drop the constraints: they come from the State.
     # The optional seed: config={"configurable": {"catalog_seed": 42}}.
 
@@ -93,8 +99,11 @@ def search_catalog(
     if unknown_tags:
         return f"Unknown tags {unknown_tags}. Valid: {TAGS}"
 
-    codes = constraint_codes(recipient)
-    allowed = [p for p in filter_catalog(CATALOG, category, tags, max_price) if not violations(p, codes, recipient_age)]
+    codes = constraint_codes(recipient, learned_facts)
+    allowed = [
+        p for p in filter_catalog(CATALOG, category, tags, max_price)
+        if not violations(p, codes, recipient_age) and p["id"] not in shown_ids  # shown: user asked for something else
+    ]
     seed = config.get("configurable", {}).get("catalog_seed")
     found = rank(allowed, tags, random.Random(seed))
     fields = ["id", "name", "description", "price_ils", "category", "tags", "age_range", "delivery_days"]

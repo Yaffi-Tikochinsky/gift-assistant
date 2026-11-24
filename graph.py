@@ -6,13 +6,18 @@ extract_mention -> resolve_recipient -> extract -> check_missing
 suggest -> (search_catalog call) tools -> suggest        [search loop]
         -> (SubmitSuggestions call) critic
 critic  -> (fewer than 3 accepted, under the limit) suggest   [critic loop]
-        -> END
+        -> present
+present -> (feedback) suggest, new round                 [feedback interrupt, no limit]
+        -> (close) closing_gate
+closing_gate -> (continue looking) present               [closing interrupt]
+             -> save -> END
 
 Only the State fields used so far are defined. The rest of the planned State
 (docs/DESIGN.md) is added in later steps, together with the nodes that write them.
 """
 
 import json
+import operator
 import uuid
 from dataclasses import dataclass, field
 from datetime import date
@@ -27,18 +32,20 @@ from langgraph.types import interrupt
 from pydantic import BaseModel, Field
 from typing_extensions import TypedDict
 
-from catalog import BY_ID, constraint_codes, search_catalog, violations
+from catalog import BY_ID, CONSTRAINT_RULES, constraint_codes, search_catalog, violations
 from critical import ABOUT_KEYS, OCCASIONS, fill_defaults, resolve_fields
-from memory import age, current_relation, find_candidates, gift_history
+from memory import age, current_relation, find_candidates, gift_history, save_closing
 
 MODEL = "gemini-3.5-flash-lite"
 MAX_SEARCHES = 3     # per round of suggest
 MAX_REVISIONS = 2    # critic rounds after the first one
 CARDS = 3
 # Safety net for LangGraph's recursion_limit (node runs per invoke), computed from the loop limits:
-# 8 steps before suggest at most (with the questions round), and per critic round up to
-# MAX_SEARCHES x (suggest + tools) + the submitting suggest + critic.
-MAX_STEPS = 8 + (MAX_REVISIONS + 1) * (2 * MAX_SEARCHES + 2)
+# 8 steps before suggest at most (with the questions round), per critic round up to
+# MAX_SEARCHES x (suggest + tools) + the submitting suggest + critic, then present.
+# (Each resume is a separate invoke with its own count, so feedback rounds do not add up.)
+MAX_STEPS = 8 + (MAX_REVISIONS + 1) * (2 * MAX_SEARCHES + 2) + 1
+FACT_KINDS = ["interests", "owns", "dislikes", "sizes", "constraint"]
 RELATIONS = ["brother", "sister", "mother", "father", "son", "daughter", "partner", "friend", "colleague", "other"]
 
 
@@ -65,9 +72,16 @@ class State(TypedDict):
     questions_asked: bool  # stop condition: at most one round of questions
     recipient_age: int | None  # computed in code by check_missing; used by search_catalog and the critic
     header: str
-    cards: list            # suggestions that passed the critic (kept across rounds)
+    cards: list            # suggestions that passed the critic (kept across critic rounds, reset on feedback)
     critic_issues: list    # why suggestions of the last round were rejected
-    revision_count: int    # critic rounds so far (limit: MAX_REVISIONS)
+    revision_count: int    # critic rounds in the current feedback round (limit: MAX_REVISIONS)
+    # operator.add as reducer: returned lists are appended (feedback rounds accumulate)
+    shown_ids: Annotated[list, operator.add]  # products already shown; search_catalog skips them
+    feedback: Annotated[list, operator.add]   # every feedback text, in order
+    round_start: int       # index in messages where the current feedback round began (search quota)
+    closing: bool          # the user asked to close (button or text); routes present -> closing_gate
+    close_from_text: bool  # closing was inferred from free text, so the gate asks to confirm
+    saved: dict            # what save wrote to the Store (for the runner and the trace)
 
 
 class RecipientMention(BaseModel):
@@ -85,16 +99,25 @@ class ClarifyAnswer(BaseModel):
     recipient_id: str | None
 
 
+class StatedFact(BaseModel):
+    kind: Literal[tuple(FACT_KINDS)] = Field(
+        description="interests (hobbies, likes), owns (already has), dislikes, sizes, constraint (allergy, kosher, vegan)"
+    )
+    value: str = Field(
+        description=f"Short, in the user's language. For kind=constraint use one of {sorted(CONSTRAINT_RULES)} "
+        "if it fits, otherwise a short text"
+    )
+
+
 class GiftRequest(BaseModel):
     """Structured output of extract. Only what the user said; nothing is inferred or computed here."""
     occasion: Literal[tuple(OCCASIONS)] | None = Field(description="The occasion, or null if not said")
     event_date: date | None = Field(description="The event date if the user gave one, or null")
     budget_max: float | None = Field(description="Maximum budget in ILS if the user gave an amount, or null")
     style: str | None = Field(description="Requested gift style (e.g. practical, experience, surprising, trendy), or null")
-    new_facts: list[str] = Field(
-        description="Facts about the recipient's tastes or life stated by the user (hobbies, what they already have, "
-        "dislikes, sizes), short, in the user's language. NOT their name or relation to the user "
-        "(e.g. 'a friend called X' is not a fact), and not the occasion, budget or style. Empty list if none."
+    new_facts: list[StatedFact] = Field(
+        description="Facts about the recipient's tastes or life stated by the user. NOT their name or relation "
+        "to the user (e.g. 'a friend called X' is not a fact), and not the occasion, budget or style. Empty list if none."
     )
     just_suggest: bool = Field(description="True if the user asked not to be asked questions (e.g. 'just suggest')")
 
@@ -218,7 +241,7 @@ def extract(state: State, runtime: Runtime[Context]):
     human = [m for m in state["messages"] if m.type == "human"]
     request = request_extractor.invoke([SystemMessage(EXTRACT_PROMPT.format(today=today.isoformat()))] + human)
     data = request.model_dump(mode="json")
-    learned = [{"value": f, "learned_at": today.isoformat(), "source": "user"} for f in data["new_facts"]]
+    learned = [{**f, "learned_at": today.isoformat(), "source": "user"} for f in data["new_facts"]]
     return {"request": data, "learned_facts": learned}
 
 
@@ -273,7 +296,8 @@ def request_text(state: State):
     lines = [f"{name}: {f['value']} (source: {f['source']})" for name, f in fields.items() if f["value"] is not None]
     if state["request"]["style"]:
         lines.append(f"style: {state['request']['style']}")
-    lines += [f"stated now: {fact['value']}" for fact in state["learned_facts"]]
+    lines += [f"stated now: {fact['kind']}: {fact['value']}" for fact in state["learned_facts"]]
+    lines += [f"user feedback on earlier suggestions: {text}" for text in state.get("feedback", [])]
     return "\n".join(lines)
 
 
@@ -292,7 +316,7 @@ MIN_FACTS = 2  # fewer stored facts than this counts as "little information" (in
 def write_header(state: State, runtime: Runtime[Context]):
     recipient = state["recipient"]
     facts = profile_facts(recipient, runtime.context.today)
-    facts += "".join(f"\nstated now: {fact['value']}" for fact in state["learned_facts"])
+    facts += "".join(f"\nstated now: {fact['kind']}: {fact['value']}" for fact in state["learned_facts"])
     # "Little information" is decided here in code, not by the model: in the first
     # live run the model called a profile with interests and past gifts "little information".
     known = sum(len(recipient[k]) for k in ABOUT_KEYS) + len(state["learned_facts"])
@@ -319,7 +343,8 @@ SUGGEST_PROMPT = (
 def suggest(state: State, runtime: Runtime[Context]):
     # Search quota, enforced in code: MAX_SEARCHES per round. When it is used up,
     # the only tool offered is SubmitSuggestions, so the model must submit.
-    searches = sum(1 for m in state["messages"] if m.type == "tool" and m.name == "search_catalog")
+    this_round = state["messages"][state.get("round_start", 0):]
+    searches = sum(1 for m in this_round if m.type == "tool" and m.name == "search_catalog")
     quota = MAX_SEARCHES * (state.get("revision_count", 0) + 1)
     model = llm_search_or_submit if searches < quota else llm_submit_only
     cards = state.get("cards", [])
@@ -392,7 +417,8 @@ def critic(state: State, runtime: Runtime[Context]):
         given = {g["catalog_id"] for g in history if g["catalog_id"]}
     event_date = fields["event_date"]["value"]
     days_left = (date.fromisoformat(event_date) - today).days if event_date else None
-    codes = constraint_codes(recipient)
+    codes = constraint_codes(recipient, state["learned_facts"])
+    shown = set(state.get("shown_ids", []))
 
     issues, candidates = [], []
     for s in proposed:
@@ -410,6 +436,8 @@ def critic(state: State, runtime: Runtime[Context]):
             issues.append({"catalog_id": s.catalog_id, "problem": f"arrives in {product['delivery_days']} days, event in {days_left}"})
         elif s.catalog_id in given:
             issues.append({"catalog_id": s.catalog_id, "problem": "exact repeat of a gift already given"})
+        elif s.catalog_id in shown:
+            issues.append({"catalog_id": s.catalog_id, "problem": "already shown in an earlier round"})
         else:
             candidates.append((s, product))
 
@@ -434,8 +462,116 @@ def critic(state: State, runtime: Runtime[Context]):
 
 def route_after_critic(state: State):
     if len(state["cards"]) >= CARDS or state["revision_count"] > MAX_REVISIONS:
-        return END
+        return "present"
     return "suggest"
+
+
+# ---------- present, feedback, closing gate, save ----------
+
+class FeedbackAnswer(BaseModel):
+    """Resume value of the 'feedback' interrupt. close=True is the close button."""
+    close: bool = False
+    text: str = ""
+
+
+class Intent(BaseModel):
+    intent: Literal["feedback", "close"] = Field(
+        description="'close' if the user is done (chose a gift, bought something else, or gives up); "
+        "'feedback' if they want different or changed suggestions"
+    )
+
+
+intent_classifier = llm.with_structured_output(Intent)
+INTENT_PROMPT = "The user saw gift suggestions and replied. Classify the reply."
+
+
+def assumptions(state: State):
+    return [{"field": k, **v} for k, v in state["fields"].items() if v["source"] != "message"]
+
+
+def present(state: State):
+    payload = {
+        "kind": "feedback", "header": state["header"], "assumptions": assumptions(state), "cards": state["cards"],
+        # Decision 6: when fewer than 3 passed, say what blocked them.
+        "blocked": state["critic_issues"] if len(state["cards"]) < CARDS else [],
+    }
+    answer = FeedbackAnswer.model_validate(interrupt(payload))
+
+    # The model call is after the interrupt: on resume it runs once, with the answer.
+    if answer.close:
+        return {"closing": True, "close_from_text": False}
+    if not answer.text.strip():
+        raise ValueError("feedback answer has neither close=True nor text")
+    intent = intent_classifier.invoke([SystemMessage(INTENT_PROMPT), ("user", answer.text)]).intent
+    if intent == "close":
+        return {"closing": True, "close_from_text": True, "messages": [HumanMessage(answer.text)]}
+
+    # Feedback: a new round. Shown products are excluded, accepted cards are cleared.
+    return {
+        "closing": False,
+        "messages": [HumanMessage(answer.text)],
+        "feedback": [answer.text],
+        "shown_ids": [c["catalog_id"] for c in state["cards"]],
+        "cards": [], "critic_issues": [], "revision_count": 0,
+        "round_start": len(state["messages"]),  # the new HumanMessage is the first of the round
+    }
+
+
+def route_after_present(state: State):
+    return "closing_gate" if state["closing"] else "suggest"
+
+
+class ClosingAnswer(BaseModel):
+    """Resume value of the 'closing' interrupt."""
+    choice: Literal["card", "other", "none", "continue"]
+    catalog_id: str | None = None      # choice == "card"
+    other_item: str | None = None      # choice == "other": what was bought instead
+    other_amount: float | None = None
+    approved_facts: list[int] = []     # indexes into payload["facts"]; only these are saved
+    save_recipient: bool = False       # new recipient only
+    label: str | None = None           # new recipient: distinguishing label
+
+
+def closing_gate(state: State):
+    recipient = state["recipient"]
+    facts = [{"index": i, "kind": f["kind"], "value": f["value"]} for i, f in enumerate(state["learned_facts"])]
+    payload = {
+        "kind": "closing",
+        # Closing inferred from text (not the button): ask to confirm before anything else.
+        "confirm": "לסגור את השיחה? אפשר גם להמשיך לחפש." if state.get("close_from_text") else None,
+        "cards": state["cards"],
+        "choices": ["card", "other", "none", "continue"],
+        "facts": facts,
+        "new_recipient": state["recipient_is_new"],
+        "suggested_label": recipient["label"] if state["recipient_is_new"] else None,
+    }
+    answer = ClosingAnswer.model_validate(interrupt(payload))
+
+    if answer.choice == "continue":
+        return {"closing": False, "close_from_text": False, "saved": {}}
+    if answer.choice == "card" and answer.catalog_id not in {c["catalog_id"] for c in state["cards"]}:
+        raise ValueError(f"chosen card {answer.catalog_id!r} is not one of the cards")
+    if answer.choice == "other" and not answer.other_item:
+        raise ValueError("choice 'other' needs other_item")
+    if any(i not in range(len(facts)) for i in answer.approved_facts):
+        raise ValueError(f"approved_facts out of range: {answer.approved_facts}")
+    return {"saved": {"pending": answer.model_dump()}}
+
+
+def route_after_gate(state: State):
+    return "save" if state["saved"].get("pending") else "present"
+
+
+def save(state: State, runtime: Runtime[Context]):
+    """The only node that writes to the Store, and only what the gate approved."""
+    decision = state["saved"]["pending"]
+    written = save_closing(runtime.store, runtime.context.user_id, runtime.context.today, state, decision)
+    return {"saved": written}
+
+
+def initial_state(text):
+    """Input for a new conversation. Keys read through InjectedState must exist from the start."""
+    return {"messages": [("user", text)], "shown_ids": [], "feedback": [], "round_start": 0}
 
 
 # ---------- graph ----------
@@ -452,6 +588,9 @@ def build_graph(checkpointer=None, store=None):
     builder.add_node("suggest", suggest)
     builder.add_node("tools", ToolNode([search_catalog]))
     builder.add_node("critic", critic)
+    builder.add_node("present", present)
+    builder.add_node("closing_gate", closing_gate)
+    builder.add_node("save", save)
     builder.add_edge(START, "extract_mention")
     builder.add_edge("extract_mention", "resolve_recipient")
     builder.add_edge("resolve_recipient", "extract")
@@ -464,5 +603,10 @@ def build_graph(checkpointer=None, store=None):
     builder.add_conditional_edges("suggest", route_after_suggest, ["tools", "critic"])
     builder.add_edge("tools", "suggest")
     # Critic loop: rejected suggestions -> suggest again (only the missing ones), up to MAX_REVISIONS.
-    builder.add_conditional_edges("critic", route_after_critic, ["suggest", END])
+    builder.add_conditional_edges("critic", route_after_critic, ["suggest", "present"])
+    # Feedback loop (no limit): feedback -> suggest, a new round; close -> closing gate.
+    builder.add_conditional_edges("present", route_after_present, ["suggest", "closing_gate"])
+    # Closing gate: "continue looking" -> present again; otherwise save what was approved.
+    builder.add_conditional_edges("closing_gate", route_after_gate, ["present", "save"])
+    builder.add_edge("save", END)
     return builder.compile(checkpointer=checkpointer, store=store)

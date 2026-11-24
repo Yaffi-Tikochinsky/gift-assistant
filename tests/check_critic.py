@@ -89,15 +89,15 @@ assert r["cards"][0]["catalog_id"] == "p004" and r["cards"][0]["warnings"] == []
 r = run(dani, searched=["p004"], budget=200, submitted=[("p004", "x")])
 assert r["cards"][0]["warnings"] == ["over budget"], "price 220 > budget 200: soft, a warning"
 
-# accepted cards are kept; only the missing ones are added; full -> END
+# accepted cards are kept; only the missing ones are added; full -> present
 kept = [{"catalog_id": "p004", "name": "", "price_ils": 0, "reason": "", "warnings": []}]
 r = run(dani, searched=["p004", "p008", "p009"], cards=kept, submitted=[("p004", "x"), ("p008", "x"), ("p009", "x")])
 assert [c["catalog_id"] for c in r["cards"]] == ["p004", "p008", "p009"]
 assert "already accepted" in problems(r)["p004"], "a re-submitted card is reported back to the model"
-assert route_after_critic(r) == END
+assert route_after_critic(r) == "present"
 
 # loop limit: after MAX_REVISIONS more rounds, stop even with fewer than 3 cards
 r = run(friend, searched=["p006"], submitted=[("p006", "x")], revision=MAX_REVISIONS)
-assert len(r["cards"]) < CARDS and route_after_critic(r) == END
+assert len(r["cards"]) < CARDS and route_after_critic(r) == "present"
 
 print("check_critic: all passed")

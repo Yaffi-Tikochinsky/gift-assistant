@@ -12,10 +12,11 @@ ids = lambda products: {p["id"] for p in products}
 NO_CONSTRAINTS = {"constraints": []}
 
 
-def search(args, recipient=NO_CONSTRAINTS, age=30, seed=None):
+def search(args, recipient=NO_CONSTRAINTS, age=30, seed=None, learned=(), shown=()):
     """Call the tool the way ToolNode does: injected State values are passed in the input."""
     config = {"configurable": {"catalog_seed": seed}} if seed is not None else {}
-    result = search_catalog.invoke({**args, "recipient": recipient, "recipient_age": age}, config=config)
+    injected = {"recipient": recipient, "recipient_age": age, "learned_facts": list(learned), "shown_ids": list(shown)}
+    result = search_catalog.invoke({**args, **injected}, config=config)
     assert isinstance(result, str), "the tool always returns text"
     return json.loads(result) if result.startswith("[") else result
 
@@ -55,6 +56,11 @@ assert "p006" in ids(search({"category": "food"}))
 assert "p006" not in ids(search({"category": "food"}, recipient=nut_allergic))
 assert "p010" not in ids(search({"category": "toys"}, age=6))
 assert search({"category": "toys"}, age=6) == [], "empty result is still JSON text, decoded to []"
+# a constraint stated in this conversation applies right away; one outside the vocabulary is not checked
+stated = [{"kind": "constraint", "value": "nut_allergy"}, {"kind": "constraint", "value": "no pink"}]
+assert "p006" not in ids(search({"category": "food"}, learned=stated))
+# products already shown are not returned again
+assert "p006" not in ids(search({"category": "food"}, shown=["p006"]))
 
 # --- ranking and seeded shuffle ---
 for seed in range(5):
