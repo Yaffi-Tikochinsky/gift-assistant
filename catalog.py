@@ -1,18 +1,44 @@
-"""The frozen gift catalog and the search_catalog tool."""
+"""The frozen gift catalog, hard-constraint rules, and the search_catalog tool."""
 
 import json
 import random
 from pathlib import Path
+from typing import Annotated
 
 from langchain_core.runnables import RunnableConfig
 from langchain_core.tools import tool
+from langgraph.prebuilt import InjectedState
 
 CATALOG_PATH = Path(__file__).parent / "data" / "catalog_sample.json"
 MAX_RESULTS = 10
 
 CATALOG = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))
+BY_ID = {p["id"]: p for p in CATALOG}
 CATEGORIES = sorted({p["category"] for p in CATALOG})
 TAGS = sorted({t for p in CATALOG for t in p["tags"]})
+
+# Closed constraint vocabulary (docs/DESIGN.md, data model decision 1): code -> "this product breaks it".
+CONSTRAINT_RULES = {
+    "nut_allergy": lambda p: "contains_nuts" in p["attributes"],
+    "dairy_free": lambda p: "contains_dairy" in p["attributes"],
+    "kosher": lambda p: p["category"] == "food" and "kosher" not in p["attributes"],
+    "vegan": lambda p: p["category"] == "food" and "vegan" not in p["attributes"],
+}
+
+
+def violations(product, constraint_codes, age):
+    """Hard constraints this product breaks (empty list = allowed). Age None: safety age is not checked."""
+    unknown = [c for c in constraint_codes if c not in CONSTRAINT_RULES]
+    if unknown:
+        raise ValueError(f"constraint codes outside the vocabulary: {unknown}")
+    broken = [c for c in constraint_codes if CONSTRAINT_RULES[c](product)]
+    if age is not None and product["min_safe_age"] > age:
+        broken.append(f"min_safe_age {product['min_safe_age']} > age {age}")
+    return broken
+
+
+def constraint_codes(recipient):
+    return [fact["value"] for fact in recipient["constraints"]]
 
 
 def filter_catalog(catalog, category=None, tags=None, max_price=None):
@@ -44,17 +70,20 @@ def rank(products, tags, rng):
         f"category: one of {CATEGORIES}. "
         f"tags: any of {TAGS} (a product matches if it has at least one; "
         "products matching more tags come first). "
-        "max_price: in ILS."
+        "max_price: in ILS. Products that break the recipient's hard constraints are never returned."
     )
 )
 def search_catalog(
     config: RunnableConfig,
+    recipient: Annotated[dict, InjectedState("recipient")],
+    recipient_age: Annotated[int | None, InjectedState("recipient_age")],
     category: str | None = None,
     tags: list[str] | None = None,
     max_price: float | None = None,
 ):
-    # `config` is injected by LangChain (hidden from the model). It carries the
-    # optional seed: config={"configurable": {"catalog_seed": 42}}.
+    # config, recipient and recipient_age are injected by LangChain/LangGraph and hidden
+    # from the model. The model cannot pass or drop the constraints: they come from the State.
+    # The optional seed: config={"configurable": {"catalog_seed": 42}}.
 
     # An unknown value is reported back to the model (visible in the trace),
     # so it can correct the call instead of silently getting zero results.
@@ -64,7 +93,11 @@ def search_catalog(
     if unknown_tags:
         return f"Unknown tags {unknown_tags}. Valid: {TAGS}"
 
+    codes = constraint_codes(recipient)
+    allowed = [p for p in filter_catalog(CATALOG, category, tags, max_price) if not violations(p, codes, recipient_age)]
     seed = config.get("configurable", {}).get("catalog_seed")
-    found = rank(filter_catalog(CATALOG, category, tags, max_price), tags, random.Random(seed))
+    found = rank(allowed, tags, random.Random(seed))
     fields = ["id", "name", "description", "price_ils", "category", "tags", "age_range", "delivery_days"]
-    return [{k: p[k] for k in fields} for p in found[:MAX_RESULTS]]
+    # Always a JSON string: a returned Python list reaches the ToolMessage as-is when it is
+    # empty ([]), so the message content would sometimes be a list and sometimes text.
+    return json.dumps([{k: p[k] for k in fields} for p in found[:MAX_RESULTS]], ensure_ascii=False)

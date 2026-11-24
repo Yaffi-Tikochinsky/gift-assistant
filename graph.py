@@ -1,33 +1,44 @@
-"""The gift agent graph (Stage A, step 5).
+"""The gift agent graph (Stage A, step 6).
 
 extract_mention -> resolve_recipient -> extract -> check_missing
     -> (missing, not asked yet) ask -> extract           [questions interrupt, one round]
-    -> write_header -> suggest <-> tools -> END
+    -> write_header -> suggest
+suggest -> (search_catalog call) tools -> suggest        [search loop]
+        -> (SubmitSuggestions call) critic
+critic  -> (fewer than 3 accepted, under the limit) suggest   [critic loop]
+        -> END
 
 Only the State fields used so far are defined. The rest of the planned State
 (docs/DESIGN.md) is added in later steps, together with the nodes that write them.
 """
 
+import json
 import uuid
 from dataclasses import dataclass, field
 from datetime import date
 from typing import Annotated, Literal
 
-from langchain_core.messages import AIMessage, AnyMessage, HumanMessage, SystemMessage
+from langchain_core.messages import AIMessage, AnyMessage, HumanMessage, SystemMessage, ToolMessage
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langgraph.graph import END, START, StateGraph, add_messages
-from langgraph.prebuilt import ToolNode, tools_condition
+from langgraph.prebuilt import ToolNode
 from langgraph.runtime import Runtime
 from langgraph.types import interrupt
 from pydantic import BaseModel, Field
 from typing_extensions import TypedDict
 
-from catalog import search_catalog
+from catalog import BY_ID, constraint_codes, search_catalog, violations
 from critical import ABOUT_KEYS, OCCASIONS, fill_defaults, resolve_fields
 from memory import age, current_relation, find_candidates, gift_history
 
 MODEL = "gemini-3.5-flash-lite"
-MAX_SEARCHES = 3
+MAX_SEARCHES = 3     # per round of suggest
+MAX_REVISIONS = 2    # critic rounds after the first one
+CARDS = 3
+# Safety net for LangGraph's recursion_limit (node runs per invoke), computed from the loop limits:
+# 8 steps before suggest at most (with the questions round), and per critic round up to
+# MAX_SEARCHES x (suggest + tools) + the submitting suggest + critic.
+MAX_STEPS = 8 + (MAX_REVISIONS + 1) * (2 * MAX_SEARCHES + 2)
 RELATIONS = ["brother", "sister", "mother", "father", "son", "daughter", "partner", "friend", "colleague", "other"]
 
 
@@ -52,7 +63,11 @@ class State(TypedDict):
     fields: dict           # critical field -> {"value", "source"}; source != "message" is shown as an assumption
     missing: list          # critical fields still missing (empty after defaults are filled)
     questions_asked: bool  # stop condition: at most one round of questions
+    recipient_age: int | None  # computed in code by check_missing; used by search_catalog and the critic
     header: str
+    cards: list            # suggestions that passed the critic (kept across rounds)
+    critic_issues: list    # why suggestions of the last round were rejected
+    revision_count: int    # critic rounds so far (limit: MAX_REVISIONS)
 
 
 class RecipientMention(BaseModel):
@@ -89,10 +104,33 @@ class QuestionsAnswer(BaseModel):
     answers: dict[str, str]
 
 
+class Suggestion(BaseModel):
+    catalog_id: str = Field(description="The product id, exactly as returned by search_catalog")
+    reason: str = Field(description="One sentence in Hebrew, based only on the request and the recipient facts")
+
+
+class SubmitSuggestions(BaseModel):
+    """Submit the gift suggestions. Use only products returned by search_catalog."""
+    suggestions: list[Suggestion]
+
+
+class ClaimCheck(BaseModel):
+    catalog_id: str
+    unsupported_claims: list[str] = Field(description="Statements about the recipient that the facts do not support")
+
+
+class FactCheck(BaseModel):
+    checks: list[ClaimCheck]
+
+
 llm = ChatGoogleGenerativeAI(model=MODEL)  # no temperature: this model ignores it
-llm_with_tools = llm.bind_tools([search_catalog])
+# tool_choice="any": every turn is a tool call, either a search or the submission.
+llm_search_or_submit = llm.bind_tools([search_catalog, SubmitSuggestions], tool_choice="any")
+# After the search quota: the only option is to submit.
+llm_submit_only = llm.bind_tools([SubmitSuggestions], tool_choice="SubmitSuggestions")
 mention_extractor = llm.with_structured_output(RecipientMention)
 request_extractor = llm.with_structured_output(GiftRequest)
+fact_checker = llm.with_structured_output(FactCheck)
 
 
 # ---------- helpers (code, no model) ----------
@@ -190,11 +228,12 @@ def check_missing(state: State, runtime: Runtime[Context]):
     recipient_gifts = [] if state["recipient_is_new"] else gift_history(store, user_id, recipient_id=recipient["recipient_id"])
     occasion_gifts = gift_history(store, user_id, occasion=request["occasion"]) if request["occasion"] else []
     values, missing = resolve_fields(request, recipient, recipient_gifts, occasion_gifts, runtime.context.today)
+    recipient_age = age(recipient, runtime.context.today)[0]
 
     # Stop condition (decision 1): at most one round of questions, none at all on "just suggest".
     if missing and (state.get("questions_asked", False) or request["just_suggest"]):
-        return {"fields": fill_defaults(values, missing), "missing": []}
-    return {"fields": values, "missing": missing}
+        return {"fields": fill_defaults(values, missing), "missing": [], "recipient_age": recipient_age}
+    return {"fields": values, "missing": missing, "recipient_age": recipient_age}
 
 
 def route_after_check(state: State):
@@ -269,24 +308,134 @@ def write_header(state: State, runtime: Runtime[Context]):
 
 SUGGEST_PROMPT = (
     "You help the user choose a gift. Search the catalog with search_catalog "
-    f"(at most {MAX_SEARCHES} searches), then suggest exactly 3 products from the "
-    "results, within the budget. For each: name, price, and one sentence of reasoning based only "
-    "on the request and the recipient facts below. Never invent facts "
-    "about the recipient. Answer in Hebrew.\n\nRequest:\n{request}\n\nRecipient facts:\n{facts}"
+    f"(at most {MAX_SEARCHES} searches), then call SubmitSuggestions with exactly {{needed}} products from the "
+    "results, within the budget. For each: the product id and one sentence of reasoning in Hebrew, based only "
+    "on the request and the recipient facts below. Never invent facts about the recipient.\n"
+    "Already accepted (do not submit again): {accepted}\n\n"
+    "Request:\n{request}\n\nRecipient facts:\n{facts}"
 )
 
 
 def suggest(state: State, runtime: Runtime[Context]):
-    # Cap on searches, enforced in code: after MAX_SEARCHES the model is called
-    # without tools, so it must answer from the results it already has.
-    # (Counts all tool results in the thread; becomes per-round once feedback is added.)
-    searches = sum(1 for m in state["messages"] if m.type == "tool")
-    model = llm_with_tools if searches < MAX_SEARCHES else llm
+    # Search quota, enforced in code: MAX_SEARCHES per round. When it is used up,
+    # the only tool offered is SubmitSuggestions, so the model must submit.
+    searches = sum(1 for m in state["messages"] if m.type == "tool" and m.name == "search_catalog")
+    quota = MAX_SEARCHES * (state.get("revision_count", 0) + 1)
+    model = llm_search_or_submit if searches < quota else llm_submit_only
+    cards = state.get("cards", [])
     prompt = SUGGEST_PROMPT.format(
-        request=request_text(state), facts=profile_facts(state["recipient"], runtime.context.today)
+        needed=CARDS - len(cards),
+        accepted=[c["catalog_id"] for c in cards] or "none",
+        request=request_text(state),
+        facts=profile_facts(state["recipient"], runtime.context.today),
     )
     response = model.invoke([SystemMessage(prompt)] + state["messages"])
     return {"messages": [response]}
+
+
+def route_after_suggest(state: State):
+    calls = state["messages"][-1].tool_calls
+    if not calls:
+        # tool_choice forces a tool call; an answer without one is a model/API failure, not a case to handle.
+        raise ValueError("suggest returned no tool call")
+    return "critic" if any(c["name"] == "SubmitSuggestions" for c in calls) else "tools"
+
+
+# ---------- critic ----------
+
+def searched_ids(messages):
+    """Ids of every product that search_catalog returned in this conversation."""
+    ids = set()
+    for m in messages:
+        # A search result is a JSON list; error replies ("Unknown category ...") are plain text.
+        if m.type == "tool" and m.name == "search_catalog" and m.content.startswith("["):
+            ids |= {p["id"] for p in json.loads(m.content)}
+    return ids
+
+
+JUDGE_PROMPT = (
+    "You check gift suggestions for invented facts about the RECIPIENT. For each suggestion, list only the "
+    "statements in its reason that state or imply something about the recipient (what they like, do, own, need, "
+    "or what kind of person they are) and that the recipient facts below do NOT support. "
+    "Describing the product itself is never a claim: e.g. 'a best-selling thriller' or 'a 1000-piece puzzle' "
+    "describes the product, while 'he loves thrillers' is a claim about the recipient. "
+    "Mentions of the occasion or the budget are fine. "
+    "Return an empty list when there is no unsupported claim about the recipient.\n\nRecipient facts:\n{facts}"
+)
+
+
+def unsupported_claims(candidates, facts):
+    """candidates: list of (Suggestion, product). Returns catalog_id -> list of unsupported claims."""
+    if not candidates:
+        return {}
+    # The product description is given too, so the judge can tell product facts from recipient facts.
+    reasons = "\n".join(
+        f"- id {s.catalog_id}\n  product: {p['name']}, {p['description']}\n  reason: {s.reason}" for s, p in candidates
+    )
+    result = fact_checker.invoke([SystemMessage(JUDGE_PROMPT.format(facts=facts)), ("user", reasons)])
+    return {c.catalog_id: c.unsupported_claims for c in result.checks}
+
+
+def critic(state: State, runtime: Runtime[Context]):
+    """Objective checks only (decision 2): invented product, hard constraints, delivery, exact repeat
+    in code; invented facts by a model-judge. Taste is not checked here."""
+    today, recipient, fields = runtime.context.today, state["recipient"], state["fields"]
+    last = state["messages"][-1]
+    submit = next(c for c in last.tool_calls if c["name"] == "SubmitSuggestions")
+    proposed = SubmitSuggestions.model_validate(submit["args"]).suggestions
+
+    cards = list(state.get("cards", []))
+    seen = searched_ids(state["messages"])
+    given = set()
+    if not state["recipient_is_new"]:
+        history = gift_history(runtime.store, runtime.context.user_id, recipient_id=recipient["recipient_id"])
+        given = {g["catalog_id"] for g in history if g["catalog_id"]}
+    event_date = fields["event_date"]["value"]
+    days_left = (date.fromisoformat(event_date) - today).days if event_date else None
+    codes = constraint_codes(recipient)
+
+    issues, candidates = [], []
+    for s in proposed:
+        if s.catalog_id in {c["catalog_id"] for c in cards}:
+            # Reported, not skipped silently: in a live run the model kept re-submitting
+            # accepted products and never learned that it had to bring a new one.
+            issues.append({"catalog_id": s.catalog_id, "problem": "already accepted; submit a different product"})
+            continue
+        product = BY_ID.get(s.catalog_id)
+        if product is None or s.catalog_id not in seen:
+            issues.append({"catalog_id": s.catalog_id, "problem": "not a product returned by search_catalog"})
+        elif broken := violations(product, codes, state["recipient_age"]):
+            issues.append({"catalog_id": s.catalog_id, "problem": f"breaks hard constraints: {broken}"})
+        elif days_left is not None and product["delivery_days"] > days_left:
+            issues.append({"catalog_id": s.catalog_id, "problem": f"arrives in {product['delivery_days']} days, event in {days_left}"})
+        elif s.catalog_id in given:
+            issues.append({"catalog_id": s.catalog_id, "problem": "exact repeat of a gift already given"})
+        else:
+            candidates.append((s, product))
+
+    facts = profile_facts(recipient, today) + "\n" + request_text(state)
+    claims = unsupported_claims(candidates, facts)
+    budget = fields["budget"]["value"]
+    for s, product in candidates:
+        if claims.get(s.catalog_id):
+            issues.append({"catalog_id": s.catalog_id, "problem": f"unsupported claims: {claims[s.catalog_id]}"})
+        elif len(cards) < CARDS:
+            warnings = ["over budget"] if budget is not None and product["price_ils"] > budget else []
+            cards.append({"catalog_id": s.catalog_id, "name": product["name"], "price_ils": product["price_ils"],
+                          "reason": s.reason, "warnings": warnings})
+
+    # Every tool call in the last message must be answered; the answer is the critic's feedback.
+    feedback = json.dumps({"accepted": [c["catalog_id"] for c in cards], "rejected": issues}, ensure_ascii=False)
+    replies = [ToolMessage(feedback if c["name"] == "SubmitSuggestions" else "ignored: submitted in the same turn",
+                           tool_call_id=c["id"], name=c["name"]) for c in last.tool_calls]
+    return {"cards": cards, "critic_issues": issues, "revision_count": state.get("revision_count", 0) + 1,
+            "messages": replies}
+
+
+def route_after_critic(state: State):
+    if len(state["cards"]) >= CARDS or state["revision_count"] > MAX_REVISIONS:
+        return END
+    return "suggest"
 
 
 # ---------- graph ----------
@@ -302,6 +451,7 @@ def build_graph(checkpointer=None, store=None):
     builder.add_node("write_header", write_header)
     builder.add_node("suggest", suggest)
     builder.add_node("tools", ToolNode([search_catalog]))
+    builder.add_node("critic", critic)
     builder.add_edge(START, "extract_mention")
     builder.add_edge("extract_mention", "resolve_recipient")
     builder.add_edge("resolve_recipient", "extract")
@@ -310,7 +460,9 @@ def build_graph(checkpointer=None, store=None):
     builder.add_conditional_edges("check_missing", route_after_check, ["ask", "write_header"])
     builder.add_edge("ask", "extract")
     builder.add_edge("write_header", "suggest")
-    # tools_condition: if the last message has tool calls go to "tools", otherwise END.
-    builder.add_conditional_edges("suggest", tools_condition)
+    # Search loop: a search call -> tools -> back to suggest. A submission -> critic.
+    builder.add_conditional_edges("suggest", route_after_suggest, ["tools", "critic"])
     builder.add_edge("tools", "suggest")
+    # Critic loop: rejected suggestions -> suggest again (only the missing ones), up to MAX_REVISIONS.
+    builder.add_conditional_edges("critic", route_after_critic, ["suggest", END])
     return builder.compile(checkpointer=checkpointer, store=store)
