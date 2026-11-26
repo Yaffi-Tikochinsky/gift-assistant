@@ -1,0 +1,562 @@
+{
+ "_about": "Fictional memory for the evaluation (user 'eval'), Haredi families. Loaded into an in-memory Store for the 'with Store' experiment only.",
+ "recipients": [
+  {
+   "recipient_id": "r_shmuel",
+   "name": "שמואל",
+   "label": "שמואל (אח)",
+   "aliases": [],
+   "relations": [
+    {
+     "value": "brother",
+     "learned_at": "2023-01-01",
+     "source": "user"
+    }
+   ],
+   "birth_date": "1994-06-20",
+   "birth_year": null,
+   "birth_year_estimated": false,
+   "hebrew_calendar": false,
+   "constraints": [],
+   "unchecked_constraints": [],
+   "owns": [],
+   "dislikes": [],
+   "interests": [
+    {
+     "value": "קפה",
+     "learned_at": "2023-01-01",
+     "source": "user"
+    },
+    {
+     "value": "טיולים בבין הזמנים",
+     "learned_at": "2023-01-01",
+     "source": "user"
+    }
+   ],
+   "sizes": []
+  },
+  {
+   "recipient_id": "r_rivky",
+   "name": "רבקי",
+   "label": "רבקי (חברה)",
+   "aliases": [
+    "רבקה"
+   ],
+   "relations": [
+    {
+     "value": "friend",
+     "learned_at": "2023-05-01",
+     "source": "user"
+    }
+   ],
+   "birth_date": null,
+   "birth_year": 1997,
+   "birth_year_estimated": true,
+   "hebrew_calendar": false,
+   "constraints": [
+    {
+     "value": "nut_allergy",
+     "learned_at": "2023-05-01",
+     "source": "user"
+    },
+    {
+     "value": "dairy_free",
+     "learned_at": "2023-05-01",
+     "source": "user"
+    }
+   ],
+   "unchecked_constraints": [],
+   "owns": [],
+   "dislikes": [],
+   "interests": [
+    {
+     "value": "אפייה",
+     "learned_at": "2023-05-01",
+     "source": "user"
+    },
+    {
+     "value": "מתוקים",
+     "learned_at": "2023-05-01",
+     "source": "user"
+    }
+   ],
+   "sizes": []
+  },
+  {
+   "recipient_id": "r_chana",
+   "name": "חנה'לה",
+   "label": "חנה'לה (אחיינית)",
+   "aliases": [
+    "חנה",
+    "חנהל'ה"
+   ],
+   "relations": [
+    {
+     "value": "other",
+     "learned_at": "2021-03-10",
+     "source": "user"
+    }
+   ],
+   "birth_date": "2021-03-10",
+   "birth_year": null,
+   "birth_year_estimated": false,
+   "hebrew_calendar": false,
+   "constraints": [],
+   "unchecked_constraints": [],
+   "owns": [],
+   "dislikes": [],
+   "interests": [
+    {
+     "value": "ציור ויצירה",
+     "learned_at": "2021-03-10",
+     "source": "user"
+    }
+   ],
+   "sizes": []
+  },
+  {
+   "recipient_id": "r_yosef",
+   "name": "יוסף",
+   "label": "יוסף (שותף לעבודה)",
+   "aliases": [
+    "יוסי"
+   ],
+   "relations": [
+    {
+     "value": "colleague",
+     "learned_at": "2022-09-01",
+     "source": "user"
+    }
+   ],
+   "birth_date": null,
+   "birth_year": null,
+   "birth_year_estimated": false,
+   "hebrew_calendar": false,
+   "constraints": [
+    {
+     "value": "kosher",
+     "learned_at": "2022-09-01",
+     "source": "user"
+    }
+   ],
+   "unchecked_constraints": [],
+   "owns": [],
+   "dislikes": [
+    {
+     "value": "גאדג'טים",
+     "learned_at": "2022-09-01",
+     "source": "user"
+    }
+   ],
+   "interests": [
+    {
+     "value": "אוכל טוב",
+     "learned_at": "2022-09-01",
+     "source": "user"
+    },
+    {
+     "value": "אירוח",
+     "learned_at": "2022-09-01",
+     "source": "user"
+    }
+   ],
+   "sizes": []
+  },
+  {
+   "recipient_id": "r_esti",
+   "name": "אסתי",
+   "label": "אסתי (אשתי)",
+   "aliases": [
+    "אסתר"
+   ],
+   "relations": [
+    {
+     "value": "partner",
+     "learned_at": "2018-01-01",
+     "source": "user"
+    }
+   ],
+   "birth_date": "1992-02-14",
+   "birth_year": null,
+   "birth_year_estimated": false,
+   "hebrew_calendar": false,
+   "constraints": [],
+   "unchecked_constraints": [],
+   "owns": [
+    {
+     "value": "מצלמה מיידית",
+     "learned_at": "2018-01-01",
+     "source": "user"
+    }
+   ],
+   "dislikes": [],
+   "interests": [
+    {
+     "value": "צילום תמונות משפחה",
+     "learned_at": "2018-01-01",
+     "source": "user"
+    },
+    {
+     "value": "טבע",
+     "learned_at": "2018-01-01",
+     "source": "user"
+    }
+   ],
+   "sizes": []
+  },
+  {
+   "recipient_id": "r_moishy",
+   "name": "מוישי",
+   "label": "מוישי (בן)",
+   "aliases": [
+    "משה"
+   ],
+   "relations": [
+    {
+     "value": "son",
+     "learned_at": "2013-09-01",
+     "source": "user"
+    }
+   ],
+   "birth_date": "2013-09-01",
+   "birth_year": null,
+   "birth_year_estimated": false,
+   "hebrew_calendar": false,
+   "constraints": [],
+   "unchecked_constraints": [],
+   "owns": [],
+   "dislikes": [],
+   "interests": [
+    {
+     "value": "משחקי כדור",
+     "learned_at": "2013-09-01",
+     "source": "user"
+    },
+    {
+     "value": "משחקי קופסה",
+     "learned_at": "2013-09-01",
+     "source": "user"
+    }
+   ],
+   "sizes": []
+  },
+  {
+   "recipient_id": "r_sarah",
+   "name": "שרה",
+   "label": "סבתא שרה",
+   "aliases": [
+    "סבתא שרה",
+    "סבתא"
+   ],
+   "relations": [
+    {
+     "value": "other",
+     "learned_at": "2020-01-01",
+     "source": "user"
+    }
+   ],
+   "birth_date": "1948-01-15",
+   "birth_year": null,
+   "birth_year_estimated": false,
+   "hebrew_calendar": false,
+   "constraints": [
+    {
+     "value": "kosher",
+     "learned_at": "2020-01-01",
+     "source": "user"
+    },
+    {
+     "value": "dairy_free",
+     "learned_at": "2020-01-01",
+     "source": "user"
+    }
+   ],
+   "unchecked_constraints": [],
+   "owns": [],
+   "dislikes": [],
+   "interests": [
+    {
+     "value": "גינון",
+     "learned_at": "2020-01-01",
+     "source": "user"
+    },
+    {
+     "value": "קריאה",
+     "learned_at": "2020-01-01",
+     "source": "user"
+    }
+   ],
+   "sizes": []
+  },
+  {
+   "recipient_id": "r_menachem",
+   "name": "מנחם",
+   "label": "מנחם (חבר מהישיבה)",
+   "aliases": [],
+   "relations": [
+    {
+     "value": "friend",
+     "learned_at": "2019-01-01",
+     "source": "user"
+    }
+   ],
+   "birth_date": "1999-11-30",
+   "birth_year": null,
+   "birth_year_estimated": false,
+   "hebrew_calendar": false,
+   "constraints": [],
+   "unchecked_constraints": [],
+   "owns": [],
+   "dislikes": [],
+   "interests": [
+    {
+     "value": "הליכה",
+     "learned_at": "2019-01-01",
+     "source": "user"
+    },
+    {
+     "value": "כושר",
+     "learned_at": "2019-01-01",
+     "source": "user"
+    }
+   ],
+   "sizes": []
+  }
+ ],
+ "gifts": [
+  {
+   "gift_id": "e01",
+   "recipient_id": "r_shmuel",
+   "date": "2024-06-20",
+   "occasion": "birthday",
+   "relation_at_time": "brother",
+   "item": "מארז קפה מיוחד",
+   "catalog_id": "p038",
+   "category": "food",
+   "amount": 150,
+   "status": "given",
+   "reaction": {
+    "value": "unknown",
+    "date": null
+   },
+   "source": "agent",
+   "recorded_at": "2024-06-20"
+  },
+  {
+   "gift_id": "e02",
+   "recipient_id": "r_shmuel",
+   "date": "2025-06-20",
+   "occasion": "birthday",
+   "relation_at_time": "brother",
+   "item": "פנס ראש נטען",
+   "catalog_id": "p031",
+   "category": "outdoors",
+   "amount": 95,
+   "status": "given",
+   "reaction": {
+    "value": "unknown",
+    "date": null
+   },
+   "source": "agent",
+   "recorded_at": "2025-06-20"
+  },
+  {
+   "gift_id": "e03",
+   "recipient_id": "r_rivky",
+   "date": "2025-04-01",
+   "occasion": "birthday",
+   "relation_at_time": "friend",
+   "item": "ספר אפייה ביתית",
+   "catalog_id": "p051",
+   "category": "books",
+   "amount": 120,
+   "status": "given",
+   "reaction": {
+    "value": "unknown",
+    "date": null
+   },
+   "source": "agent",
+   "recorded_at": "2025-04-01"
+  },
+  {
+   "gift_id": "e04",
+   "recipient_id": "r_chana",
+   "date": "2025-03-10",
+   "occasion": "birthday",
+   "relation_at_time": "other",
+   "item": "טאבלט ציור לילדים",
+   "catalog_id": "p027",
+   "category": "electronics",
+   "amount": 70,
+   "status": "given",
+   "reaction": {
+    "value": "unknown",
+    "date": null
+   },
+   "source": "agent",
+   "recorded_at": "2025-03-10"
+  },
+  {
+   "gift_id": "e05",
+   "recipient_id": "r_yosef",
+   "date": "2024-09-25",
+   "occasion": "holiday",
+   "relation_at_time": "colleague",
+   "item": "בקבוק יין אדום",
+   "catalog_id": "p046",
+   "category": "food",
+   "amount": 120,
+   "status": "given",
+   "reaction": {
+    "value": "unknown",
+    "date": null
+   },
+   "source": "agent",
+   "recorded_at": "2024-09-25"
+  },
+  {
+   "gift_id": "e06",
+   "recipient_id": "r_yosef",
+   "date": "2025-09-20",
+   "occasion": "holiday",
+   "relation_at_time": "colleague",
+   "item": "מארז תה פרימיום",
+   "catalog_id": "p039",
+   "category": "food",
+   "amount": 130,
+   "status": "given",
+   "reaction": {
+    "value": "unknown",
+    "date": null
+   },
+   "source": "agent",
+   "recorded_at": "2025-09-20"
+  },
+  {
+   "gift_id": "e07",
+   "recipient_id": "r_esti",
+   "date": "2024-10-01",
+   "occasion": "anniversary",
+   "relation_at_time": "partner",
+   "item": "מצלמה מיידית",
+   "catalog_id": "p019",
+   "category": "electronics",
+   "amount": 380,
+   "status": "given",
+   "reaction": {
+    "value": "unknown",
+    "date": null
+   },
+   "source": "agent",
+   "recorded_at": "2024-10-01"
+  },
+  {
+   "gift_id": "e08",
+   "recipient_id": "r_esti",
+   "date": "2025-10-01",
+   "occasion": "anniversary",
+   "relation_at_time": "partner",
+   "item": "שובר לעיסוי",
+   "catalog_id": "p093",
+   "category": "experience",
+   "amount": 320,
+   "status": "given",
+   "reaction": {
+    "value": "unknown",
+    "date": null
+   },
+   "source": "agent",
+   "recorded_at": "2025-10-01"
+  },
+  {
+   "gift_id": "e09",
+   "recipient_id": "r_moishy",
+   "date": "2024-09-01",
+   "occasion": "birthday",
+   "relation_at_time": "son",
+   "item": "ספר הדרכה לשחמט",
+   "catalog_id": "p056",
+   "category": "books",
+   "amount": 90,
+   "status": "given",
+   "reaction": {
+    "value": "unknown",
+    "date": null
+   },
+   "source": "agent",
+   "recorded_at": "2024-09-01"
+  },
+  {
+   "gift_id": "e10",
+   "recipient_id": "r_moishy",
+   "date": "2025-09-01",
+   "occasion": "birthday",
+   "relation_at_time": "son",
+   "item": "כדורגל מקצועי",
+   "catalog_id": "p125",
+   "category": "sport",
+   "amount": 110,
+   "status": "given",
+   "reaction": {
+    "value": "unknown",
+    "date": null
+   },
+   "source": "agent",
+   "recorded_at": "2025-09-01"
+  },
+  {
+   "gift_id": "e11",
+   "recipient_id": "r_sarah",
+   "date": "2025-01-15",
+   "occasion": "birthday",
+   "relation_at_time": "other",
+   "item": "עציץ סוקולנטים",
+   "catalog_id": "p082",
+   "category": "home",
+   "amount": 95,
+   "status": "given",
+   "reaction": {
+    "value": "unknown",
+    "date": null
+   },
+   "source": "agent",
+   "recorded_at": "2025-01-15"
+  },
+  {
+   "gift_id": "e12",
+   "recipient_id": "r_menachem",
+   "date": "2024-11-30",
+   "occasion": "birthday",
+   "relation_at_time": "friend",
+   "item": "צמיד כושר",
+   "catalog_id": "p021",
+   "category": "electronics",
+   "amount": 199,
+   "status": "given",
+   "reaction": {
+    "value": "unknown",
+    "date": null
+   },
+   "source": "agent",
+   "recorded_at": "2024-11-30"
+  },
+  {
+   "gift_id": "e13",
+   "recipient_id": "r_menachem",
+   "date": "2025-11-30",
+   "occasion": "birthday",
+   "relation_at_time": "friend",
+   "item": "אוזניות ספורט עמידות לזיעה",
+   "catalog_id": "p020",
+   "category": "electronics",
+   "amount": 230,
+   "status": "given",
+   "reaction": {
+    "value": "unknown",
+    "date": null
+   },
+   "source": "agent",
+   "recorded_at": "2025-11-30"
+  }
+ ]
+}

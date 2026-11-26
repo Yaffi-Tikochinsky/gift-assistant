@@ -45,6 +45,28 @@
    .\.venv\Scripts\python.exe run.py "gift request text"
    ```
 
+## הערכה: בלי זיכרון מול עם זיכרון
+
+```powershell
+.\.venv\Scripts\python.exe eval/run_eval.py before
+```
+
+```powershell
+.\.venv\Scripts\python.exe eval/run_eval.py after
+```
+
+20 בקשות מלאות (`eval/dataset.json`) מול זיכרון בדוי (`eval/memory.json`). המדדים נבדקים בקוד (`eval/evaluators.py`). תוצאות ההרצה מ-2026-11-26 (ניסויים `before-no-store-6e513793` ו-`after-store-b949dd72` ב-LangSmith):
+
+| מדד | בלי Store | עם Store |
+|---|---|---|
+| פגיעה ב-top-3 | 10/20 | 15/20 |
+| הפרת אילוץ או גיל בטיחות | 5/20 | 0/20 |
+| חריגה מהתקציב שבהיסטוריה | 15/20 | 0/20 |
+| 3 כרטיסים מלאים | 20/20 | 18/20 |
+| טוקנים | 104,955 | 204,249 |
+
+הרצה אחת לכל ניסוי. הניתוח וההסתייגויות נמצאים ב-[docs/DESIGN.md](docs/DESIGN.md), בסעיף "הערכה ב-LangSmith".
+
 ## בדיקות
 
 | פקודה | מה בודקת | רשת |
@@ -53,6 +75,7 @@
 | `python tests/check_recipients.py` | התאמת נמען (שם, כינוי, קשר), חישוב גיל, interrupt "לאיזה דני?" והמשך | לא |
 | `python tests/check_critic.py` | בדיקות הקוד של המבקר, החלפת הצעות פסולות בלבד, גבול הסבבים (השופט מוחלף ב-stub) | לא |
 | `python tests/check_closing.py` | משוב וסבב חדש, שער סגירה, שאלת וידוא, שמירה רק של מה שאושר, נמען חדש (המסווג מוחלף ב-stub) | לא |
+| `python tests/check_eval.py` | עקביות נתוני ההערכה (מוצר "מתאים" אינו אסור לפי הזיכרון), וחישוב המדדים | לא |
 | `python tests/check_critical.py` | שדות חסרים, תקציב מחציון ההיסטוריה, יום ההולדת הבא, interrupt השאלות, סבב אחד בלבד | לא |
 
 **אקראיות:** הכלי מערבב מוצרים עם אותו ציון רלוונטיות, ולכן הרצה חוזרת יכולה להחזיר תוצאות אחרות. לתוצאה ניתנת לשחזור מעבירים seed:
@@ -70,7 +93,7 @@ graph.invoke(inputs, {"configurable": {"catalog_seed": 42}})
 | `memory.py` | פתיחת SQLite (Store ו-checkpointer), נתוני דמו, היסטוריית מתנות, התאמת נמען, חישוב גיל, ושמירה אחרי שער הסגירה (`save_closing`) |
 | `data/demo_gifts.json` | רשומות מתנה בדויות לדוגמה, בשביל תקציב מההיסטוריה |
 | `catalog.py` | טעינת הקטלוג, כללי האילוצים הקשיחים, והכלי `search_catalog` |
-| `data/catalog.json` | הקטלוג הקפוא: 131 סוגי מוצרים גנריים (בלי מותג ובלי קישור), ב-15 קטגוריות |
+| `data/catalog.json` | הקטלוג הקפוא: 131 סוגי מוצרים גנריים (בלי מותג ובלי קישור), ב-14 קטגוריות, מותאמים לאורח חיים חרדי |
 | `tools/build_catalog.py` | בונה את `data/catalog.json` |
 | `data/catalog_sample.json` | 15 המוצרים הראשונים. הבדיקות ונתוני הדמו מפנים אליהם |
 | `data/demo_recipients.json` | נמענים בדויים לדוגמה: שני דני, ויצחק עם הכינוי איציק |
