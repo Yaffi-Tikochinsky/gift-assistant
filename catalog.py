@@ -9,7 +9,7 @@ from langchain_core.runnables import RunnableConfig
 from langchain_core.tools import tool
 from langgraph.prebuilt import InjectedState
 
-CATALOG_PATH = Path(__file__).parent / "data" / "catalog_sample.json"
+CATALOG_PATH = Path(__file__).parent / "data" / "catalog.json"  # built by tools/build_catalog.py
 MAX_RESULTS = 10
 
 CATALOG = json.loads(CATALOG_PATH.read_text(encoding="utf-8"))

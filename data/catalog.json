@@ -1,0 +1,3284 @@
+[
+ {
+  "id": "p001",
+  "name": "אוזניות אלחוטיות עם סינון רעשים",
+  "description": "אוזניות קשת, סוללה ל-30 שעות",
+  "price_ils": 450,
+  "category": "electronics",
+  "tags": [
+   "music",
+   "tech",
+   "travel"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p002",
+  "name": "רמקול בלוטות' עמיד במים",
+  "description": "רמקול נייד קטן לטיולים ולמקלחת",
+  "price_ils": 180,
+  "category": "electronics",
+  "tags": [
+   "music",
+   "outdoors",
+   "tech"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 10,
+   "max": 99
+  },
+  "min_safe_age": 6,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p003",
+  "name": "שעון ספורט עם GPS",
+  "description": "מודד ריצה, דופק ושינה",
+  "price_ils": 650,
+  "category": "electronics",
+  "tags": [
+   "sport",
+   "running",
+   "tech"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 12,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p004",
+  "name": "תרמיל יום לטיולים",
+  "description": "תרמיל 25 ליטר עם מקום לשקית שתייה",
+  "price_ils": 220,
+  "category": "outdoors",
+  "tags": [
+   "hiking",
+   "outdoors",
+   "travel"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 6,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p005",
+  "name": "ערכת קפה לשטח",
+  "description": "גזייה קטנה, פינג'אן וכוסות מתקפלות",
+  "price_ils": 260,
+  "category": "outdoors",
+  "tags": [
+   "hiking",
+   "coffee",
+   "outdoors"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 16,
+  "delivery_days": 6,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p006",
+  "name": "מארז שוקולד מריר מעוצב",
+  "description": "12 פרלינים בעבודת יד",
+  "price_ils": 120,
+  "category": "food",
+  "tags": [
+   "sweets",
+   "gourmet"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks",
+   "holiday"
+  ],
+  "age_range": {
+   "min": 6,
+   "max": 99
+  },
+  "min_safe_age": 3,
+  "delivery_days": 2,
+  "attributes": [
+   "kosher",
+   "contains_nuts",
+   "contains_dairy"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p007",
+  "name": "מארז פירות יבשים ותמרים",
+  "description": "מגש מעוצב לחג",
+  "price_ils": 140,
+  "category": "food",
+  "tags": [
+   "gourmet",
+   "healthy"
+  ],
+  "occasion_tags": [
+   "holiday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 4,
+   "max": 99
+  },
+  "min_safe_age": 4,
+  "delivery_days": 2,
+  "attributes": [
+   "kosher",
+   "vegan"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p008",
+  "name": "ספר בישול ירקוני",
+  "description": "100 מתכונים צמחוניים לימות השבוע",
+  "price_ils": 110,
+  "category": "books",
+  "tags": [
+   "cooking",
+   "healthy"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p009",
+  "name": "רומן מתח רב מכר",
+  "description": "ספר קריאה בכריכה רכה",
+  "price_ils": 85,
+  "category": "books",
+  "tags": [
+   "reading"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p010",
+  "name": "ערכת בנייה רובוטית",
+  "description": "רובוט לתכנות בסיסי, 200 חלקים",
+  "price_ils": 320,
+  "category": "toys",
+  "tags": [
+   "tech",
+   "building",
+   "stem"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 8,
+   "max": 14
+  },
+  "min_safe_age": 8,
+  "delivery_days": 4,
+  "attributes": [
+   "small_parts"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p011",
+  "name": "משחק קופסה משפחתי",
+  "description": "משחק אסטרטגיה ל-2 עד 5 משתתפים",
+  "price_ils": 160,
+  "category": "games",
+  "tags": [
+   "family",
+   "strategy"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday"
+  ],
+  "age_range": {
+   "min": 10,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 3,
+  "attributes": [
+   "small_parts"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p012",
+  "name": "פאזל 1000 חלקים",
+  "description": "נוף עירוני מאויר",
+  "price_ils": 90,
+  "category": "games",
+  "tags": [
+   "puzzle",
+   "relaxing"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 3,
+  "delivery_days": 3,
+  "attributes": [
+   "small_parts"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p013",
+  "name": "סט מגבות יוקרתי",
+  "description": "4 מגבות כותנה מצרית",
+  "price_ils": 240,
+  "category": "home",
+  "tags": [
+   "home",
+   "practical"
+  ],
+  "occasion_tags": [
+   "wedding",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 20,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p014",
+  "name": "מכונת אספרסו קפסולות",
+  "description": "מכונה קומפקטית עם מקציף חלב",
+  "price_ils": 550,
+  "category": "home",
+  "tags": [
+   "coffee",
+   "home",
+   "practical"
+  ],
+  "occasion_tags": [
+   "wedding",
+   "housewarming",
+   "birthday"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 14,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p015",
+  "name": "שובר לסדנת קרמיקה",
+  "description": "סדנה של 3 שעות לזוג",
+  "price_ils": 380,
+  "category": "experience",
+  "tags": [
+   "art",
+   "creative",
+   "couple"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 12,
+  "delivery_days": 0,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p016",
+  "name": "מטען נייד 20,000mAh",
+  "description": "סוללה ניידת עם טעינה מהירה לשני מכשירים",
+  "price_ils": 160,
+  "category": "electronics",
+  "tags": [
+   "tech",
+   "travel",
+   "practical"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 10,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p017",
+  "name": "רמקול חכם קטן",
+  "description": "רמקול עם עוזר קולי ושליטה על הבית",
+  "price_ils": 290,
+  "category": "electronics",
+  "tags": [
+   "tech",
+   "music",
+   "home"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "housewarming",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 10,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p018",
+  "name": "קורא ספרים אלקטרוני",
+  "description": "מסך דיו אלקטרוני עם תאורה, מתאים לקריאה בשמש",
+  "price_ils": 520,
+  "category": "electronics",
+  "tags": [
+   "reading",
+   "tech",
+   "travel"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p019",
+  "name": "מצלמה מיידית",
+  "description": "מצלמה שמדפיסה תמונה תוך שניות",
+  "price_ils": 380,
+  "category": "electronics",
+  "tags": [
+   "photography",
+   "creative",
+   "trendy"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 10,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p020",
+  "name": "אוזניות ספורט עמידות לזיעה",
+  "description": "אוזניות אלחוטיות עם תפס אוזן",
+  "price_ils": 230,
+  "category": "electronics",
+  "tags": [
+   "sport",
+   "running",
+   "music"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 10,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p021",
+  "name": "צמיד כושר",
+  "description": "מודד צעדים, דופק ושינה",
+  "price_ils": 199,
+  "category": "electronics",
+  "tags": [
+   "fitness",
+   "sport",
+   "tech"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 10,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p022",
+  "name": "מקלדת מכנית",
+  "description": "מקלדת עם תאורה ומקשים שקטים",
+  "price_ils": 340,
+  "category": "electronics",
+  "tags": [
+   "tech",
+   "gaming",
+   "office"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p023",
+  "name": "עכבר גיימינג",
+  "description": "עכבר מדויק עם כפתורים מתכנתים",
+  "price_ils": 180,
+  "category": "electronics",
+  "tags": [
+   "gaming",
+   "tech"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 10,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p024",
+  "name": "מנורת לילה חכמה",
+  "description": "תאורה צבעונית עם שליטה מהטלפון",
+  "price_ils": 120,
+  "category": "electronics",
+  "tags": [
+   "home",
+   "tech",
+   "decor"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 8,
+   "max": 99
+  },
+  "min_safe_age": 6,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p025",
+  "name": "מסגרת תמונות דיגיטלית",
+  "description": "מציגה תמונות שנשלחות מהטלפון של המשפחה",
+  "price_ils": 420,
+  "category": "electronics",
+  "tags": [
+   "photography",
+   "family",
+   "home"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 30,
+   "max": 99
+  },
+  "min_safe_age": 10,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p026",
+  "name": "רחפן צילום למתחילים",
+  "description": "רחפן קל עם מצלמה ויציבות אוטומטית",
+  "price_ils": 890,
+  "category": "electronics",
+  "tags": [
+   "photography",
+   "tech",
+   "outdoors"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 14,
+  "delivery_days": 6,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p027",
+  "name": "טאבלט ציור לילדים",
+  "description": "לוח כתיבה אלקטרוני שנמחק בלחיצה",
+  "price_ils": 70,
+  "category": "electronics",
+  "tags": [
+   "kids",
+   "creative",
+   "art"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 4,
+   "max": 10
+  },
+  "min_safe_age": 3,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p028",
+  "name": "שעון חכם",
+  "description": "התראות, תשלום ומעקב כושר",
+  "price_ils": 950,
+  "category": "electronics",
+  "tags": [
+   "tech",
+   "fitness",
+   "trendy"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 12,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p029",
+  "name": "מקרן נייד",
+  "description": "מקרן קטן לסרטים על הקיר",
+  "price_ils": 690,
+  "category": "electronics",
+  "tags": [
+   "tech",
+   "family",
+   "home"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "housewarming",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 10,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p030",
+  "name": "ערסל מטיולים",
+  "description": "ערסל קל עם רצועות לעצים",
+  "price_ils": 140,
+  "category": "outdoors",
+  "tags": [
+   "outdoors",
+   "hiking",
+   "relaxing"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p031",
+  "name": "פנס ראש נטען",
+  "description": "פנס LED חזק עם טעינת USB",
+  "price_ils": 95,
+  "category": "outdoors",
+  "tags": [
+   "outdoors",
+   "hiking",
+   "practical"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 10,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p032",
+  "name": "בקבוק שתייה תרמי",
+  "description": "שומר על קור 24 שעות",
+  "price_ils": 110,
+  "category": "outdoors",
+  "tags": [
+   "outdoors",
+   "practical",
+   "fitness"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 8,
+   "max": 99
+  },
+  "min_safe_age": 4,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p033",
+  "name": "אוהל קל לזוג",
+  "description": "אוהל שני אנשים, 2 ק\"ג",
+  "price_ils": 650,
+  "category": "outdoors",
+  "tags": [
+   "outdoors",
+   "hiking",
+   "couple"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 12,
+  "delivery_days": 6,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p034",
+  "name": "מקלות הליכה",
+  "description": "זוג מקלות מתקפלים מאלומיניום",
+  "price_ils": 180,
+  "category": "outdoors",
+  "tags": [
+   "hiking",
+   "outdoors",
+   "fitness"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 10,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p035",
+  "name": "ערכת מנגל מתקפלת",
+  "description": "מנגל נייד עם כלים",
+  "price_ils": 260,
+  "category": "outdoors",
+  "tags": [
+   "outdoors",
+   "cooking",
+   "family"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 20,
+   "max": 99
+  },
+  "min_safe_age": 18,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p036",
+  "name": "משקפת טבע",
+  "description": "משקפת 10x42 לצפייה בציפורים",
+  "price_ils": 330,
+  "category": "outdoors",
+  "tags": [
+   "outdoors",
+   "hiking",
+   "nature"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p037",
+  "name": "כיסא מתקפל לשטח",
+  "description": "כיסא קל עם מחזיק כוס",
+  "price_ils": 120,
+  "category": "outdoors",
+  "tags": [
+   "outdoors",
+   "practical",
+   "relaxing"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 6,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p038",
+  "name": "מארז קפה מיוחד",
+  "description": "שלושה סוגי פולי קפה טחונים טרי",
+  "price_ils": 150,
+  "category": "food",
+  "tags": [
+   "coffee",
+   "gourmet"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 14,
+  "delivery_days": 3,
+  "attributes": [
+   "kosher",
+   "vegan"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p039",
+  "name": "מארז תה פרימיום",
+  "description": "12 סוגי תה בקופסת עץ",
+  "price_ils": 130,
+  "category": "food",
+  "tags": [
+   "tea",
+   "gourmet",
+   "relaxing"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 10,
+  "delivery_days": 3,
+  "attributes": [
+   "kosher",
+   "vegan"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p040",
+  "name": "מארז דבש וטעמים",
+  "description": "שלושה סוגי דבש וריבה",
+  "price_ils": 110,
+  "category": "food",
+  "tags": [
+   "gourmet",
+   "sweets"
+  ],
+  "occasion_tags": [
+   "holiday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 6,
+   "max": 99
+  },
+  "min_safe_age": 3,
+  "delivery_days": 3,
+  "attributes": [
+   "kosher"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p041",
+  "name": "סלסלת פירות מעוצבת",
+  "description": "פירות עונה בסלסלה",
+  "price_ils": 180,
+  "category": "food",
+  "tags": [
+   "healthy",
+   "gourmet"
+  ],
+  "occasion_tags": [
+   "holiday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 4,
+   "max": 99
+  },
+  "min_safe_age": 4,
+  "delivery_days": 1,
+  "attributes": [
+   "kosher",
+   "vegan"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p042",
+  "name": "מארז שמן זית ותבלינים",
+  "description": "שמן זית כתית ותערובות תבלינים",
+  "price_ils": 160,
+  "category": "food",
+  "tags": [
+   "cooking",
+   "gourmet"
+  ],
+  "occasion_tags": [
+   "holiday",
+   "housewarming",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 10,
+  "delivery_days": 3,
+  "attributes": [
+   "kosher",
+   "vegan"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p043",
+  "name": "מארז עוגיות חמאה",
+  "description": "עוגיות אפויות בעבודת יד",
+  "price_ils": 90,
+  "category": "food",
+  "tags": [
+   "sweets",
+   "baking"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 4,
+   "max": 99
+  },
+  "min_safe_age": 3,
+  "delivery_days": 2,
+  "attributes": [
+   "kosher",
+   "contains_dairy"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p044",
+  "name": "מארז אגוזים קלויים",
+  "description": "תערובת אגוזים ושקדים",
+  "price_ils": 120,
+  "category": "food",
+  "tags": [
+   "healthy",
+   "gourmet"
+  ],
+  "occasion_tags": [
+   "holiday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 6,
+   "max": 99
+  },
+  "min_safe_age": 5,
+  "delivery_days": 2,
+  "attributes": [
+   "kosher",
+   "vegan",
+   "contains_nuts"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p045",
+  "name": "מארז גבינות בוטיק",
+  "description": "ארבע גבינות מחלבה קטנה",
+  "price_ils": 210,
+  "category": "food",
+  "tags": [
+   "gourmet"
+  ],
+  "occasion_tags": [
+   "holiday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 3,
+  "delivery_days": 1,
+  "attributes": [
+   "kosher",
+   "contains_dairy"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p046",
+  "name": "בקבוק יין אדום",
+  "description": "יין יבש מיקב ישראלי",
+  "price_ils": 120,
+  "category": "food",
+  "tags": [
+   "wine",
+   "gourmet"
+  ],
+  "occasion_tags": [
+   "holiday",
+   "housewarming",
+   "thanks",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 18,
+  "delivery_days": 2,
+  "attributes": [
+   "kosher",
+   "vegan"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p047",
+  "name": "מארז חטיפים טבעוניים",
+  "description": "חטיפי פירות ודגנים",
+  "price_ils": 85,
+  "category": "food",
+  "tags": [
+   "healthy",
+   "sweets"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 4,
+   "max": 99
+  },
+  "min_safe_age": 3,
+  "delivery_days": 2,
+  "attributes": [
+   "kosher",
+   "vegan"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p048",
+  "name": "מארז שוקולד חלב לילדים",
+  "description": "שוקולדים בצורות",
+  "price_ils": 60,
+  "category": "food",
+  "tags": [
+   "sweets",
+   "kids"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday"
+  ],
+  "age_range": {
+   "min": 3,
+   "max": 12
+  },
+  "min_safe_age": 3,
+  "delivery_days": 2,
+  "attributes": [
+   "kosher",
+   "contains_dairy"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p049",
+  "name": "עוגת יום הולדת במשלוח",
+  "description": "עוגת שוקולד מעוצבת",
+  "price_ils": 170,
+  "category": "food",
+  "tags": [
+   "sweets",
+   "baking"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 2,
+   "max": 99
+  },
+  "min_safe_age": 2,
+  "delivery_days": 1,
+  "attributes": [
+   "kosher",
+   "contains_dairy"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p050",
+  "name": "ספר צילום טבע",
+  "description": "אלבום צילומים מרהיב של נופי הארץ",
+  "price_ils": 190,
+  "category": "books",
+  "tags": [
+   "photography",
+   "nature",
+   "reading"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p051",
+  "name": "ספר אפייה ביתית",
+  "description": "מתכונים ללחמים ועוגות",
+  "price_ils": 120,
+  "category": "books",
+  "tags": [
+   "baking",
+   "cooking"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p052",
+  "name": "ספר מדע פופולרי",
+  "description": "רב מכר על המוח והתודעה",
+  "price_ils": 95,
+  "category": "books",
+  "tags": [
+   "reading",
+   "stem"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p053",
+  "name": "ספר קומיקס גרפי",
+  "description": "רומן גרפי עטור פרסים",
+  "price_ils": 110,
+  "category": "books",
+  "tags": [
+   "reading",
+   "art"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p054",
+  "name": "ספר ילדים מאויר",
+  "description": "סיפור לפני השינה בכריכה קשה",
+  "price_ils": 70,
+  "category": "books",
+  "tags": [
+   "kids",
+   "reading"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 2,
+   "max": 7
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p055",
+  "name": "ספר מסלולי טיול בארץ",
+  "description": "50 מסלולים עם מפות",
+  "price_ils": 105,
+  "category": "books",
+  "tags": [
+   "hiking",
+   "outdoors",
+   "reading"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p056",
+  "name": "ספר הדרכה לשחמט",
+  "description": "מהפתיחה ועד סוף המשחק",
+  "price_ils": 90,
+  "category": "books",
+  "tags": [
+   "strategy",
+   "reading"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 10,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p057",
+  "name": "יומן כתיבה מעוצב",
+  "description": "מחברת עור עם עט",
+  "price_ils": 95,
+  "category": "books",
+  "tags": [
+   "creative",
+   "office",
+   "personalized"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p058",
+  "name": "ספר היסטוריה מאויר",
+  "description": "תולדות ירושלים בתמונות",
+  "price_ils": 140,
+  "category": "books",
+  "tags": [
+   "reading",
+   "judaica"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p059",
+  "name": "ספר יוגה ונשימה",
+  "description": "תרגילים יומיים להרגעה",
+  "price_ils": 85,
+  "category": "books",
+  "tags": [
+   "wellness",
+   "relaxing",
+   "reading"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p060",
+  "name": "לבני בנייה גדולות",
+  "description": "100 לבנים לפעוטות",
+  "price_ils": 130,
+  "category": "toys",
+  "tags": [
+   "kids",
+   "building"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 2,
+   "max": 5
+  },
+  "min_safe_age": 2,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p061",
+  "name": "ערכת מדע לילדים",
+  "description": "20 ניסויים בכימיה ופיזיקה",
+  "price_ils": 160,
+  "category": "toys",
+  "tags": [
+   "kids",
+   "stem"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 8,
+   "max": 13
+  },
+  "min_safe_age": 8,
+  "delivery_days": 4,
+  "attributes": [
+   "small_parts"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p062",
+  "name": "מכונית על שלט",
+  "description": "מכונית שטח נטענת",
+  "price_ils": 190,
+  "category": "toys",
+  "tags": [
+   "kids",
+   "tech"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 6,
+   "max": 12
+  },
+  "min_safe_age": 6,
+  "delivery_days": 3,
+  "attributes": [
+   "small_parts"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p063",
+  "name": "בובה רכה",
+  "description": "בובת פרווה גדולה",
+  "price_ils": 90,
+  "category": "toys",
+  "tags": [
+   "kids"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 0,
+   "max": 8
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p064",
+  "name": "ערכת יצירה בחרוזים",
+  "description": "הכנת צמידים ושרשראות",
+  "price_ils": 75,
+  "category": "toys",
+  "tags": [
+   "kids",
+   "creative",
+   "art"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 6,
+   "max": 12
+  },
+  "min_safe_age": 6,
+  "delivery_days": 3,
+  "attributes": [
+   "small_parts"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p065",
+  "name": "מטבח צעצוע מעץ",
+  "description": "מטבח עם כלים וסירים",
+  "price_ils": 420,
+  "category": "toys",
+  "tags": [
+   "kids",
+   "family"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 3,
+   "max": 7
+  },
+  "min_safe_age": 3,
+  "delivery_days": 6,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p066",
+  "name": "טלסקופ לילדים",
+  "description": "טלסקופ עם חצובה וספר כוכבים",
+  "price_ils": 280,
+  "category": "toys",
+  "tags": [
+   "kids",
+   "stem",
+   "nature"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 8,
+   "max": 14
+  },
+  "min_safe_age": 8,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p067",
+  "name": "קורקינט לילדים",
+  "description": "קורקינט מתקפל עם גלגלים מוארים",
+  "price_ils": 220,
+  "category": "toys",
+  "tags": [
+   "kids",
+   "sport",
+   "outdoors"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 5,
+   "max": 12
+  },
+  "min_safe_age": 5,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p068",
+  "name": "ערכת קסמים",
+  "description": "30 קסמים עם הוראות",
+  "price_ils": 110,
+  "category": "toys",
+  "tags": [
+   "kids",
+   "creative"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 7,
+   "max": 12
+  },
+  "min_safe_age": 7,
+  "delivery_days": 3,
+  "attributes": [
+   "small_parts"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p069",
+  "name": "רכבת עץ",
+  "description": "מסילה וקרונות מעץ",
+  "price_ils": 240,
+  "category": "toys",
+  "tags": [
+   "kids",
+   "building"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 3,
+   "max": 7
+  },
+  "min_safe_age": 3,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p070",
+  "name": "משחק קלפים מסיבה",
+  "description": "משחק צחוק ל-4 עד 10 משתתפים",
+  "price_ils": 80,
+  "category": "games",
+  "tags": [
+   "family",
+   "party"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p071",
+  "name": "לוח שחמט מעץ",
+  "description": "לוח מתקפל עם כלים מגולפים",
+  "price_ils": 190,
+  "category": "games",
+  "tags": [
+   "strategy",
+   "family"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 8,
+   "max": 99
+  },
+  "min_safe_age": 6,
+  "delivery_days": 4,
+  "attributes": [
+   "small_parts"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p072",
+  "name": "משחק בנייה אסטרטגי",
+  "description": "משחק לוח של מסחר ובנייה",
+  "price_ils": 210,
+  "category": "games",
+  "tags": [
+   "strategy",
+   "family"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday"
+  ],
+  "age_range": {
+   "min": 10,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 3,
+  "attributes": [
+   "small_parts"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p073",
+  "name": "משחק זיכרון לילדים",
+  "description": "קלפי זיכרון מאוירים",
+  "price_ils": 55,
+  "category": "games",
+  "tags": [
+   "kids",
+   "family"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 3,
+   "max": 8
+  },
+  "min_safe_age": 3,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p074",
+  "name": "פאזל תלת ממדי",
+  "description": "דגם של בניין מפורסם",
+  "price_ils": 140,
+  "category": "games",
+  "tags": [
+   "puzzle",
+   "building"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 10,
+  "delivery_days": 4,
+  "attributes": [
+   "small_parts"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p075",
+  "name": "משחק טריוויה",
+  "description": "1000 שאלות ידע כללי",
+  "price_ils": 120,
+  "category": "games",
+  "tags": [
+   "family",
+   "party"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p076",
+  "name": "משחק בריחה בקופסה",
+  "description": "חידות לפתרון ב-60 דקות",
+  "price_ils": 130,
+  "category": "games",
+  "tags": [
+   "puzzle",
+   "couple",
+   "family"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 10,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p077",
+  "name": "קונסולת משחקים קטנה",
+  "description": "קונסולה ניידת עם משחקים מובנים",
+  "price_ils": 650,
+  "category": "games",
+  "tags": [
+   "gaming",
+   "tech"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 8,
+   "max": 99
+  },
+  "min_safe_age": 6,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p078",
+  "name": "ערכת פוקר",
+  "description": "ז'יטונים וקלפים במזוודה",
+  "price_ils": 170,
+  "category": "games",
+  "tags": [
+   "party",
+   "strategy"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 12,
+  "delivery_days": 4,
+  "attributes": [
+   "small_parts"
+  ],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p079",
+  "name": "סט כוסות יין",
+  "description": "שש כוסות קריסטל",
+  "price_ils": 190,
+  "category": "home",
+  "tags": [
+   "home",
+   "wine"
+  ],
+  "occasion_tags": [
+   "wedding",
+   "housewarming",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 20,
+   "max": 99
+  },
+  "min_safe_age": 14,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p080",
+  "name": "נר ריחני בצנצנת",
+  "description": "נר סויה בניחוח לבנדר",
+  "price_ils": 85,
+  "category": "home",
+  "tags": [
+   "home",
+   "relaxing",
+   "decor"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday",
+   "housewarming",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 14,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p081",
+  "name": "שמיכת פליז רכה",
+  "description": "שמיכה לספה בצבעים שונים",
+  "price_ils": 150,
+  "category": "home",
+  "tags": [
+   "home",
+   "relaxing"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 6,
+   "max": 99
+  },
+  "min_safe_age": 3,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p082",
+  "name": "עציץ סוקולנטים",
+  "description": "שלושה צמחים בכלי קרמיקה",
+  "price_ils": 95,
+  "category": "home",
+  "tags": [
+   "home",
+   "gardening",
+   "decor"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "housewarming",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 6,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p083",
+  "name": "מכשיר אדים ארומתרפי",
+  "description": "מפזר ריח עם תאורה",
+  "price_ils": 140,
+  "category": "home",
+  "tags": [
+   "home",
+   "wellness",
+   "relaxing"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 12,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p084",
+  "name": "סט סכינים למטבח",
+  "description": "חמש סכינים עם מעמד",
+  "price_ils": 320,
+  "category": "home",
+  "tags": [
+   "cooking",
+   "kitchen",
+   "practical"
+  ],
+  "occasion_tags": [
+   "wedding",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 20,
+   "max": 99
+  },
+  "min_safe_age": 18,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p085",
+  "name": "סיר לחץ חשמלי",
+  "description": "סיר רב תכליתי עם תוכניות בישול",
+  "price_ils": 450,
+  "category": "home",
+  "tags": [
+   "cooking",
+   "kitchen",
+   "practical"
+  ],
+  "occasion_tags": [
+   "wedding",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 20,
+   "max": 99
+  },
+  "min_safe_age": 16,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p086",
+  "name": "מטחנת קפה חשמלית",
+  "description": "מטחנה עם דרגות טחינה",
+  "price_ils": 230,
+  "category": "home",
+  "tags": [
+   "coffee",
+   "kitchen"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "housewarming",
+   "wedding"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 14,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p087",
+  "name": "תמונת קנבס מעוצבת",
+  "description": "הדפס אמנותי לסלון",
+  "price_ils": 260,
+  "category": "home",
+  "tags": [
+   "decor",
+   "art",
+   "home"
+  ],
+  "occasion_tags": [
+   "housewarming",
+   "wedding",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 20,
+   "max": 99
+  },
+  "min_safe_age": 6,
+  "delivery_days": 6,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p088",
+  "name": "ערכת גינון למרפסת",
+  "description": "עציצים, אדמה וזרעי תבלינים",
+  "price_ils": 120,
+  "category": "home",
+  "tags": [
+   "gardening",
+   "home",
+   "creative"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 10,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p089",
+  "name": "מערכת כלי אוכל",
+  "description": "סט צלחות ל-6 סועדים",
+  "price_ils": 380,
+  "category": "home",
+  "tags": [
+   "kitchen",
+   "home",
+   "practical"
+  ],
+  "occasion_tags": [
+   "wedding",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 20,
+   "max": 99
+  },
+  "min_safe_age": 14,
+  "delivery_days": 6,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p090",
+  "name": "שעון קיר מעץ",
+  "description": "שעון שקט בעיצוב סקנדינבי",
+  "price_ils": 170,
+  "category": "home",
+  "tags": [
+   "decor",
+   "home"
+  ],
+  "occasion_tags": [
+   "housewarming",
+   "wedding"
+  ],
+  "age_range": {
+   "min": 20,
+   "max": 99
+  },
+  "min_safe_age": 6,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p091",
+  "name": "מצעים יוקרתיים",
+  "description": "סט סאטן כותנה לזוגי",
+  "price_ils": 340,
+  "category": "home",
+  "tags": [
+   "home",
+   "couple"
+  ],
+  "occasion_tags": [
+   "wedding",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 20,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p092",
+  "name": "שובר לארוחה זוגית",
+  "description": "ארוחת שף לשניים במסעדה",
+  "price_ils": 450,
+  "category": "experience",
+  "tags": [
+   "couple",
+   "gourmet"
+  ],
+  "occasion_tags": [
+   "anniversary",
+   "wedding",
+   "birthday"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 18,
+  "delivery_days": 0,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p093",
+  "name": "שובר לעיסוי",
+  "description": "עיסוי של שעה בספא",
+  "price_ils": 320,
+  "category": "experience",
+  "tags": [
+   "wellness",
+   "relaxing"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "anniversary",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 18,
+  "delivery_days": 0,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p094",
+  "name": "שובר לסדנת בישול",
+  "description": "סדנה של ערב בקבוצה קטנה",
+  "price_ils": 290,
+  "category": "experience",
+  "tags": [
+   "cooking",
+   "creative"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 14,
+  "delivery_days": 0,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p095",
+  "name": "שובר לחדר בריחה",
+  "description": "משחק לקבוצה של עד 5",
+  "price_ils": 350,
+  "category": "experience",
+  "tags": [
+   "puzzle",
+   "family",
+   "party"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 12,
+  "delivery_days": 0,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p096",
+  "name": "שובר לטיסת כדור פורח",
+  "description": "זריחה מעל העמק",
+  "price_ils": 1200,
+  "category": "experience",
+  "tags": [
+   "outdoors",
+   "couple"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 12,
+  "delivery_days": 0,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p097",
+  "name": "שובר לסדנת צילום",
+  "description": "סדנה מעשית בשטח",
+  "price_ils": 380,
+  "category": "experience",
+  "tags": [
+   "photography",
+   "creative",
+   "outdoors"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 12,
+  "delivery_days": 0,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p098",
+  "name": "כרטיס להופעה",
+  "description": "שובר כרטיס להופעה לבחירה",
+  "price_ils": 280,
+  "category": "experience",
+  "tags": [
+   "music",
+   "party"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 12,
+  "delivery_days": 0,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p099",
+  "name": "שובר לרכיבה על סוסים",
+  "description": "רכיבה מודרכת של שעה",
+  "price_ils": 260,
+  "category": "experience",
+  "tags": [
+   "outdoors",
+   "nature",
+   "family"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 8,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 0,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p100",
+  "name": "שובר לסדנת יין",
+  "description": "טעימות יין עם יינן",
+  "price_ils": 300,
+  "category": "experience",
+  "tags": [
+   "wine",
+   "gourmet",
+   "couple"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 18,
+  "delivery_days": 0,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p101",
+  "name": "מנוי חודשי לחדר כושר",
+  "description": "כניסה חופשית לחודש",
+  "price_ils": 250,
+  "category": "experience",
+  "tags": [
+   "fitness",
+   "sport"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 16,
+  "delivery_days": 0,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p102",
+  "name": "צעיף צמר",
+  "description": "צעיף רך בצבעים חמים",
+  "price_ils": 120,
+  "category": "fashion",
+  "tags": [
+   "fashion"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "holiday"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p103",
+  "name": "ארנק עור",
+  "description": "ארנק עם מקום לכרטיסים",
+  "price_ils": 180,
+  "category": "fashion",
+  "tags": [
+   "fashion",
+   "practical"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p104",
+  "name": "כובע מצחייה",
+  "description": "כובע כותנה עם רקמה",
+  "price_ils": 75,
+  "category": "fashion",
+  "tags": [
+   "fashion",
+   "sport",
+   "outdoors"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 8,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p105",
+  "name": "גרביים מצחיקות",
+  "description": "מארז 5 זוגות בעיצובים",
+  "price_ils": 60,
+  "category": "fashion",
+  "tags": [
+   "fashion",
+   "trendy"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 10,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p106",
+  "name": "תיק גב עירוני",
+  "description": "תיק עם תא למחשב נייד",
+  "price_ils": 240,
+  "category": "fashion",
+  "tags": [
+   "fashion",
+   "office",
+   "practical"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p107",
+  "name": "משקפי שמש",
+  "description": "משקפיים עם הגנת UV",
+  "price_ils": 210,
+  "category": "fashion",
+  "tags": [
+   "fashion",
+   "outdoors",
+   "trendy"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p108",
+  "name": "שרשרת כסף עם תליון",
+  "description": "כסף 925 עם תליון לב",
+  "price_ils": 260,
+  "category": "jewelry",
+  "tags": [
+   "jewelry",
+   "personalized"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "anniversary"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p109",
+  "name": "צמיד חרוזים בעבודת יד",
+  "description": "צמיד אבנים טבעיות",
+  "price_ils": 120,
+  "category": "jewelry",
+  "tags": [
+   "jewelry",
+   "trendy"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p110",
+  "name": "שעון יד קלאסי",
+  "description": "שעון אנלוגי עם רצועת עור",
+  "price_ils": 450,
+  "category": "jewelry",
+  "tags": [
+   "fashion",
+   "jewelry"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "graduation",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p111",
+  "name": "ערכת טיפוח לגבר",
+  "description": "ג'ל רחצה, קרם ובושם",
+  "price_ils": 180,
+  "category": "beauty",
+  "tags": [
+   "beauty",
+   "wellness"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 16,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p112",
+  "name": "ערכת טיפוח לפנים",
+  "description": "סרום, קרם לחות ומסכה",
+  "price_ils": 220,
+  "category": "beauty",
+  "tags": [
+   "beauty",
+   "wellness"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 16,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p113",
+  "name": "ערכת אמבט מפנקת",
+  "description": "מלחי אמבט ושמנים",
+  "price_ils": 140,
+  "category": "beauty",
+  "tags": [
+   "beauty",
+   "relaxing",
+   "wellness"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 14,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p114",
+  "name": "פמוטים מעוצבים",
+  "description": "זוג פמוטים לשבת",
+  "price_ils": 240,
+  "category": "judaica",
+  "tags": [
+   "judaica",
+   "home"
+  ],
+  "occasion_tags": [
+   "wedding",
+   "housewarming",
+   "holiday"
+  ],
+  "age_range": {
+   "min": 20,
+   "max": 99
+  },
+  "min_safe_age": 12,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p115",
+  "name": "גביע קידוש מכסף",
+  "description": "גביע עם צלחת",
+  "price_ils": 380,
+  "category": "judaica",
+  "tags": [
+   "judaica"
+  ],
+  "occasion_tags": [
+   "bar_mitzvah",
+   "wedding",
+   "holiday"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p116",
+  "name": "חנוכייה מעוצבת",
+  "description": "חנוכייה מנירוסטה לשמן",
+  "price_ils": 210,
+  "category": "judaica",
+  "tags": [
+   "judaica",
+   "decor"
+  ],
+  "occasion_tags": [
+   "holiday",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 12,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p117",
+  "name": "ספר תהילים מהודר",
+  "description": "כריכה מעוטרת עם הקדשה",
+  "price_ils": 150,
+  "category": "judaica",
+  "tags": [
+   "judaica",
+   "reading",
+   "personalized"
+  ],
+  "occasion_tags": [
+   "bar_mitzvah",
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p118",
+  "name": "מגש סדר פסח",
+  "description": "מגש קרמיקה מצויר",
+  "price_ils": 230,
+  "category": "judaica",
+  "tags": [
+   "judaica",
+   "home"
+  ],
+  "occasion_tags": [
+   "holiday",
+   "housewarming"
+  ],
+  "age_range": {
+   "min": 20,
+   "max": 99
+  },
+  "min_safe_age": 6,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p119",
+  "name": "כיסוי חלה רקום",
+  "description": "כיסוי בד עם רקמה בעבודת יד",
+  "price_ils": 120,
+  "category": "judaica",
+  "tags": [
+   "judaica",
+   "home"
+  ],
+  "occasion_tags": [
+   "wedding",
+   "housewarming",
+   "holiday"
+  ],
+  "age_range": {
+   "min": 20,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p120",
+  "name": "עט נובע",
+  "description": "עט מתכת בקופסת מתנה",
+  "price_ils": 160,
+  "category": "office",
+  "tags": [
+   "office",
+   "personalized"
+  ],
+  "occasion_tags": [
+   "graduation",
+   "bar_mitzvah",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 10,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p121",
+  "name": "מעמד למחשב נייד",
+  "description": "מעמד אלומיניום ארגונומי",
+  "price_ils": 140,
+  "category": "office",
+  "tags": [
+   "office",
+   "practical",
+   "tech"
+  ],
+  "occasion_tags": [
+   "graduation",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p122",
+  "name": "ספל חכם שומר חום",
+  "description": "ספל שמחמם את המשקה",
+  "price_ils": 290,
+  "category": "office",
+  "tags": [
+   "coffee",
+   "tech",
+   "office"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 18,
+   "max": 99
+  },
+  "min_safe_age": 14,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p123",
+  "name": "מחברת חכמה",
+  "description": "מחברת שנסרקת לענן",
+  "price_ils": 170,
+  "category": "office",
+  "tags": [
+   "office",
+   "tech",
+   "creative"
+  ],
+  "occasion_tags": [
+   "graduation",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p124",
+  "name": "מזרן יוגה",
+  "description": "מזרן מונע החלקה עם רצועה",
+  "price_ils": 130,
+  "category": "sport",
+  "tags": [
+   "fitness",
+   "wellness"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 12,
+   "max": 99
+  },
+  "min_safe_age": 6,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p125",
+  "name": "כדורגל מקצועי",
+  "description": "כדור מידה 5",
+  "price_ils": 110,
+  "category": "sport",
+  "tags": [
+   "sport",
+   "football",
+   "outdoors"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 8,
+   "max": 99
+  },
+  "min_safe_age": 6,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p126",
+  "name": "משקולות מתכווננות",
+  "description": "זוג משקולות עד 10 ק\"ג",
+  "price_ils": 260,
+  "category": "sport",
+  "tags": [
+   "fitness",
+   "sport"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 16,
+   "max": 99
+  },
+  "min_safe_age": 14,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p127",
+  "name": "רולר לעיסוי שרירים",
+  "description": "גליל קצף להתאוששות",
+  "price_ils": 90,
+  "category": "sport",
+  "tags": [
+   "fitness",
+   "wellness"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 14,
+   "max": 99
+  },
+  "min_safe_age": 10,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p128",
+  "name": "חולצת קבוצה רשמית",
+  "description": "חולצת כדורגל של קבוצה לבחירה",
+  "price_ils": 280,
+  "category": "sport",
+  "tags": [
+   "sport",
+   "football",
+   "fashion"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "bar_mitzvah"
+  ],
+  "age_range": {
+   "min": 8,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 5,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p129",
+  "name": "מחבט פאדל",
+  "description": "מחבט עם כדורים לחוף",
+  "price_ils": 120,
+  "category": "sport",
+  "tags": [
+   "sport",
+   "outdoors",
+   "family"
+  ],
+  "occasion_tags": [
+   "birthday"
+  ],
+  "age_range": {
+   "min": 10,
+   "max": 99
+  },
+  "min_safe_age": 8,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p130",
+  "name": "מיטה לכלב",
+  "description": "מיטה רכה רחיצה",
+  "price_ils": 170,
+  "category": "pets",
+  "tags": [
+   "pets",
+   "home"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 10,
+   "max": 99
+  },
+  "min_safe_age": 0,
+  "delivery_days": 4,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ },
+ {
+  "id": "p131",
+  "name": "ערכת צעצועים לחתול",
+  "description": "עכבר, מוט נוצות וכדורים",
+  "price_ils": 70,
+  "category": "pets",
+  "tags": [
+   "pets"
+  ],
+  "occasion_tags": [
+   "birthday",
+   "thanks"
+  ],
+  "age_range": {
+   "min": 10,
+   "max": 99
+  },
+  "min_safe_age": 3,
+  "delivery_days": 3,
+  "attributes": [],
+  "image_url": null,
+  "url": null
+ }
+]

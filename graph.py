@@ -332,10 +332,11 @@ def write_header(state: State, runtime: Runtime[Context]):
 
 SUGGEST_PROMPT = (
     "You help the user choose a gift. Search the catalog with search_catalog "
-    f"(at most {MAX_SEARCHES} searches), then call SubmitSuggestions with exactly {{needed}} products from the "
-    "results, within the budget. For each: the product id and one sentence of reasoning in Hebrew, based only "
-    "on the request and the recipient facts below. Never invent facts about the recipient.\n"
-    "Already accepted (do not submit again): {accepted}\n\n"
+    f"(at most {MAX_SEARCHES} searches), then call SubmitSuggestions with the full set of exactly {CARDS} products "
+    "from the results, within the budget: keep the already accepted ones and add {needed} NEW products in place "
+    "of rejected ones. For each: the product id and one sentence of reasoning in Hebrew, based only "
+    "on the request and the recipient facts below. Never invent or stretch facts about the recipient.\n"
+    "Already accepted: {accepted}\n\n"
     "Request:\n{request}\n\nRecipient facts:\n{facts}"
 )
 
@@ -423,9 +424,9 @@ def critic(state: State, runtime: Runtime[Context]):
     issues, candidates = [], []
     for s in proposed:
         if s.catalog_id in {c["catalog_id"] for c in cards}:
-            # Reported, not skipped silently: in a live run the model kept re-submitting
-            # accepted products and never learned that it had to bring a new one.
-            issues.append({"catalog_id": s.catalog_id, "problem": "already accepted; submit a different product"})
+            # The submission is the full set of 3, so accepted products are expected in it.
+            # (Asking for "only the missing ones" failed in live runs: the model kept re-submitting
+            # accepted products and the round ended with nothing new.)
             continue
         product = BY_ID.get(s.catalog_id)
         if product is None or s.catalog_id not in seen:
@@ -453,7 +454,8 @@ def critic(state: State, runtime: Runtime[Context]):
                           "reason": s.reason, "warnings": warnings})
 
     # Every tool call in the last message must be answered; the answer is the critic's feedback.
-    feedback = json.dumps({"accepted": [c["catalog_id"] for c in cards], "rejected": issues}, ensure_ascii=False)
+    feedback = json.dumps({"accepted": [c["catalog_id"] for c in cards], "rejected": issues,
+                           "still_needed": CARDS - len(cards)}, ensure_ascii=False)
     replies = [ToolMessage(feedback if c["name"] == "SubmitSuggestions" else "ignored: submitted in the same turn",
                            tool_call_id=c["id"], name=c["name"]) for c in last.tool_calls]
     return {"cards": cards, "critic_issues": issues, "revision_count": state.get("revision_count", 0) + 1,

@@ -70,7 +70,9 @@ graph.invoke(inputs, {"configurable": {"catalog_seed": 42}})
 | `memory.py` | פתיחת SQLite (Store ו-checkpointer), נתוני דמו, היסטוריית מתנות, התאמת נמען, חישוב גיל, ושמירה אחרי שער הסגירה (`save_closing`) |
 | `data/demo_gifts.json` | רשומות מתנה בדויות לדוגמה, בשביל תקציב מההיסטוריה |
 | `catalog.py` | טעינת הקטלוג, כללי האילוצים הקשיחים, והכלי `search_catalog` |
-| `data/catalog_sample.json` | 15 מוצרים לדוגמה (בדויים, יוחלפו בקטלוג האמיתי) |
+| `data/catalog.json` | הקטלוג הקפוא: 131 סוגי מוצרים גנריים (בלי מותג ובלי קישור), ב-15 קטגוריות |
+| `tools/build_catalog.py` | בונה את `data/catalog.json` |
+| `data/catalog_sample.json` | 15 המוצרים הראשונים. הבדיקות ונתוני הדמו מפנים אליהם |
 | `data/demo_recipients.json` | נמענים בדויים לדוגמה: שני דני, ויצחק עם הכינוי איציק |
 | `run.py` | הרצה משורת הפקודה. כל ההדפסות והקלט כאן, לא בצמתים |
 | `seed_demo.py` | כתיבת נמעני הדמו לזיכרון |

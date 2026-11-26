@@ -93,7 +93,8 @@ assert r["cards"][0]["warnings"] == ["over budget"], "price 220 > budget 200: so
 kept = [{"catalog_id": "p004", "name": "", "price_ils": 0, "reason": "", "warnings": []}]
 r = run(dani, searched=["p004", "p008", "p009"], cards=kept, submitted=[("p004", "x"), ("p008", "x"), ("p009", "x")])
 assert [c["catalog_id"] for c in r["cards"]] == ["p004", "p008", "p009"]
-assert "already accepted" in problems(r)["p004"], "a re-submitted card is reported back to the model"
+assert "p004" not in problems(r), "the submission is the full set: an accepted card in it is not a problem"
+assert json.loads(r["messages"][-1].content)["still_needed"] == 0
 assert route_after_critic(r) == "present"
 
 # loop limit: after MAX_REVISIONS more rounds, stop even with fewer than 3 cards
