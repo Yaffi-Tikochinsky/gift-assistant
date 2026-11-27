@@ -1,0 +1,1 @@
+﻿colors.csv from https://github.com/nextlevelbuilder/ui-ux-pro-max-skill (src/ui-ux-pro-max/data/colors.csv, blob sha 316d3c3), MIT License (see LICENSE). Data only; used as a palette reference by the design-language skill.

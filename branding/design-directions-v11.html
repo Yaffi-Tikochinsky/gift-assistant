@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סוכן מתנות · שפות עיצוב v11</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@300;400;500;700;900&family=Amatic+SC:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#F4F1EA; --fg:#1E1B17; --muted:#6B645B; --line:#DDD6CA; --card:#FFFEFB; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:"Heebo",system-ui,sans-serif; line-height:1.6; font-size:16px; }
+  main { max-width:1140px; margin:0 auto; padding:48px 16px 80px; }
+  h1 { font-weight:900; font-size:2.3rem; letter-spacing:-.5px; margin:0 0 6px; }
+  .lead { color:var(--muted); max-width:74ch; margin:0 0 8px; }
+  .mood { color:var(--fg); font-weight:500; margin:0 0 36px; }
+  .mood b { font-weight:900; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:24px; margin-bottom:28px;
+            display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:28px; align-items:start; }
+  @media (max-width:860px){ section{ grid-template-columns:1fr; } }
+  svg.mock { width:100%; height:auto; border-radius:14px; display:block; }
+  .num { font-size:.8rem; color:var(--muted); letter-spacing:2px; }
+  h2 { margin:0 0 4px; font-size:1.5rem; font-weight:900; }
+  .tag { color:var(--muted); margin:0 0 14px; }
+  dl { margin:0; display:grid; grid-template-columns:auto 1fr; gap:7px 14px; font-size:.95rem; }
+  dt { font-weight:700; white-space:nowrap; }
+  dd { margin:0; }
+  .sw { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+  .sw i { width:26px; height:26px; border-radius:6px; border:1px solid rgb(0 0 0 / .1); display:inline-block; }
+  .sw small { color:var(--muted); margin-inline-start:6px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:24px; margin-bottom:28px; }
+  table { width:100%; border-collapse:collapse; font-size:.92rem; }
+  th, td { text-align:right; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  .rec { background:#1E1B17; color:#F7F2E8; border-radius:20px; padding:26px; }
+  .rec h2 { color:#FF7E53; }
+  .rec p { max-width:80ch; }
+</style>
+</head>
+<body>
+<main>
+  <h1>06 מגירה · גרסת דואר</h1>
+  <p class="lead">אותה מגירה ואותו ניקיון, עם צבעים חיים יותר ואלמנטים של מעטפת מתנה: בול עם שולי ניקוב, חותמת דואר עם טבעת מקווקוות וקווי ביטול גליים, פס דואר אוויר, חותמת "נבחר" מקווקוות, וקווי טופס מנוקדים. כל אלמנט כזה מציג נתון אמיתי.</p>
+  <p class="mood"><b>אווירה:</b> חגיגית ונקייה, קלאסית לקהל חרדי. ההרגשה של חבילה שמגיעה בדואר, בתוך ארכיון מסודר.</p>
+
+  <section>
+    <svg class="mock" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="Heebo">
+      <defs>
+        <path id="pmring" d="M143 152 A23 23 0 0 1 189 152"/>
+        <pattern id="airmail" width="16" height="5" patternUnits="userSpaceOnUse"><path d="M0 5 L4 0 H8 L4 5 Z" fill="#C8452D"/><path d="M8 5 L12 0 H16 L12 5 Z" fill="#2E5DA8"/></pattern>
+      </defs>
+      <rect width="480" height="300" fill="#F1EADF"/>
+      <!-- spine label, with a dotted guide -->
+      <path d="M44 20 V280" stroke="#CDBFAC" stroke-width="1" stroke-dasharray="1 4" stroke-linecap="round"/>
+      <text transform="translate(32 150) rotate(-90)" text-anchor="middle" font-size="9" letter-spacing="3" fill="#6E655A">כרטיסיית נמענים · מגירה ח</text>
+      <!-- three suggestion cards stacked behind; each tab's position IS the price -->
+      <rect x="136" y="22" width="66" height="18" rx="4" fill="#C3E4CB"/>
+      <text x="169" y="34" text-anchor="middle" font-size="9" font-weight="700" fill="#2A2723">01 · 55 ₪</text>
+      <rect x="64" y="36" width="366" height="230" rx="5" fill="#FBF7EF" stroke="#D6CBBB" stroke-width=".8"/>
+      <text x="418" y="52" text-anchor="start" font-size="11" font-weight="900" fill="#2A2723">משחק זיכרון</text>
+      <g transform="rotate(-5 300 48)">
+        <rect x="262" y="39" width="76" height="17" rx="2" fill="none" stroke="#C8452D" stroke-width="1.2" stroke-dasharray="3 2"/>
+        <text x="300" y="51" text-anchor="middle" font-size="9.5" font-weight="900" letter-spacing="1.5" fill="#B23A24">נבחר · 5/5</text>
+      </g>
+      <rect x="74" y="46" width="66" height="18" rx="4" fill="#F7D3AE"/>
+      <text x="107" y="58" text-anchor="middle" font-size="9" font-weight="700" fill="#2A2723">02 · 70 ₪</text>
+      <rect x="64" y="60" width="366" height="230" rx="5" fill="#FBF7EF" stroke="#D6CBBB" stroke-width=".8"/>
+      <text x="418" y="76" text-anchor="start" font-size="11" font-weight="500" fill="#2A2723">ספר מאויר</text>
+      <rect x="115" y="70" width="66" height="18" rx="4" fill="#C4DCF2"/>
+      <text x="148" y="82" text-anchor="middle" font-size="9" font-weight="700" fill="#2A2723">03 · 60 ₪</text>
+      <rect x="64" y="84" width="366" height="230" rx="5" fill="#FBF7EF" stroke="#D6CBBB" stroke-width=".8"/>
+      <text x="418" y="100" text-anchor="start" font-size="11" font-weight="500" fill="#2A2723">שוקולד לילדים</text>
+      <!-- front card: what the agent remembers about Chana'le -->
+      <rect x="86" y="108" width="50" height="16" rx="4" fill="#FFFDF9" stroke="#C9BEAF" stroke-width=".8"/>
+      <text x="111" y="120" text-anchor="middle" font-size="9" fill="#6E655A">נמען</text>
+      <rect x="64" y="122" width="366" height="166" rx="5" fill="#FFFDF9" stroke="#C9BEAF" stroke-width=".9"/>
+      <rect x="64" y="281" width="366" height="5" fill="url(#airmail)" opacity=".9"/>
+      <text x="410" y="154" text-anchor="start" font-family="Frank Ruhl Libre,serif" font-weight="900" font-size="26" fill="#2A2723">חנה'לה</text>
+      <path d="M84 164 H410" stroke="#2A2723" stroke-width=".9"/>
+      <!-- postage stamp: its value is the age she is turning; perforated edge -->
+      <g transform="rotate(-4 108 162)">
+        <rect x="80" y="128" width="56" height="68" fill="#F9D9CF"/>
+        <rect x="80" y="128" width="56" height="68" fill="none" stroke="#FFFDF9" stroke-width="5" stroke-dasharray="0 6.2" stroke-linecap="round"/>
+        <rect x="86" y="134" width="44" height="56" fill="none" stroke="#C8452D" stroke-width=".7"/>
+        <polygon points="127.0,157.4 127.7,159.1 129.5,159.2 128.1,160.4 128.5,162.1 127.0,161.2 125.5,162.1 125.9,160.4 124.5,159.2 126.3,159.1" fill="#C8452D"/><polygon points="121.4,170.8 122.1,172.5 123.9,172.6 122.5,173.8 123.0,175.5 121.4,174.6 119.9,175.5 120.3,173.8 119.0,172.6 120.7,172.5" fill="#C8452D"/><polygon points="108.0,176.4 108.7,178.1 110.5,178.2 109.1,179.4 109.5,181.1 108.0,180.2 106.5,181.1 106.9,179.4 105.5,178.2 107.3,178.1" fill="#C8452D"/><polygon points="94.6,170.8 95.3,172.5 97.0,172.6 95.7,173.8 96.1,175.5 94.6,174.6 93.0,175.5 93.5,173.8 92.1,172.6 93.9,172.5" fill="#C8452D"/><polygon points="89.0,157.4 89.7,159.1 91.5,159.2 90.1,160.4 90.5,162.1 89.0,161.2 87.5,162.1 87.9,160.4 86.5,159.2 88.3,159.1" fill="#C8452D"/><polygon points="94.6,144.0 95.3,145.6 97.0,145.8 95.7,146.9 96.1,148.7 94.6,147.7 93.0,148.7 93.5,146.9 92.1,145.8 93.9,145.6" fill="#C8452D"/><polygon points="108.0,138.4 108.7,140.1 110.5,140.2 109.1,141.4 109.5,143.1 108.0,142.2 106.5,143.1 106.9,141.4 105.5,140.2 107.3,140.1" fill="#C8452D"/><polygon points="121.4,144.0 122.1,145.6 123.9,145.8 122.5,146.9 123.0,148.7 121.4,147.7 119.9,148.7 120.3,146.9 119.0,145.8 120.7,145.6" fill="#C8452D"/>
+        <text x="108" y="171" text-anchor="middle" font-family="Frank Ruhl Libre,serif" font-weight="900" font-size="26" fill="#C8452D">6</text>
+        <text x="108" y="186" text-anchor="middle" font-size="6.5" letter-spacing="1" fill="#B23A24">10.3</text>
+      </g>
+      <!-- postmark: today's date and the days left, dashed inner ring, wavy cancel lines -->
+      <g fill="none" stroke="#2E5DA8" opacity=".9">
+        <circle cx="166" cy="152" r="29" stroke-width="1.3"/>
+        <circle cx="166" cy="152" r="17" stroke-width=".8" stroke-dasharray="2 2"/>
+        <path d="M198 142 q8 -5 16 0 t16 0 t16 0 t16 0" stroke-width="1.1"/>
+        <path d="M198 150 q8 -5 16 0 t16 0 t16 0 t16 0" stroke-width="1.1"/>
+        <path d="M198 158 q8 -5 16 0 t16 0 t16 0 t16 0" stroke-width="1.1"/>
+      </g>
+      <text font-size="7" font-weight="700" letter-spacing="1.4" fill="#2E5DA8" direction="ltr"><textPath href="#pmring" startOffset="50%" text-anchor="middle">27.11.2026</textPath></text>
+      <text x="166" y="155" text-anchor="middle" font-weight="900" font-size="10" fill="#2E5DA8">104</text>
+      <text x="166" y="164" text-anchor="middle" font-size="5.5" fill="#2E5DA8">ימים</text>
+      <!-- the record, on dotted form lines -->
+      <g font-size="11" fill="#2A2723">
+        <text x="410" y="192" text-anchor="start" fill="#6E655A">נולדה</text><text x="340" y="192" text-anchor="start">10.3.2021 · בת 5</text>
+        <path d="M156 201 H410" stroke="#C9BEAF" stroke-width="1" stroke-dasharray="1 3" stroke-linecap="round"/>
+        <text x="410" y="220" text-anchor="start" fill="#6E655A">תחביב</text><text x="340" y="220" text-anchor="start">ציור ויצירה</text>
+        <text x="260" y="220" text-anchor="start" font-size="9" fill="#B23A24">נלמד ב-2021 · לא אומת</text>
+        <path d="M84 229 H410" stroke="#C9BEAF" stroke-width="1" stroke-dasharray="1 3" stroke-linecap="round"/>
+        <text x="410" y="248" text-anchor="start" fill="#6E655A">מתנות</text><text x="340" y="248" text-anchor="start">עדיין אין. תירשם אחרי האישור שלך</text>
+        <path d="M84 257 H410" stroke="#C9BEAF" stroke-width="1" stroke-dasharray="1 3" stroke-linecap="round"/>
+      </g>
+      <circle cx="247" cy="270" r="4.5" fill="#F1EADF" stroke="#C9BEAF" stroke-width=".8"/>
+    </svg>
+    <div>
+      <div class="num">06B ARCHIVE · POST</div>
+      <h2>מגירה · כל כרטיס הוא מעטפה</h2>
+      <p class="tag">אינדקס וקטלוג (קבוצה ג) + תוויות שדרה (קבוצה א) + סימני דואר כקישוט של נתונים (קבוצה ב).</p>
+      <dl>
+        <dt>רעיון</dt><dd>הכרטיס של חנה'לה מבוייל כמו מעטפה. <b>הבול</b> הוא הגיל שאליו היא מגיעה (6, ב-10.3), מוקף טבעת כוכבים. <b>חותמת הדואר</b> נושאת את תאריך היום ואת מספר הימים שנשארו (104). <b>החותמת המקווקוות</b> מסמנת את ההצעה שנבחרה ואת חמש הבדיקות. מיקום הלשונית עדיין מראה את המחיר, ו"לא אומת" עדיין מסמן עובדה ישנה.</dd>
+        <dt>מה השתנה מ-06</dt><dd>לשוניות בפסטל חי יותר (רוויה 0.04–0.06 במקום 0.02), אדום וכחול של דואר כצבעי הדגשה, וקווים מקווקווים ומנוקדים במקום קווים חלקים: קו השדרה, קווי הטופס, הטבעת הפנימית וחותמת הבחירה.</dd>
+        <dt>מה נשאר נקי</dt><dd>הגריד והרווחים של הכרטיסייה לא השתנו. הקישוט מרוכז בפינה אחת (בול וחותמת), וכל השאר טיפוגרפיה על קווים.</dd>
+        <dt>השראה</dt><dd>בולים, חותמות דואר, מעטפות דואר אוויר, כרטיסיות ספרייה.</dd>
+        <dt>צבע</dt><dd><div class="sw"><i style="background:#F1EADF"></i><i style="background:#FFFDF9"></i><i style="background:#C3E4CB"></i><i style="background:#F7D3AE"></i><i style="background:#C4DCF2"></i><i style="background:#F9D9CF"></i><i style="background:#2A2723"></i><i style="background:#6E655A"></i><i style="background:#C8452D"></i><i style="background:#2E5DA8"></i><small>שמנת, לשוניות מנטה, משמש ותכלת, בול באלמוג רך. אדום דואר לבול ולחותמת הבחירה (טקסט קטן #B23A24, 5.9:1), כחול דואר לחותמת התאריך (6.4:1).</small></div></dd>
+        <dt>טיפוגרפיה</dt><dd>Frank Ruhl Libre לשם ולערך הבול, Heebo לשורות, ואותיות מרווחות בחותמות.</dd>
+        <dt>תנועה</dt><dd>אחרי האישור, חותמת הדואר "ננחתת" על הכרטיס (התכווצות קלה, 250 אלפיות שנייה), והמתנה נכתבת בשורה "מתנות".</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section>
+    <svg class="mock" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="Heebo">
+      <rect width="480" height="300" fill="#EFEAE2"/>
+      <!-- spine label, set vertically like a drawer label -->
+      <path d="M44 20 V280" stroke="#CFC5B6" stroke-width=".8"/>
+      <text transform="translate(32 150) rotate(-90)" text-anchor="middle" font-size="9" letter-spacing="3" fill="#6E655A">כרטיסיית נמענים · מגירה ח</text>
+      <!-- three suggestion cards stacked behind; each tab's position IS the price -->
+      <rect x="136" y="22" width="66" height="18" rx="4" fill="#D5E3D0" stroke="#D2C8BA" stroke-width=".8"/>
+      <text x="169" y="34" text-anchor="middle" font-size="9" font-weight="700" fill="#2A2723">01 · 55 ₪</text>
+      <rect x="64" y="36" width="366" height="230" rx="5" fill="#FBF8F2" stroke="#D2C8BA" stroke-width=".8"/>
+      <text x="418" y="52" text-anchor="start" font-size="11" font-weight="900" fill="#2A2723">משחק זיכרון</text>
+      <text x="300" y="52" text-anchor="start" font-size="9" letter-spacing="1.5" fill="#4F7A4A">נבחר · 5/5</text>
+      <rect x="74" y="46" width="66" height="18" rx="4" fill="#EDE2CF" stroke="#D2C8BA" stroke-width=".8"/>
+      <text x="107" y="58" text-anchor="middle" font-size="9" font-weight="700" fill="#2A2723">02 · 70 ₪</text>
+      <rect x="64" y="60" width="366" height="230" rx="5" fill="#FBF8F2" stroke="#D2C8BA" stroke-width=".8"/>
+      <text x="418" y="76" text-anchor="start" font-size="11" font-weight="500" fill="#2A2723">ספר מאויר</text>
+      <rect x="115" y="70" width="66" height="18" rx="4" fill="#DCE6EE" stroke="#D2C8BA" stroke-width=".8"/>
+      <text x="148" y="82" text-anchor="middle" font-size="9" font-weight="700" fill="#2A2723">03 · 60 ₪</text>
+      <rect x="64" y="84" width="366" height="230" rx="5" fill="#FBF8F2" stroke="#D2C8BA" stroke-width=".8"/>
+      <text x="418" y="100" text-anchor="start" font-size="11" font-weight="500" fill="#2A2723">שוקולד לילדים</text>
+      <!-- front card: what the agent remembers about Chana'le -->
+      <rect x="430" y="102" width="0" height="0"/>
+      <rect x="86" y="108" width="50" height="16" rx="4" fill="#FFFDF9" stroke="#C9BEAF" stroke-width=".8"/>
+      <text x="111" y="120" text-anchor="middle" font-size="9" fill="#6E655A">נמען</text>
+      <rect x="64" y="122" width="366" height="166" rx="5" fill="#FFFDF9" stroke="#C9BEAF" stroke-width=".9"/>
+      <text x="410" y="154" text-anchor="start" font-family="Frank Ruhl Libre,serif" font-weight="900" font-size="26" fill="#2A2723">חנה'לה</text>
+      <text x="84" y="154" text-anchor="end" font-size="9" letter-spacing="1.5" fill="#6E655A">r_chana</text>
+      <path d="M84 164 H410" stroke="#2A2723" stroke-width=".9"/>
+      <g font-size="11" fill="#2A2723">
+        <text x="410" y="186" text-anchor="start" fill="#6E655A">נולדה</text><text x="330" y="186" text-anchor="start">10.3.2021 · בת 5, בעוד 104 ימים בת 6</text>
+        <path d="M84 195 H410" stroke="#D8CFC2" stroke-width=".6"/>
+        <text x="410" y="214" text-anchor="start" fill="#6E655A">תחביב</text><text x="330" y="214" text-anchor="start">ציור ויצירה</text>
+        <text x="84" y="214" text-anchor="end" font-size="9" fill="#A8432D">נלמד ב-2021 · לא אומת</text>
+        <path d="M84 223 H410" stroke="#D8CFC2" stroke-width=".6"/>
+        <text x="410" y="242" text-anchor="start" fill="#6E655A">מתנות</text><text x="330" y="242" text-anchor="start">עדיין אין. תירשם אחרי האישור שלך</text>
+      </g>
+      <circle cx="247" cy="272" r="5" fill="#EFEAE2" stroke="#C9BEAF" stroke-width=".8"/>
+    </svg>
+    <div>
+      <div class="num">06 ARCHIVE · INDEX (v10)</div>
+      <h2>להשוואה: המגירה המקורית</h2>
+      <p class="tag">אותו מבנה, צבעים שקטים וקווים חלקים.</p>
+    </div>
+  </section>
+</main>
+</body>
+</html>

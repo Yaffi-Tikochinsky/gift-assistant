@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סוכן מתנות · שפות עיצוב</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Heebo:wght@300;400;700;900&family=Suez+One&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#EEEAE2; --fg:#22201C; --muted:#6A635A; --line:#D6CFC4; --card:#FBF9F5; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:"Heebo",system-ui,sans-serif; line-height:1.6; font-size:16px; }
+  main { max-width:1120px; margin:0 auto; padding:44px 16px 80px; }
+  h1 { font-weight:900; font-size:2.2rem; margin:0 0 6px; letter-spacing:-.5px; }
+  .lead { color:var(--muted); margin:0 0 14px; max-width:68ch; }
+  .data { font-size:.92rem; color:var(--muted); margin:0 0 40px; max-width:80ch; }
+  .data b { color:var(--fg); font-weight:700; font-variant-numeric:tabular-nums; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px; margin-bottom:28px;
+            display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:26px; align-items:start; }
+  @media (max-width:840px){ section{ grid-template-columns:1fr; } }
+  svg.mock { width:100%; height:auto; border-radius:12px; display:block; }
+  .num { font-size:.8rem; color:var(--muted); letter-spacing:2px; direction:ltr; text-align:right; }
+  h2 { margin:0 0 4px; font-size:1.5rem; font-weight:900; }
+  .tag { color:var(--muted); margin:0 0 14px; font-style:italic; }
+  dl { margin:0; display:grid; grid-template-columns:auto 1fr; gap:7px 14px; font-size:.95rem; }
+  dt { font-weight:700; white-space:nowrap; }
+  dd { margin:0; }
+  .sw { display:flex; gap:6px; flex-wrap:wrap; }
+  .sw i { width:26px; height:26px; border-radius:6px; border:1px solid rgb(0 0 0 / .12); display:inline-block; }
+  table { width:100%; border-collapse:collapse; font-size:.92rem; margin-top:8px; }
+  th, td { text-align:right; padding:8px 10px; border-bottom:1px solid var(--line); }
+  th { font-weight:700; }
+  .compare { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:22px; margin-bottom:28px; }
+  .compare h2 { margin-bottom:6px; }
+  .rec { background:#1F2433; color:#F1ECE2; border-radius:18px; padding:24px; }
+  .rec h2 { color:#D9B76A; }
+  .rec p { max-width:78ch; }
+</style>
+</head>
+<body>
+<main>
+  <h1>סוכן מתנות · ארבע שפות עיצוב</h1>
+  <p class="lead">כל שפה היא מטאפורה אחת, והגרפיקה שלה בנויה מהנתונים האמיתיים של הסוכן ולא מקשטת. המסגרת בכולן מאופקת: שלושה עד ארבעה צבעים, רקע שקט, וצבע הדגשה אחד שמופיע רק ברגע שחשוב. קהל היעד חרדי, ולכן הכל קלאסי, עברית קודם, ובלי דמויות.</p>
+  <p class="data">הנתונים בכל ההדמיות הם של אותה הרצה: <b>חנה'לה</b>, האחיינית, בת <b>5</b>. תחביב "ציור ויצירה" נלמד לפני <b>2,087</b> ימים (מעל שנתיים, ולכן "לא מאומת"). מתנה קודמת: טאבלט ציור, <b>70 ₪</b>, לפני <b>626</b> ימים. תקציב <b>70 ₪</b> (חציון ההיסטוריה). יום ההולדת הבא <b>10.3.2027</b>, בעוד <b>104</b> ימים. שלוש הצעות: משחק זיכרון <b>55 ₪</b>, ספר מאויר <b>70 ₪</b>, שוקולד לילדים <b>60 ₪</b>, משלוח של 2 עד 3 ימים.</p>
+
+  <!-- 01 LEDGER -->
+  <section>
+    <svg class="mock" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="Heebo">
+      <rect width="480" height="300" fill="#F5F0E6"/>
+      <!-- ruled notebook lines and red margin -->
+      <g stroke="#1F2A44" stroke-width=".5" opacity=".14">
+        <path d="M24 92H456M24 116H456M24 140H456M24 164H456M24 188H456M24 212H456M24 236H456M24 260H456"/>
+      </g>
+      <path d="M412 20V286" stroke="#1F2A44" stroke-width=".6" opacity=".25"/>
+      <path d="M408 20V286" stroke="#1F2A44" stroke-width=".6" opacity=".25"/>
+      <!-- header -->
+      <text x="456" y="44" text-anchor="start" font-family="Frank Ruhl Libre,serif" font-weight="700" font-size="24" fill="#1F2A44">חנה'לה</text>
+      <text x="456" y="64" text-anchor="start" font-size="10.5" fill="#1F2A44" opacity=".65">האחיינית · בת 5 · יום הולדת 10.3 · בעוד 104 ימים</text>
+      <!-- margin facts: ink opacity = how recent the fact is -->
+      <g font-size="9" text-anchor="middle">
+        <text x="432" y="110" fill="#1F2A44">בת 5</text>
+        <text x="432" y="134" fill="#1F2A44" opacity=".55">טאבלט</text>
+        <text x="432" y="158" fill="#1F2A44" opacity=".28">ציור</text>
+        <text x="432" y="168" fill="#1F2A44" opacity=".28" font-size="7">לא מאומת</text>
+      </g>
+      <!-- column headers -->
+      <g font-size="9" fill="#1F2A44" opacity=".55" letter-spacing="1">
+        <text x="398" y="86" text-anchor="start">תאריך</text><text x="330" y="86" text-anchor="start">מתנה</text><text x="70" y="86" text-anchor="end">₪</text>
+      </g>
+      <!-- history row, ink -->
+      <g font-family="Frank Ruhl Libre,serif" fill="#1F2A44">
+        <text x="398" y="110" text-anchor="start" font-size="12">10.3.25</text>
+        <text x="330" y="110" text-anchor="start" font-size="14">טאבלט ציור</text>
+        <text text-anchor="end" x="40" y="110" font-size="14">70</text>
+      </g>
+      <!-- budget line: the median, in red pen -->
+      <path d="M88 120 L210 120" stroke="#B23A2A" stroke-width="1.6" stroke-linecap="round"/>
+      <text text-anchor="end" x="92" y="132" font-size="9" fill="#B23A2A">תקציב 70 · חציון</text>
+      <!-- suggestions, pencil; bar length = price relative to budget -->
+      <g font-size="13" fill="#5E6470">
+        <text x="398" y="182" text-anchor="start" font-size="9" fill="#8A8F99">הצעות</text>
+        <text x="330" y="182" text-anchor="start" fill="#1F2A44" font-weight="700">משחק זיכרון</text>
+        <text x="330" y="206" text-anchor="start">ספר מאויר</text>
+        <text x="330" y="230" text-anchor="start">שוקולד לילדים</text>
+      </g>
+      <g fill="#8A8F99">
+        <rect x="88" y="174" width="96" height="6" rx="3" fill="#1F2A44"/>
+        <rect x="88" y="198" width="122" height="6" rx="3"/>
+        <rect x="88" y="222" width="105" height="6" rx="3"/>
+      </g>
+      <path d="M210 160V240" stroke="#B23A2A" stroke-width="1" stroke-dasharray="2 3"/>
+      <g font-size="12" fill="#1F2A44" font-family="Frank Ruhl Libre,serif">
+        <text text-anchor="end" x="40" y="182">55</text><text text-anchor="end" x="40" y="206" fill="#5E6470">70</text><text text-anchor="end" x="40" y="230" fill="#5E6470">60</text>
+      </g>
+      <!-- the chosen row: one red tick -->
+      <path d="M352 176 l5 6 l10 -12" fill="none" stroke="#B23A2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="240" y="276" text-anchor="middle" font-size="9.5" fill="#1F2A44" opacity=".55">נרשם בפנקס רק אחרי אישור</text>
+    </svg>
+    <div>
+      <div class="num">01 LEDGER</div>
+      <h2>פנקס · ספר המתנות של הנותן</h2>
+      <p class="tag">כמו הפנקס שבו סבתא רשמה מה נתנה לכל נכד, רק שהוא גם מציע.</p>
+      <dl>
+        <dt>רעיון</dt><dd>לכל נמען יש עמוד בפנקס. ההיסטוריה כתובה בדיו, וההצעות בעיפרון עד שמאשרים. שורת התקציב היא קו בעט אדום בגובה החציון, ואורך הסרגל של כל הצעה הוא המחיר שלה ביחס לקו. העובדות בשוליים דוהות לפי הגיל שלהן: "בת 5" כהה, "ציור" כמעט מחוק ומסומן "לא מאומת".</dd>
+        <dt>נתונים</dt><dd>היסטוריית מתנות, חציון התקציב, מחיר ביחס לתקציב, גיל כל עובדה (<code>learned_at</code>).</dd>
+        <dt>וקטורים</dt><dd>שורות מחברת, שוליים כפולים, סרגלי מחיר, קו עט, וי בכתב יד לבחירה.</dd>
+        <dt>צבע</dt><dd><div class="sw"><i style="background:#F5F0E6"></i><i style="background:#1F2A44"></i><i style="background:#8A8F99"></i><i style="background:#B23A2A"></i></div></dd>
+        <dt>טיפוגרפיה</dt><dd>Frank Ruhl Libre לשמות ולמספרים (כתב יד מודפס), Heebo לטקסט.</dd>
+        <dt>תנועה</dt><dd>הווי האדום "נכתב" פעם אחת כשבוחרים. שום דבר אחר לא זז.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 02 YEAR WHEEL -->
+  <section>
+    <svg class="mock" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="Heebo">
+      <rect width="480" height="300" fill="#F2EDE3"/>
+      <g transform="translate(150 152)">
+        <!-- year rings: inner = 2025, middle = 2026, outer = 2027 -->
+        <circle r="56" fill="none" stroke="#1E3B33" stroke-width=".6" opacity=".35"/>
+        <circle r="80" fill="none" stroke="#1E3B33" stroke-width=".6" opacity=".35"/>
+        <circle r="104" fill="none" stroke="#1E3B33" stroke-width="1"/>
+        <!-- 12 month ticks; angle 0 at top, clockwise -->
+        <g stroke="#1E3B33" stroke-width="1">
+          <path d="M0 -104v-8" transform="rotate(0)"/><path d="M0 -104v-5" transform="rotate(30)"/><path d="M0 -104v-5" transform="rotate(60)"/>
+          <path d="M0 -104v-8" transform="rotate(90)"/><path d="M0 -104v-5" transform="rotate(120)"/><path d="M0 -104v-5" transform="rotate(150)"/>
+          <path d="M0 -104v-8" transform="rotate(180)"/><path d="M0 -104v-5" transform="rotate(210)"/><path d="M0 -104v-5" transform="rotate(240)"/>
+          <path d="M0 -104v-8" transform="rotate(270)"/><path d="M0 -104v-5" transform="rotate(300)"/><path d="M0 -104v-5" transform="rotate(330)"/>
+        </g>
+        <g font-size="8.5" fill="#1E3B33" text-anchor="middle" opacity=".7">
+          <text x="0" y="-118">ינו׳</text><text x="122" y="3">אפר׳</text><text x="0" y="126">יול׳</text><text x="-122" y="3">אוק׳</text>
+        </g>
+        <!-- the window: from today (day 330 = 325.5 deg) to the birthday (day 69 of next year = 68 deg) = 104 days -->
+        <path d="M-58.9 -85.7 A104 104 0 0 1 96.4 -39.0" fill="none" stroke="#C0853A" stroke-width="5" stroke-linecap="round"/>
+        <!-- today -->
+        <circle cx="-58.9" cy="-85.7" r="5" fill="#1E3B33"/>
+        <text x="-68" y="-94" text-anchor="start" font-size="9" fill="#1E3B33" font-weight="700">היום</text>
+        <!-- birthday on the outer ring: day 69 = 68 deg -->
+        <circle cx="96.4" cy="-39.0" r="7" fill="#F2EDE3" stroke="#C0853A" stroke-width="2.5"/>
+        <!-- past gift on the inner ring (2025), at the same date -->
+        <circle cx="51.9" cy="-21.0" r="4" fill="#1E3B33"/>
+        <text x="40" y="-30" font-size="8" fill="#1E3B33" text-anchor="middle" opacity=".75">טאבלט · 2025</text>
+        <!-- delivery: the cards arrive 2 and 3 days after today, at the very start of the window -->
+        <g fill="#1E3B33"><circle cx="-55.9" cy="-87.7" r="2.2"/><circle cx="-54.5" cy="-88.6" r="2.2"/></g>
+        <text y="-4" text-anchor="middle" font-family="Frank Ruhl Libre,serif" font-weight="700" font-size="40" fill="#1E3B33">104</text>
+        <text y="16" text-anchor="middle" font-size="10" fill="#1E3B33">ימים ליום ההולדת</text>
+      </g>
+      <text x="452" y="46" text-anchor="start" font-family="Frank Ruhl Libre,serif" font-weight="700" font-size="22" fill="#1E3B33">חנה'לה</text>
+      <text x="452" y="64" text-anchor="start" font-size="10" fill="#1E3B33" opacity=".7">יום הולדת 6 · 10 במרץ</text>
+      <g font-size="11" fill="#1E3B33">
+        <path d="M300 104H452" stroke="#1E3B33" stroke-width=".6" opacity=".4"/>
+        <text x="452" y="126" text-anchor="start" font-weight="700">משחק זיכרון · 55 ₪</text>
+        <text x="452" y="142" text-anchor="start" opacity=".7">מגיע 29.11 · 101 ימים לפני</text>
+        <path d="M300 156H452" stroke="#1E3B33" stroke-width=".6" opacity=".4"/>
+        <text x="452" y="178" text-anchor="start" font-weight="700">ספר מאויר · 70 ₪</text>
+        <text x="452" y="194" text-anchor="start" opacity=".7">מגיע 29.11</text>
+        <path d="M300 208H452" stroke="#1E3B33" stroke-width=".6" opacity=".4"/>
+        <text x="452" y="230" text-anchor="start" font-weight="700">שוקולד לילדים · 60 ₪</text>
+        <text x="452" y="246" text-anchor="start" opacity=".7">מגיע 28.11</text>
+      </g>
+    </svg>
+    <div>
+      <div class="num">02 YEAR</div>
+      <h2>מעגל השנה · הזמן הוא הנתון</h2>
+      <p class="tag">מתנה היא קודם כל תאריך. כאן רואים את השנה של הנמען במבט אחד.</p>
+      <dl>
+        <dt>רעיון</dt><dd>שנה כמעגל של 12 חודשים, וכל טבעת היא שנה. מתנות קודמות יושבות על הטבעות הפנימיות בתאריך שלהן. הקשת בצבע הדגשה נמתחת מ"היום" ועד האירוע, ואורכה הוא בדיוק מספר הימים שנשארו. נקודת ההגעה של כל הצעה מסומנת על הקשת: אם היא בתוך הקשת, היא מגיעה בזמן.</dd>
+        <dt>נתונים</dt><dd>תאריך האירוע (מחושב מתאריך הלידה), ימים שנשארו, ימי משלוח, תאריכי המתנות הקודמות.</dd>
+        <dt>וקטורים</dt><dd>טבעות שנים, שנתות חודשים, קשת זמן, נקודות הגעה, מספר גדול במרכז.</dd>
+        <dt>צבע</dt><dd><div class="sw"><i style="background:#F2EDE3"></i><i style="background:#1E3B33"></i><i style="background:#C0853A"></i></div></dd>
+        <dt>טיפוגרפיה</dt><dd>Frank Ruhl Libre למספר ולשמות, Heebo לשאר.</dd>
+        <dt>תנועה</dt><dd>הקשת נמתחת מ"היום" אל האירוע פעם אחת, כשהתאריך מתברר.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 03 SEAL -->
+  <section>
+    <svg class="mock" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="Heebo">
+      <defs><path id="ring" d="M0 0 m-38 0 a38 38 0 1 1 76 0 a38 38 0 1 1 -76 0"/></defs>
+      <rect width="480" height="300" fill="#14223D"/>
+      <text x="452" y="44" text-anchor="start" font-family="Frank Ruhl Libre,serif" font-weight="700" font-size="22" fill="#F1EADB">חנה'לה · בת 5</text>
+      <text x="452" y="62" text-anchor="start" font-size="10" letter-spacing="2" fill="#C9A85C">כל הצעה נבדקה לפני שהוצגה</text>
+      <!-- three cards, each with a seal of 5 checks -->
+      <g font-size="10" fill="#F1EADB">
+        <!-- card 1 (chosen) -->
+        <g transform="translate(372 170)">
+          <circle r="44" fill="none" stroke="#C9A85C" stroke-width="1"/>
+          <text font-size="7.5" letter-spacing="2.5" fill="#C9A85C"><textPath href="#ring">גיל · תקציב · כשרות · לא חוזר · בזמן ·</textPath></text>
+          <!-- five segments; filled = passed -->
+          <g fill="none" stroke="#A8402F" stroke-width="6">
+            <circle r="28" stroke-dasharray="32 3.2" transform="rotate(-90)"/>
+          </g>
+          <text y="5" text-anchor="middle" font-family="Frank Ruhl Libre,serif" font-weight="700" font-size="17" fill="#F1EADB">5/5</text>
+          <text y="68" text-anchor="middle" font-weight="700">משחק זיכרון</text>
+          <text y="84" text-anchor="middle" fill="#C9A85C">55 ₪</text>
+        </g>
+        <g transform="translate(240 170)">
+          <circle r="44" fill="none" stroke="#C9A85C" stroke-width="1" opacity=".6"/>
+          <circle r="28" fill="none" stroke="#C9A85C" stroke-width="6" stroke-dasharray="32 3.2" transform="rotate(-90)"/>
+          <text y="5" text-anchor="middle" font-family="Frank Ruhl Libre,serif" font-size="17">5/5</text>
+          <text y="68" text-anchor="middle" font-weight="700">ספר מאויר</text>
+          <text y="84" text-anchor="middle" fill="#C9A85C">70 ₪</text>
+        </g>
+        <g transform="translate(108 170)">
+          <circle r="44" fill="none" stroke="#C9A85C" stroke-width="1" opacity=".6"/>
+          <circle r="28" fill="none" stroke="#C9A85C" stroke-width="6" stroke-dasharray="32 3.2" transform="rotate(-90)"/>
+          <text y="5" text-anchor="middle" font-family="Frank Ruhl Libre,serif" font-size="17">5/5</text>
+          <text y="68" text-anchor="middle" font-weight="700">שוקולד לילדים</text>
+          <text y="84" text-anchor="middle" fill="#C9A85C">60 ₪</text>
+        </g>
+      </g>
+      <!-- a rejected one, shown faint: a seal with an open segment -->
+      <g transform="translate(46 64)" opacity=".55">
+        <circle r="16" fill="none" stroke="#C9A85C" stroke-width="4" stroke-dasharray="18 2.1 18 2.1 18 2.1 18 2.1 0 20" transform="rotate(-90)"/>
+        <text text-anchor="end" x="24" y="4" font-size="8.5" fill="#C9A85C">ערכת חרוזים · נפסלה: מגיל 6</text>
+      </g>
+    </svg>
+    <div>
+      <div class="num">03 SEAL</div>
+      <h2>חותם · אמון שאפשר לראות</h2>
+      <p class="tag">הבידול של הסוכן הוא שהוא לא מציע מה שאסור. החותם מראה את זה.</p>
+      <dl>
+        <dt>רעיון</dt><dd>על כל הצעה יש חותם עגול עם חמישה מקטעים, אחד לכל בדיקה של המבקר: גיל בטיחות, תקציב, כשרות ואלרגיות, לא חוזר על מתנה, מגיע בזמן. מקטע מלא הוא בדיקה שעברה. הצעה שנפסלה מופיעה חיוורת, עם המקטע הפתוח והסיבה. בשער הסגירה, כל עובדה מאושרת מקבלת חותם קטן.</dd>
+        <dt>נתונים</dt><dd>תוצאות המבקר לכל הצעה (<code>critic_issues</code>), אילוצי הנמען, אישורי העובדות בשער.</dd>
+        <dt>וקטורים</dt><dd>טבעת עם טקסט על מסלול (textPath), מקטעי חותם, קווי זהב דקים כמו בתעודה.</dd>
+        <dt>צבע</dt><dd><div class="sw"><i style="background:#14223D"></i><i style="background:#F1EADB"></i><i style="background:#C9A85C"></i><i style="background:#A8402F"></i></div></dd>
+        <dt>טיפוגרפיה</dt><dd>Frank Ruhl Libre (מכובד), Heebo.</dd>
+        <dt>תנועה</dt><dd>"הטבעה" קצרה (התכווצות של 4% וחזרה) כשמאשרים. בלי תנועה ברקע.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 04 CONSTELLATION -->
+  <section>
+    <svg class="mock" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="Heebo">
+      <rect width="480" height="300" fill="#F3F1EC"/>
+      <!-- the recipient at the center -->
+      <g transform="translate(176 150)">
+        <circle r="118" fill="none" stroke="#1D2333" stroke-width=".5" opacity=".2"/>
+        <circle r="70" fill="none" stroke="#1D2333" stroke-width=".5" opacity=".2"/>
+        <!-- grounding lines: each suggestion links only to the facts its reason relies on -->
+        <g stroke="#1D2333" stroke-width="1" opacity=".55">
+          <path d="M0 -70 L-1 -110"/>
+          <path d="M-50 50 L-94 60"/>
+        </g>
+        <path d="M0 -70 L-96 -68" stroke="#C7892F" stroke-width="2"/>
+        <!-- facts: size and ink = how recent -->
+        <circle cx="0" cy="-70" r="8" fill="#1D2333"/>
+        <text x="12" y="-74" font-size="10" fill="#1D2333" font-weight="700" text-anchor="end">בת 5</text>
+        <text x="12" y="-62" font-size="8" fill="#1D2333" opacity=".6" text-anchor="end">מחושב היום</text>
+        <circle cx="60" cy="36" r="5.5" fill="#1D2333" opacity=".6"/>
+        <text x="70" y="30" font-size="9.5" fill="#1D2333" opacity=".75" text-anchor="end">טאבלט ציור · 2025</text>
+        <circle cx="-50" cy="50" r="5.5" fill="#1D2333" opacity=".6"/>
+        <text x="-46" y="70" font-size="9" fill="#1D2333" opacity=".75" text-anchor="middle">תקציב 70</text>
+        <circle cx="20" cy="88" r="3.5" fill="none" stroke="#1D2333" stroke-dasharray="2 2" opacity=".5"/>
+        <text x="28" y="102" font-size="8.5" fill="#1D2333" opacity=".45" text-anchor="end">ציור ויצירה · 2021 · לא מאומת</text>
+        <!-- the recipient -->
+        <circle r="22" fill="#F3F1EC" stroke="#1D2333" stroke-width="1.2"/>
+        <text y="5" text-anchor="middle" font-family="Frank Ruhl Libre,serif" font-weight="700" font-size="13" fill="#1D2333">חנה'לה</text>
+        <!-- suggestions on the outer orbit -->
+        <g font-size="9.5" fill="#1D2333">
+          <rect x="-150" y="-80" width="58" height="24" rx="12" fill="#1D2333"/>
+          <text x="-121" y="-64" text-anchor="middle" fill="#F3F1EC" font-weight="700">זיכרון 55</text>
+          <rect x="-26" y="-132" width="50" height="22" rx="11" fill="none" stroke="#1D2333"/>
+          <text x="-1" y="-117" text-anchor="middle">ספר 70</text>
+          <rect x="-150" y="50" width="56" height="22" rx="11" fill="none" stroke="#1D2333"/>
+          <text x="-122" y="65" text-anchor="middle">שוקולד 60</text>
+        </g>
+      </g>
+      <text x="452" y="46" text-anchor="start" font-family="Frank Ruhl Libre,serif" font-weight="700" font-size="22" fill="#1D2333">מה ידוע על חנה'לה</text>
+      <g font-size="10.5" fill="#1D2333">
+        <text x="452" y="70" text-anchor="start" opacity=".7">כל קו הוא עובדה שהנימוק נשען עליה.</text>
+        <text x="452" y="86" text-anchor="start" opacity=".7">הצעה בלי קו היא הצעה שהומצאה.</text>
+        <path d="M340 104H452" stroke="#1D2333" stroke-width=".6" opacity=".4"/>
+        <text x="452" y="124" text-anchor="start" font-weight="700">משחק זיכרון · 55 ₪</text>
+        <text x="452" y="140" text-anchor="start" opacity=".7">נשען על: בת 5</text>
+      </g>
+    </svg>
+    <div>
+      <div class="num">04 CONSTELLATION</div>
+      <h2>קונסטלציה · מה הסוכן באמת יודע</h2>
+      <p class="tag">הנמען הוא מרכז המפה, וכל עובדה היא כוכב. רק מה שמחובר לכוכב מוצע.</p>
+      <dl>
+        <dt>רעיון</dt><dd>העובדות על הנמען מסודרות סביבו. הגודל והכהות של כל כוכב הם הטריות של העובדה: "בת 5" מחושב היום ולכן מלא, "ציור ויצירה" מ-2021 הוא מעגל מקווקו וחיוור. ההצעות במסלול החיצוני, וקו דק מחבר כל הצעה רק לעובדות שהנימוק שלה נשען עליהן. ככה המבקר נגד עובדות מומצאות הופך לתמונה.</dd>
+        <dt>נתונים</dt><dd>עובדות הפרופיל עם <code>learned_at</code>, סימון "לא מאומת", והקשר בין נימוק לעובדות.</dd>
+        <dt>וקטורים</dt><dd>מסלולים, כוכבים בשלושה מצבים (מלא, חלקי, מקווקו), קווי עיגון, גלולות הצעה.</dd>
+        <dt>צבע</dt><dd><div class="sw"><i style="background:#F3F1EC"></i><i style="background:#1D2333"></i><i style="background:#C7892F"></i></div></dd>
+        <dt>טיפוגרפיה</dt><dd>Frank Ruhl Libre לשמות, Heebo לשאר.</dd>
+        <dt>תנועה</dt><dd>כשבוחרים הצעה, הקווים שלה נמתחים אל העובדות. השאר שקט.</dd>
+        <dt>מגבלה</dt><dd>היום הנימוק לא שומר אילו עובדות הוא מצטט. כדי לצייר את הקווים צריך להוסיף שדה כזה לפלט של <code>suggest</code>.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <div class="compare">
+    <h2>השוואה</h2>
+    <table>
+      <tr><th>שפה</th><th>מה היא מבליטה</th><th>מתאים לקהל חרדי</th><th>עלות מימוש</th></tr>
+      <tr><td>01 פנקס</td><td>זיכרון והיסטוריה</td><td>גבוה: חם ומוכר</td><td>נמוכה</td></tr>
+      <tr><td>02 מעגל השנה</td><td>זמן, תאריכים ומשלוח</td><td>גבוה</td><td>בינונית</td></tr>
+      <tr><td>03 חותם</td><td>אמון: אילוצים שנבדקו</td><td>גבוה מאוד: קלאסי ומכובד</td><td>נמוכה</td></tr>
+      <tr><td>04 קונסטלציה</td><td>עובדות מבוססות מול ממציאות</td><td>בינוני: מופשט יותר</td><td>גבוהה (צריך שינוי בסוכן)</td></tr>
+    </table>
+  </div>
+
+  <div class="rec">
+    <h2>ההמלצה שלי</h2>
+    <p><b>03 חותם כשפה הראשית.</b> זו השפה היחידה שמציגה ישירות את הבידול של הסוכן מול המתחרים: לא מציע מה שאסור, ולא שומר בלי אישור. הנתונים כבר קיימים (תוצאות המבקר ושער הסגירה), אז אין צורך לשנות את הליבה. כחול כהה, שמנת וזהב בקו נראים קלאסיים ומכובדים לקהל חרדי, וצבע ההדגשה היחיד (אדום שעווה) מופיע רק על ההצעה הנבחרת ועל כפתור האישור.</p>
+    <p><b>מ-01 פנקס כדאי לקחת את מסך ההיסטוריה של נמען</b> (שורות בדיו, קו תקציב), שיגיע בשלב ב'. <b>02 מעגל השנה</b> מתאים במיוחד לתזכורות ולוח שנה, אם יתווספו.</p>
+    <p><b>מה היה חלש בארבעת הכיוונים הקודמים:</b> אותה פריסה בארבעה צבעים (אייקון בריבוע, כותרת, מחיר וצ'יפים), גרדיאנטים וזכוכית, ואמוג'י. הגרפיקה קישטה ולא אמרה כלום על הסוכן. כאן כל צורה היא נתון: אורך קשת הוא ימים, כהות דיו היא גיל של עובדה, ומקטע בחותם הוא בדיקה שעברה.</p>
+  </div>
+</main>
+</body>
+</html>

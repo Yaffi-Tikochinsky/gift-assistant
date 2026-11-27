@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>סוכן מתנות · שפות עיצוב v4</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Heebo:wght@300;400;500;700;900&family=Amatic+SC:wght@700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#F5F5F4; --fg:#111827; --muted:#57534E; --line:#E7E5E4; --card:#FFFFFF; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font-family:"Heebo",system-ui,sans-serif; line-height:1.6; font-size:16px; }
+  main { max-width:1140px; margin:0 auto; padding:48px 16px 80px; }
+  h1 { font-weight:900; font-size:2.3rem; letter-spacing:-.5px; margin:0 0 6px; }
+  .lead { color:var(--muted); max-width:76ch; margin:0 0 8px; }
+  .mood { margin:0 0 36px; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:24px; margin-bottom:28px;
+            display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:28px; align-items:start; }
+  @media (max-width:860px){ section{ grid-template-columns:1fr; } }
+  svg.mock { width:100%; height:auto; border-radius:14px; display:block; border:1px solid var(--line); }
+  .num { font-size:.8rem; color:var(--muted); letter-spacing:2px; }
+  .wild { display:inline-block; background:#111827; color:#fff; font-size:.75rem; font-weight:700; border-radius:999px; padding:2px 10px; margin-inline-start:8px; letter-spacing:0; }
+  h2 { margin:0 0 4px; font-size:1.5rem; font-weight:900; }
+  .tag { color:var(--muted); margin:0 0 14px; }
+  dl { margin:0; display:grid; grid-template-columns:auto 1fr; gap:7px 14px; font-size:.95rem; }
+  dt { font-weight:700; white-space:nowrap; }
+  dd { margin:0; }
+  .sw { display:flex; gap:6px; flex-wrap:wrap; align-items:center; }
+  .sw i { width:26px; height:26px; border-radius:6px; border:1px solid rgb(0 0 0 / .1); display:inline-block; }
+  .sw small { color:var(--muted); margin-inline-start:6px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:24px; margin-bottom:28px; }
+  table { width:100%; border-collapse:collapse; font-size:.92rem; }
+  th, td { text-align:right; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+  .rec { background:#111827; color:#F9FAFB; border-radius:20px; padding:26px; }
+  .rec h2 { color:#F472B6; }
+  .rec p { max-width:80ch; }
+</style>
+</head>
+<body>
+<main>
+  <h1>סוכן מתנות · שפות עיצוב, סבב רביעי</h1>
+  <p class="lead">אותם מבנים שעבדו בסבב הקודם, עכשיו עם צבע חי באמת: בסיס לבן ונקי, פלטות מהמאגר עם רוויה מחושבת (0.19 עד 0.25), ו"רגע צבע" אחד מלא בכל מסך. כיוון 04 הוא הג'וקר, שהתחיל מהגרלה אקראית. הנתונים של חנה'לה: בת 5, תקציב 70 ₪, יום הולדת בעוד 104 ימים, הצעות ב-55, 70 ו-60 ₪.</p>
+  <p class="mood"><b>אווירה:</b> חגיגית ונקייה, קלאסית לקהל חרדי (בלי דמויות). פרופורציות 60 / 30 / 10, ומותג חי.</p>
+
+  <!-- 01 TICKET · #139 Gift & Wishlist -->
+  <section>
+    <svg class="mock" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="Heebo">
+      <rect width="480" height="300" fill="#FFFFFF"/>
+      <text x="452" y="46" text-anchor="start" font-weight="900" font-size="26" fill="#111827">חנה'לה</text>
+      <text x="452" y="66" text-anchor="start" font-size="11" fill="#57534E">יום הולדת 6 · 10.3 · עד 70 ₪</text>
+      <text x="28" y="70" text-anchor="end" font-weight="900" font-size="54" fill="#DC2626" letter-spacing="-2">104</text>
+      <text x="28" y="86" text-anchor="end" font-size="10" fill="#57534E">ימים נשארו</text>
+      <!-- chosen ticket: the color moment, solid red with white type (4.8:1) -->
+      <g transform="translate(308 104)">
+        <rect width="144" height="168" rx="10" fill="#DC2626"/>
+        <path d="M0 116 H144" stroke="#FFFFFF" stroke-width="1" stroke-dasharray="3 4" opacity=".7"/>
+        <circle cx="0" cy="116" r="7" fill="#FFFFFF"/><circle cx="144" cy="116" r="7" fill="#FFFFFF"/>
+        <text x="132" y="26" text-anchor="start" font-size="9" fill="#FFFFFF" letter-spacing="1.5" opacity=".85">נבחר · הצעה 01</text>
+        <text x="132" y="56" text-anchor="start" font-weight="900" font-size="17" fill="#FFFFFF">משחק זיכרון</text>
+        <text x="12" y="98" text-anchor="end" font-weight="900" font-size="38" fill="#FFFFFF" letter-spacing="-1">55</text>
+        <text x="132" y="98" text-anchor="start" font-size="10" fill="#FFFFFF">מגיע 29.11</text>
+        <g fill="#FFFFFF"><circle cx="122" cy="142" r="5"/><circle cx="104" cy="142" r="5"/><circle cx="86" cy="142" r="5"/><circle cx="68" cy="142" r="5"/><circle cx="50" cy="142" r="5"/></g>
+        <text x="132" y="160" text-anchor="start" font-size="8.5" fill="#FFFFFF" opacity=".9">גיל · תקציב · כשר · חדש · בזמן</text>
+      </g>
+      <g transform="translate(166 112)">
+        <rect width="130" height="160" rx="10" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.2"/>
+        <path d="M0 110 H130" stroke="#D6D3D1" stroke-dasharray="3 4"/>
+        <circle cx="0" cy="110" r="7" fill="#FFFFFF" stroke="#E7E5E4"/><circle cx="130" cy="110" r="7" fill="#FFFFFF" stroke="#E7E5E4"/>
+        <text x="118" y="26" text-anchor="start" font-size="9" fill="#78716C" letter-spacing="1.5">הצעה 02</text>
+        <text x="118" y="54" text-anchor="start" font-weight="700" font-size="15" fill="#111827">ספר מאויר</text>
+        <text x="12" y="92" text-anchor="end" font-weight="900" font-size="32" fill="#111827">70</text>
+        <g fill="#DC2626"><circle cx="108" cy="134" r="4.5"/><circle cx="92" cy="134" r="4.5"/><circle cx="76" cy="134" r="4.5"/><circle cx="60" cy="134" r="4.5"/><circle cx="44" cy="134" r="4.5"/></g>
+      </g>
+      <g transform="translate(28 112)">
+        <rect width="126" height="160" rx="10" fill="#FFFFFF" stroke="#E7E5E4" stroke-width="1.2"/>
+        <path d="M0 110 H126" stroke="#D6D3D1" stroke-dasharray="3 4"/>
+        <circle cx="0" cy="110" r="7" fill="#FFFFFF" stroke="#E7E5E4"/><circle cx="126" cy="110" r="7" fill="#FFFFFF" stroke="#E7E5E4"/>
+        <text x="114" y="26" text-anchor="start" font-size="9" fill="#78716C" letter-spacing="1.5">הצעה 03</text>
+        <text x="114" y="54" text-anchor="start" font-weight="700" font-size="15" fill="#111827">שוקולד לילדים</text>
+        <text x="12" y="92" text-anchor="end" font-weight="900" font-size="32" fill="#111827">60</text>
+        <g fill="#DC2626"><circle cx="104" cy="134" r="4.5"/><circle cx="88" cy="134" r="4.5"/><circle cx="72" cy="134" r="4.5"/><circle cx="56" cy="134" r="4.5"/><circle cx="40" cy="134" r="4.5"/></g>
+      </g>
+      <!-- pink as a mark only: the budget rule -->
+      <path d="M28 288 H452" stroke="#EC4899" stroke-width="2"/>
+      <text x="452" y="284" text-anchor="start" font-size="8.5" fill="#BE185D">כל ההצעות בתוך 70 ₪</text>
+    </svg>
+    <div>
+      <div class="num">01 TICKET · #139 GIFT &amp; WISHLIST</div>
+      <h2>כרטיס · המבנה מהסבב הקודם, בצבע מלא</h2>
+      <p class="tag">מערכת כרטיסים (ג) + טיפוגרפיה שוויצרית (א).</p>
+      <dl>
+        <dt>רעיון</dt><dd>כל הצעה היא כרטיס כניסה, וחמשת הניקובים הם חמש הבדיקות של המבקר. רגע הצבע הוא הכרטיס הנבחר: אדום מלא עם טקסט לבן. בכרטיסים האחרים האדום מופיע רק בניקובים. 104 הימים כתובים באדום ענק.</dd>
+        <dt>השבירה</dt><dd>גריד שוויצרי קפדני, ובתוכו כרטיס אחד שצועק.</dd>
+        <dt>צבע</dt><dd><div class="sw"><i style="background:#FFFFFF"></i><i style="background:#111827"></i><i style="background:#DC2626"></i><i style="background:#EC4899"></i><small>רוויה: אדום 0.215, ורוד 0.212 · לבן על אדום 4.8:1</small></div></dd>
+        <dt>טיפוגרפיה</dt><dd>Heebo, 900 למספרים ולשמות.</dd>
+        <dt>תנועה</dt><dd>הכרטיס שנבחר "נצבע" באדום ב-200 אלפיות שנייה.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 02 BENTO · #149 Local Events -->
+  <section>
+    <svg class="mock" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="Heebo">
+      <rect width="480" height="300" fill="#FFFFFF"/>
+      <rect x="252" y="20" width="208" height="104" rx="14" fill="#FFFFFF" stroke="#E7E5E4"/>
+      <text x="440" y="56" text-anchor="start" font-weight="900" font-size="24" fill="#111827">חנה'לה</text>
+      <text x="440" y="78" text-anchor="start" font-size="11" fill="#57534E">האחיינית · בת 5</text>
+      <text x="440" y="104" text-anchor="start" font-size="10" fill="#2563EB">ציור ויצירה · מ-2021, לא מאומת</text>
+      <!-- days: a solid blue tile -->
+      <rect x="132" y="20" width="108" height="104" rx="14" fill="#2563EB"/>
+      <text x="186" y="74" text-anchor="middle" font-weight="900" font-size="38" fill="#FFFFFF">104</text>
+      <text x="186" y="94" text-anchor="middle" font-size="10" fill="#FFFFFF">ימים ליום ההולדת</text>
+      <rect x="20" y="20" width="100" height="104" rx="14" fill="#FFFFFF" stroke="#E7E5E4"/>
+      <text x="70" y="62" text-anchor="middle" font-weight="900" font-size="26" fill="#111827">70 ₪</text>
+      <path d="M36 82 H104" stroke="#111827" stroke-width="1.5"/>
+      <g><circle cx="66" cy="82" r="3.5" fill="#EA580C"/><circle cx="104" cy="82" r="3.5" fill="#111827"/><circle cx="84" cy="82" r="3.5" fill="#111827"/></g>
+      <text x="70" y="104" text-anchor="middle" font-size="9.5" fill="#57534E">55 / 60 / 70 מול התקציב</text>
+      <!-- the color moment: the chosen tile, solid orange with dark type (4.9:1) -->
+      <rect x="312" y="136" width="148" height="144" rx="14" fill="#EA580C"/>
+      <text x="444" y="166" text-anchor="start" font-size="9" letter-spacing="1.5" font-weight="700" fill="#1C1917">נבחר</text>
+      <text x="444" y="192" text-anchor="start" font-weight="900" font-size="16" fill="#1C1917">משחק זיכרון</text>
+      <text x="444" y="262" text-anchor="start" font-weight="900" font-size="32" fill="#1C1917">55</text>
+      <g fill="none" stroke="#1C1917" stroke-width="1.8" stroke-linejoin="round"><rect x="336" y="214" width="20" height="28" rx="3"/><rect x="360" y="210" width="20" height="28" rx="3" transform="rotate(8 370 224)"/></g>
+      <rect x="166" y="136" width="134" height="144" rx="14" fill="#FFFFFF" stroke="#E7E5E4"/>
+      <text x="284" y="192" text-anchor="start" font-weight="700" font-size="15" fill="#111827">ספר מאויר</text>
+      <text x="284" y="208" text-anchor="start" font-size="8.5" fill="#2563EB">נשען על מידע לא מאומת</text>
+      <text x="284" y="262" text-anchor="start" font-weight="900" font-size="28" fill="#111827">70</text>
+      <path d="M184 222 c10-6 20-6 30 2 c10-8 20-8 30-2 v24 c-10-6-20-6-30 2 c-10-8-20-8-30-2 Z" fill="none" stroke="#111827" stroke-width="1.6" stroke-linejoin="round"/>
+      <rect x="20" y="136" width="134" height="144" rx="14" fill="#FFFFFF" stroke="#E7E5E4"/>
+      <text x="138" y="192" text-anchor="start" font-weight="700" font-size="15" fill="#111827">שוקולד לילדים</text>
+      <text x="138" y="262" text-anchor="start" font-weight="900" font-size="28" fill="#111827">60</text>
+      <g fill="none" stroke="#111827" stroke-width="1.6" stroke-linejoin="round"><circle cx="60" cy="226" r="10"/><path d="M50 226 L38 218 V234 Z M70 226 L82 218 V234 Z"/></g>
+    </svg>
+    <div>
+      <div class="num">02 BENTO · #149 LOCAL EVENTS</div>
+      <h2>בנטו · לוח אחד, שני רגעי צבע</h2>
+      <p class="tag">גריד בנטו (ג) + משטחי צבע מלאים מעטים (ד).</p>
+      <dl>
+        <dt>רעיון</dt><dd>אריחים לבנים ונקיים, ושני אריחים בצבע מלא: הימים שנשארו בכחול, וההצעה שנבחרה בכתום. על קו התקציב הנקודה הכתומה היא ההצעה שנבחרה. הסימון "לא מאומת" כתוב בכחול, כדי שיתקשר לזמן.</dd>
+        <dt>השבירה</dt><dd>לוח מחוונים רגוע, שבו הצבע מסמן רק שני דברים: זמן ובחירה.</dd>
+        <dt>צבע</dt><dd><div class="sw"><i style="background:#FFFFFF"></i><i style="background:#111827"></i><i style="background:#EA580C"></i><i style="background:#2563EB"></i><small>רוויה: כתום 0.194, כחול 0.215 · כהה על כתום 4.9:1, לבן על כחול 5.2:1</small></div></dd>
+        <dt>טיפוגרפיה</dt><dd>Heebo, 900 למספרים.</dd>
+        <dt>תנועה</dt><dd>האריחים נכנסים בהשהיה של 40 אלפיות שנייה, והאריח הנבחר מתמלא בכתום.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 03 SWISS BAND · #70 Event Management -->
+  <section>
+    <svg class="mock" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="Heebo">
+      <rect width="480" height="300" fill="#FFFFFF"/>
+      <!-- the color moment: one full-bleed purple band carrying the main number -->
+      <rect width="480" height="128" fill="#7C3AED"/>
+      <text x="452" y="44" text-anchor="start" font-weight="700" font-size="12" fill="#FFFFFF" letter-spacing="1">חנה'לה · יום הולדת 6</text>
+      <text x="452" y="112" text-anchor="start" font-weight="900" font-size="78" fill="#FFFFFF" letter-spacing="-3">104</text>
+      <text x="300" y="104" text-anchor="start" font-weight="300" font-size="16" fill="#FFFFFF">ימים עד 10 במרץ</text>
+      <!-- a thin progress rule inside the band: today -> birthday -->
+      <path d="M28 70 H180" stroke="#FFFFFF" stroke-width="1" opacity=".5"/>
+      <circle cx="180" cy="70" r="4" fill="#FFFFFF"/><circle cx="28" cy="70" r="4" fill="none" stroke="#FFFFFF" stroke-width="1.5"/>
+      <text x="180" y="88" text-anchor="middle" font-size="9" fill="#FFFFFF">היום</text>
+      <text x="28" y="88" text-anchor="middle" font-size="9" fill="#FFFFFF">10.3</text>
+      <!-- typographic list -->
+      <g font-size="13" fill="#111827">
+        <text x="452" y="170" text-anchor="start" font-weight="900" font-size="28" fill="#EA580C">01</text>
+        <text x="408" y="164" text-anchor="start" font-weight="900" font-size="15">משחק זיכרון</text>
+        <text x="408" y="180" text-anchor="start" font-size="10.5" fill="#57534E">בטוח מגיל 3 · מגיע 29.11</text>
+        <text x="28" y="172" text-anchor="end" font-weight="900" font-size="22">55 ₪</text>
+        <rect x="28" y="186" width="424" height="3" fill="#EA580C"/>
+        <text x="452" y="222" text-anchor="start" font-weight="900" font-size="22" fill="#A8A29E">02</text>
+        <text x="408" y="218" text-anchor="start" font-weight="700">ספר מאויר</text>
+        <text x="28" y="222" text-anchor="end" font-weight="700" font-size="18">70 ₪</text>
+        <path d="M28 236 H452" stroke="#E7E5E4"/>
+        <text x="452" y="268" text-anchor="start" font-weight="900" font-size="22" fill="#A8A29E">03</text>
+        <text x="408" y="264" text-anchor="start" font-weight="700">שוקולד לילדים</text>
+        <text x="28" y="268" text-anchor="end" font-weight="700" font-size="18">60 ₪</text>
+      </g>
+    </svg>
+    <div>
+      <div class="num">03 SWISS BAND · #70 EVENT MANAGEMENT</div>
+      <h2>רצועה · פוסטר שוויצרי עם צבע אחד גדול</h2>
+      <p class="tag">טיפוגרפיה שוויצרית (א) + רצועת צבע אחת (ד).</p>
+      <dl>
+        <dt>רעיון</dt><dd>רצועה סגולה מלאה בראש המסך, ובה מספר ענק: 104 הימים. בתוך הרצועה קו דק מ"היום" ועד יום ההולדת. מתחת לה רשימה טיפוגרפית נקייה, וההצעה שנבחרה מסומנת במספר ובקו תחתון כתומים.</dd>
+        <dt>השבירה</dt><dd>כל הצבע מרוכז בשטח אחד גדול, וכל השאר שחור על לבן.</dd>
+        <dt>צבע</dt><dd><div class="sw"><i style="background:#7C3AED"></i><i style="background:#FFFFFF"></i><i style="background:#111827"></i><i style="background:#EA580C"></i><small>רוויה: סגול 0.247, כתום 0.194 · לבן על סגול 5.7:1. הכתום רק במספר גדול ובקו</small></div></dd>
+        <dt>טיפוגרפיה</dt><dd>Heebo בניגוד קיצוני: 900 ענק מול 300.</dd>
+        <dt>תנועה</dt><dd>המספר "סופר לאחור" ל-104 כשהמסך נפתח, פעם אחת.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- 04 WILDCARD · field guide -->
+  <section>
+    <svg class="mock" viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg" font-family="Heebo">
+      <rect width="480" height="300" fill="#FFFFFF"/>
+      <text x="452" y="40" text-anchor="start" font-family="Frank Ruhl Libre,serif" font-style="italic" font-size="11" fill="#57534E">מדריך שדה · מתנות לגיל 5</text>
+      <text x="452" y="68" text-anchor="start" font-family="Frank Ruhl Libre,serif" font-weight="700" font-size="24" fill="#111827">שלושה ממצאים לחנה'לה</text>
+      <path d="M28 80 H452" stroke="#111827" stroke-width=".8"/>
+      <!-- three specimen plates: fine line drawings, numbered like a field guide -->
+      <g fill="none" stroke="#111827" stroke-width="1.2">
+        <rect x="320" y="94" width="132" height="120" stroke="#DC2626" stroke-width="2"/>
+        <rect x="174" y="94" width="132" height="120"/>
+        <rect x="28" y="94" width="132" height="120"/>
+        <!-- memory cards -->
+        <rect x="356" y="122" width="26" height="36" rx="3"/><rect x="388" y="118" width="26" height="36" rx="3" transform="rotate(10 401 136)"/>
+        <circle cx="369" cy="140" r="5"/>
+        <!-- book -->
+        <path d="M208 124 c12-7 24-7 32 2 c8-9 20-9 32-2 v32 c-12-7-24-7-32 2 c-8-9-20-9-32-2 Z"/><path d="M240 126 v32"/>
+        <!-- candy -->
+        <circle cx="94" cy="140" r="13"/><path d="M81 140 L64 130 V150 Z M107 140 L124 130 V150 Z"/><path d="M88 134 c4-3 8-3 12 0" stroke-width=".8"/>
+      </g>
+      <g font-size="10" fill="#111827">
+        <text x="440" y="184" text-anchor="start" font-family="Frank Ruhl Libre,serif" font-style="italic" fill="#57534E">לוח 1</text>
+        <text x="440" y="200" text-anchor="start" font-weight="700" font-size="12">משחק זיכרון · 55</text>
+        <text x="294" y="184" text-anchor="start" font-family="Frank Ruhl Libre,serif" font-style="italic" fill="#57534E">לוח 2</text>
+        <text x="294" y="200" text-anchor="start" font-weight="700" font-size="12">ספר מאויר · 70</text>
+        <text x="148" y="184" text-anchor="start" font-family="Frank Ruhl Libre,serif" font-style="italic" fill="#57534E">לוח 3</text>
+        <text x="148" y="200" text-anchor="start" font-weight="700" font-size="12">שוקולד · 60</text>
+      </g>
+      <!-- data-as-ornament: a specimen scale bar, 0-100 ILS, marks at the prices and the budget -->
+      <g stroke="#111827" stroke-width="1">
+        <path d="M28 250 H452"/>
+        <path d="M28 244 V256 M452 244 V256 M240 246 V254"/>
+      </g>
+      <g font-size="8.5" fill="#57534E" text-anchor="middle"><text x="452" y="268">0 ₪</text><text x="240" y="268">50</text><text x="28" y="268">100</text></g>
+      <!-- prices at x = 452 - 4.24 * price -->
+      <g fill="#111827"><circle cx="218.8" cy="250" r="3.5"/><circle cx="197.6" cy="250" r="3.5"/><circle cx="155.2" cy="250" r="3.5"/></g>
+      <path d="M155.2 238 V262" stroke="#111827" stroke-width="1.5" stroke-dasharray="2 2"/>
+      <text x="155.2" y="234" text-anchor="middle" font-size="8.5" fill="#111827">תקציב 70</text>
+      <!-- color only on interactive elements: the chosen plate frame and the action button -->
+      <circle cx="218.8" cy="250" r="4.5" fill="#DC2626"/>
+      <rect x="28" y="274" width="96" height="20" rx="10" fill="#2563EB"/>
+      <text x="76" y="288" text-anchor="middle" font-size="10" font-weight="700" fill="#FFFFFF">סגירה ובחירה</text>
+      <text x="372" y="112" text-anchor="end" font-family="Amatic SC,cursive" font-weight="700" font-size="20" fill="#57534E" transform="rotate(-4 372 112)">מתאים לגילה!</text>
+    </svg>
+    <div>
+      <div class="num">04 FIELD GUIDE · #119 <span class="wild">ג'וקר</span></div>
+      <h2>מדריך שדה · ההצעות כממצאים</h2>
+      <p class="tag">התחיל מהגרלה: נתונים כקישוט + מגזין, בהשראת מדריך בוטני לשדה.</p>
+      <dl>
+        <dt>ההגרלה</dt><dd>גישה: נתונים כקישוט + מגזין עריכתי. השראה: מדריך שדה בוטני. אילוץ: "צבע רק על רכיבים אינטראקטיביים". תכונה מאווירה חמה. פלטה: #119 (כחול וכתום-אדום על לבן).</dd>
+        <dt>רעיון</dt><dd>כל הצעה היא "לוח" ממוספר עם ציור קו דק, כמו במדריך צמחים. סרגל קנה מידה בתחתית מראה את המחירים מול התקציב, כמו קנה המידה בלוחות של מדריך שדה. לפי האילוץ, הצבע מופיע רק על מה שאפשר ללחוץ: מסגרת הלוח שנבחר, הנקודה שלו, וכפתור הפעולה.</dd>
+        <dt>השבירה</dt><dd>מדריך מדעי ויבש, עם הערה אחת חמה בכתב יד (התכונה מהאווירה החמה).</dd>
+        <dt>כלל שנשבר</dt><dd>יש כאן שני צבעים חזקים (אדום וכחול), למרות הרצועה של צבע הדגשה אחד. הסיבה: האילוץ שהוגרל קושר את הצבע לאינטראקציה, ולשני הצבעים יש תפקידים שונים, בחירה ופעולה.</dd>
+        <dt>צבע</dt><dd><div class="sw"><i style="background:#FFFFFF"></i><i style="background:#111827"></i><i style="background:#DC2626"></i><i style="background:#2563EB"></i><small>לבן על כחול 5.2:1</small></div></dd>
+      </dl>
+    </div>
+  </section>
+
+  <div class="box">
+    <h2>השוואה</h2>
+    <table>
+      <tr><th>כיוון</th><th>פלטה (רוויה)</th><th>רגע הצבע</th><th>מבליט</th></tr>
+      <tr><td>01 כרטיס</td><td>#139 · אדום 0.215, ורוד 0.212</td><td>הכרטיס הנבחר באדום מלא</td><td>הבדיקות והבחירה</td></tr>
+      <tr><td>02 בנטו</td><td>#149 · כתום 0.194, כחול 0.215</td><td>אריח הימים ואריח הבחירה</td><td>תמונת מצב מלאה</td></tr>
+      <tr><td>03 רצועה</td><td>#70 · סגול 0.247, כתום 0.194</td><td>רצועה סגולה עם "104"</td><td>הזמן שנשאר</td></tr>
+      <tr><td>04 מדריך שדה (ג'וקר)</td><td>#119 · כחול, אדום</td><td>רק רכיבים לחיצים</td><td>השוואת מחירים, אופי ייחודי</td></tr>
+    </table>
+  </div>
+
+  <div class="rec">
+    <h2>ההמלצה שלי</h2>
+    <p><b>01 כרטיס באדום</b> כשפה הראשית: המבנה שאהבת, עם רגע צבע חזק וברור (הכרטיס הנבחר), והאדום של "מתנה" מתאים לנושא. את <b>הרצועה הסגולה של 03</b> כדאי לשקול למסך הפתיחה של שיחה (כמה ימים נשארו), כי היא החגיגית ביותר במבט ראשון.</p>
+    <p>הג'וקר (04) רחוק מהשאר, ולכן הוא שימושי בעיקר כדי לבדוק כיוון שלא הייתי מגיע אליו לבד.</p>
+  </div>
+</main>
+</body>
+</html>

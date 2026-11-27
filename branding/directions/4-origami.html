@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>כיוון 4 · אוריגמי</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Suez+One&family=Assistant:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#2A211C;--muted:#7A6D63;--sand:#EFE6DA;--paper:#FAF6F0;--terra:#C2593B;--terra-d:#9E4329;--sage:#7E8C6A;--line:rgba(42,33,28,.12)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--sand);color:var(--ink);font-family:Assistant,system-ui,sans-serif;font-size:16px;line-height:1.55}
+  .wrap{max-width:1100px;margin:0 auto;padding:38px 28px 80px}
+  header.brand{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}
+  .logo{display:flex;align-items:center;gap:12px;font-family:'Suez One',serif;font-size:26px}
+  .logo svg{width:44px;height:44px}
+  .label{font-size:13px;color:var(--muted);letter-spacing:.06em}
+  /* hero: a sheet of paper folded diagonally */
+  .hero{position:relative;background:var(--paper);padding:44px 48px;clip-path:polygon(0 0,100% 0,100% 100%,64px 100%,0 calc(100% - 64px));box-shadow:0 1px 0 var(--line)}
+  .hero::after{content:"";position:absolute;left:0;bottom:0;width:64px;height:64px;background:linear-gradient(45deg,transparent 50%,#E2D3C1 50%,#D6C3AD);box-shadow:3px -3px 8px rgba(0,0,0,.06)}
+  .hero h1{font-family:'Suez One',serif;font-weight:400;font-size:46px;margin:4px 0 8px}
+  .hero h1 em{font-style:normal;color:var(--terra)}
+  .hero p{margin:0;font-size:19px;color:#4E433B}
+  .chips{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+  .chip{display:flex;align-items:center;gap:8px;background:var(--sand);padding:8px 14px;font-size:15px;clip-path:polygon(0 0,calc(100% - 10px) 0,100% 50%,calc(100% - 10px) 100%,0 100%)}
+  .chip svg{width:18px;height:18px}
+  .chip small{color:var(--muted)}
+  h2{font-family:'Suez One',serif;font-weight:400;font-size:26px;margin:44px 0 18px;display:flex;gap:12px;align-items:center}
+  h2 svg{width:28px;height:28px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  /* card with a folded corner that opens on hover to reveal wrapping paper */
+  .card{position:relative;background:var(--paper);padding:26px 24px 20px;--fold:44px;transition:--fold .3s}
+  .card::before{content:"";position:absolute;top:0;left:0;width:var(--fold);height:var(--fold);
+    background:repeating-linear-gradient(45deg,var(--terra) 0 6px,#E58C6F 6px 12px);transition:width .3s,height .3s}
+  .card::after{content:"";position:absolute;top:0;left:0;width:var(--fold);height:var(--fold);
+    background:linear-gradient(225deg,transparent 50%,#E9DCCB 50%,#D9C6AF 100%);box-shadow:2px 2px 6px rgba(0,0,0,.08);transition:width .3s,height .3s}
+  .card:hover::before,.card:hover::after{width:70px;height:70px}
+  .card.picked{box-shadow:0 0 0 2px var(--terra)}
+  .iso{width:84px;height:70px;margin:6px 0 6px auto;display:block}
+  .card h3{font-family:'Suez One',serif;font-weight:400;font-size:21px;margin:6px 0 4px}
+  .price{font-weight:700;font-size:22px;color:var(--terra-d)}
+  .card p{font-size:16px;color:#54493F;margin:10px 0 14px}
+  .trust{display:flex;flex-wrap:wrap;gap:8px}
+  .trust span{font-size:13px;font-weight:600;color:#4E5C3B;background:#E7EBDD;padding:3px 10px;clip-path:polygon(6px 0,100% 0,calc(100% - 6px) 100%,0 100%)}
+  .feedback{margin-top:28px;display:flex;gap:10px;align-items:stretch;background:var(--paper);padding:10px}
+  .feedback input{flex:1;border:0;background:transparent;font:inherit;font-size:17px;padding:10px 12px;outline:none}
+  .btn{border:0;font:inherit;font-weight:700;cursor:pointer;padding:12px 22px}
+  .btn.ghost{background:var(--sand);color:var(--ink)}
+  .btn.primary{background:var(--terra);color:#FFF4EC;clip-path:polygon(12px 0,100% 0,100% 100%,0 100%,0 12px)}
+  .thinking{margin-top:14px;display:flex;align-items:center;gap:12px;color:var(--muted);font-size:15px}
+  .crane{width:26px;height:26px;animation:fold 1.6s ease-in-out infinite;transform-origin:center}
+  @keyframes fold{50%{transform:scaleX(-1)}}
+  .row{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+  .panel{background:var(--paper);padding:26px}
+  .panel h4{font-family:'Suez One',serif;font-weight:400;font-size:21px;margin:0 0 14px}
+  .who{display:flex;gap:12px}
+  .who div{flex:1;padding:14px;background:var(--sand);position:relative}
+  .who div.on{background:#F6DED3;box-shadow:inset 0 -3px 0 var(--terra)}
+  .who b{display:block;font-family:'Suez One',serif;font-weight:400;font-size:19px}
+  .who small{color:var(--muted)}
+  .fact{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line)}
+  .fact .box{width:20px;height:20px;background:var(--terra);clip-path:polygon(0 0,100% 0,100% 100%,30% 100%,0 70%);display:grid;place-items:center;color:#fff;font-size:13px}
+  footer{margin-top:46px;font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <!-- isometric gift icons built from three faces -->
+  <symbol id="iso-gift" viewBox="0 0 84 70"><path d="M42 8L74 22 42 36 10 22z" fill="#E58C6F"/><path d="M10 22l32 14v28L10 50z" fill="#C2593B"/><path d="M74 22L42 36v28l32-14z" fill="#9E4329"/><path d="M26 15l32 14v6M58 15L26 29v6" stroke="#FAF6F0" stroke-width="3" fill="none"/><path d="M42 36v28" stroke="#FAF6F0" stroke-width="3"/></symbol>
+  <symbol id="iso-book" viewBox="0 0 84 70"><path d="M42 14L74 26 42 38 10 26z" fill="#B8C3A4"/><path d="M10 26l32 12v18L10 44z" fill="#7E8C6A"/><path d="M74 26L42 38v18l32-12z" fill="#FAF6F0"/><path d="M48 40l22-8M48 45l22-8M48 50l22-8" stroke="#D9C6AF" stroke-width="1.5"/></symbol>
+  <symbol id="iso-candy" viewBox="0 0 84 70"><ellipse cx="42" cy="38" rx="20" ry="16" fill="#C2593B"/><ellipse cx="36" cy="32" rx="6" ry="4" fill="#E58C6F"/><path d="M22 38L6 28v20zM62 38l16-10v20z" fill="#E9B44C"/></symbol>
+  <symbol id="iso-cards" viewBox="0 0 84 70"><path d="M20 20l26-8 14 40-26 8z" fill="#7E8C6A"/><path d="M36 14l26-4 8 42-26 4z" fill="#E58C6F"/><circle cx="53" cy="32" r="5" fill="#FAF6F0"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="#C2593B" stroke-width="1.8"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-wallet" viewBox="0 0 24 24" fill="none" stroke="#C2593B" stroke-width="1.8"><path d="M4 8h16v12H4zM6 8l10-4 2 4"/><circle cx="16" cy="14" r="1.3" fill="#C2593B"/></symbol>
+  <symbol id="crane" viewBox="0 0 26 26"><path d="M2 16l9-3 2-9 2 9 9 3-11 2z" fill="#C2593B"/><path d="M13 4l2 9-4 0z" fill="#9E4329"/></symbol>
+</svg>
+<div class="wrap">
+  <header class="brand">
+    <div class="logo"><svg viewBox="0 0 84 70"><use href="#iso-gift"/></svg>סוכן מתנות</div>
+    <span class="label">כיוון 4 · אוריגמי</span>
+  </header>
+  <section class="hero">
+    <span class="label">מתייחס ל</span>
+    <h1><em>חנה'לה</em>, האחיינית</h1>
+    <p>בת 5, אוהבת ציור ויצירה. בשנה שעברה קיבלה ממך טאבלט ציור.</p>
+    <div class="chips">
+      <span class="chip"><svg><use href="#i-cal"/></svg>10 במרץ 2027 <small>· מחושב מתאריך הלידה</small></span>
+      <span class="chip"><svg><use href="#i-wallet"/></svg>עד 70 ₪ <small>· לפי מתנות קודמות</small></span>
+    </div>
+  </section>
+  <h2><svg><use href="#crane"/></svg>שלוש הצעות</h2>
+  <div class="cards">
+    <article class="card picked"><svg class="iso"><use href="#iso-cards"/></svg>
+      <h3>משחק זיכרון לילדים</h3><div class="price">55 ₪</div>
+      <p>קלפים מאוירים ובטוחים לגילה, להפעיל את הזיכרון בדרך משחקית.</p>
+      <div class="trust"><span>✓ מתאים לגיל 5</span><span>✓ בתקציב</span><span>✓ לא חוזר על מתנה</span></div>
+    </article>
+    <article class="card"><svg class="iso"><use href="#iso-book"/></svg>
+      <h3>ספר ילדים מאויר</h3><div class="price">70 ₪</div>
+      <p>סיפור לפני השינה בכריכה קשה, עם איורים מלאי צבע לחובבת ציור.</p>
+      <div class="trust"><span>✓ מתאים לגיל 5</span><span>✓ בתקציב</span></div>
+    </article>
+    <article class="card"><svg class="iso"><use href="#iso-candy"/></svg>
+      <h3>מארז שוקולד לילדים</h3><div class="price">60 ₪</div>
+      <p>שוקולדים בצורות, פינוק קטן וכשר ליום ההולדת.</p>
+      <div class="trust"><span>✓ כשר</span><span>✓ מתאים לגיל 5</span><span>✓ בתקציב</span></div>
+    </article>
+  </div>
+  <div class="feedback">
+    <input placeholder="רוצה לכוונן? למשל: משהו ליצירה, פחות מתוק">
+    <button class="btn ghost">שלח משוב</button><button class="btn primary">סיימתי, לסגירה</button>
+  </div>
+  <div class="thinking"><svg class="crane"><use href="#crane"/></svg>הסוכן מקפל הצעות חדשות...</div>
+  <div class="row">
+    <div class="panel"><h4>לאיזה דני התכוונת?</h4>
+      <div class="who"><div class="on"><b>דני</b><small>האח · טיולים וקפה</small></div><div><b>דני</b><small>חבר מהכיתה · כדורגל</small></div></div>
+    </div>
+    <div class="panel"><h4>לפני שסוגרים: מה לזכור?</h4>
+      <div class="fact"><span class="box">✓</span>תחביב: ציור ויצירה</div>
+      <div class="fact"><span class="box">✓</span>נבחר: משחק זיכרון לילדים · 55 ₪</div>
+      <div class="fact" style="border:0;color:var(--muted)">שום דבר לא נשמר בלי האישור שלך</div>
+    </div>
+  </div>
+  <footer>האלמנט האייקוני: קיפולי נייר. כותרת עם פינה מקופלת, כרטיסים שהפינה שלהם נפתחת לנייר עטיפה, אייקונים איזומטריים, ועגורן נייר שמתקפל בזמן החשיבה.</footer>
+</div>
+</body>
+</html>

@@ -1,0 +1,195 @@
+No,Product Type,Primary,Secondary,Accent,Background,Foreground,On Primary,On Accent,Notes,primary_chroma,secondary_chroma,accent_chroma,background_chroma,text_bg_contrast,on_primary_contrast,on_accent_contrast,muted_text_contrast,is_dark,aa_all
+1,SaaS (General),#2563EB,#3B82F6,#EA580C,#F8FAFC,#1E293B,#FFFFFF,#000000,Trust blue + orange CTA contrast [Accent adjusted from #F97316],0.215,0.188,0.194,0.003,13.98,5.17,5.90,7.24,no,yes
+2,Micro SaaS,#6366F1,#818CF8,#059669,#F5F3FF,#1E1B4B,#000000,#000000,Indigo primary + emerald CTA [Accent adjusted from #10B981],0.204,0.158,0.127,0.016,14.58,4.70,5.57,6.91,no,yes
+3,E-commerce,#059669,#10B981,#EA580C,#ECFDF5,#064E3B,#000000,#000000,Success green + urgency orange [Accent adjusted from #F97316],0.127,0.149,0.194,0.021,9.23,5.57,5.90,7.19,no,yes
+4,E-commerce Luxury,#1C1917,#44403C,#A16207,#FAFAF9,#0C0A09,#FFFFFF,#FFFFFF,Premium dark + gold accent [Accent adjusted from #CA8A04],0.006,0.009,0.121,0.001,18.92,17.49,4.92,7.26,no,yes
+5,B2B Service,#0F172A,#334155,#0369A1,#F8FAFC,#020617,#FFFFFF,#FFFFFF,Professional navy + blue CTA,0.040,0.039,0.119,0.003,19.28,17.85,5.93,7.24,no,yes
+6,Financial Dashboard,#0F172A,#1E293B,#22C55E,#020617,#F8FAFC,#FFFFFF,#0F172A,Dark bg + green positive indicators,0.040,0.037,0.192,0.041,19.28,17.85,7.83,7.87,yes,yes
+7,Analytics Dashboard,#1E40AF,#3B82F6,#D97706,#F8FAFC,#1E3A8A,#FFFFFF,#000000,Blue data + amber highlights [Accent adjusted from #F59E0B],0.181,0.188,0.157,0.003,9.90,8.72,6.59,7.24,no,yes
+8,Healthcare App,#0891B2,#22D3EE,#059669,#ECFEFF,#164E63,#000000,#000000,Calm cyan + health green,0.111,0.134,0.127,0.019,8.76,5.70,5.57,7.28,no,yes
+9,Educational App,#4F46E5,#818CF8,#EA580C,#EEF2FF,#1E1B4B,#FFFFFF,#000000,Playful indigo + energetic orange [Accent adjusted from #F97316],0.230,0.158,0.194,0.018,14.30,6.29,5.90,6.78,no,yes
+10,Creative Agency,#EC4899,#F472B6,#0891B2,#FDF2F8,#831843,#000000,#000000,Bold pink + cyan accent [Accent adjusted from #06B6D4],0.212,0.175,0.111,0.014,8.84,5.95,5.70,6.94,no,yes
+11,Portfolio/Personal,#18181B,#3F3F46,#2563EB,#FAFAFA,#09090B,#FFFFFF,#FFFFFF,Monochrome + blue accent,0.006,0.012,0.215,0.000,19.06,17.72,5.17,7.26,no,yes
+12,Gaming,#7C3AED,#A78BFA,#F43F5E,#0F0F23,#E2E8F0,#FFFFFF,#000000,Neon purple + rose action,0.247,0.159,0.215,0.040,15.31,5.70,5.72,7.36,yes,yes
+13,Government/Public Service,#0F172A,#334155,#0369A1,#F8FAFC,#020617,#FFFFFF,#FFFFFF,High contrast navy + blue,0.040,0.039,0.119,0.003,19.28,17.85,5.93,7.24,no,yes
+14,Fintech/Crypto,#F59E0B,#FBBF24,#8B5CF6,#0F172A,#F8FAFC,#0F172A,#000000,Gold trust + purple tech,0.165,0.164,0.219,0.040,17.06,8.31,4.96,6.96,yes,yes
+15,Social Media App,#E11D48,#FB7185,#2563EB,#FFF1F2,#881337,#FFFFFF,#FFFFFF,Vibrant rose + engagement blue,0.222,0.169,0.215,0.015,8.71,4.70,5.17,6.90,no,yes
+16,Productivity Tool,#0D9488,#14B8A6,#EA580C,#F0FDFA,#134E4A,#000000,#000000,Teal focus + action orange [Accent adjusted from #F97316],0.104,0.123,0.194,0.014,9.09,5.61,5.90,7.27,no,yes
+17,Design System/Component Library,#4F46E5,#6366F1,#EA580C,#EEF2FF,#312E81,#FFFFFF,#000000,Indigo brand + doc hierarchy [Accent adjusted from #F97316],0.230,0.204,0.194,0.018,10.22,6.29,5.90,6.78,no,yes
+18,AI/Chatbot Platform,#7C3AED,#A78BFA,#0891B2,#FAF5FF,#1E1B4B,#FFFFFF,#000000,AI purple + cyan interactions [Accent adjusted from #06B6D4],0.247,0.159,0.111,0.014,14.90,5.70,5.70,7.06,no,yes
+19,NFT/Web3 Platform,#8B5CF6,#A78BFA,#FBBF24,#0F0F23,#F8FAFC,#000000,#0F172A,Purple tech + gold value,0.219,0.159,0.164,0.040,18.03,4.96,10.69,7.36,yes,yes
+20,Creator Economy Platform,#EC4899,#F472B6,#EA580C,#FDF2F8,#831843,#000000,#000000,Creator pink + engagement orange [Accent adjusted from #F97316],0.212,0.175,0.194,0.014,8.84,5.95,5.90,6.94,no,yes
+21,Remote Work/Collaboration Tool,#6366F1,#818CF8,#059669,#F5F3FF,#312E81,#000000,#000000,Calm indigo + success green [Accent adjusted from #10B981],0.204,0.158,0.127,0.016,10.41,4.70,5.57,6.91,no,yes
+22,Mental Health App,#8B5CF6,#C4B5FD,#059669,#FAF5FF,#4C1D95,#000000,#000000,Calming lavender + wellness green [Accent adjusted from #10B981],0.219,0.101,0.127,0.014,10.21,4.96,5.57,7.06,no,yes
+23,Pet Tech App,#F97316,#FB923C,#2563EB,#FFF7ED,#9A3412,#0F172A,#FFFFFF,Playful orange + trust blue,0.187,0.159,0.215,0.016,6.88,6.37,5.17,7.14,no,yes
+24,Smart Home/IoT Dashboard,#1E293B,#334155,#22C55E,#0F172A,#F8FAFC,#FFFFFF,#0F172A,Dark tech + status green,0.037,0.039,0.192,0.040,17.06,14.63,7.83,6.96,yes,yes
+25,EV/Charging Ecosystem,#0891B2,#22D3EE,#16A34A,#ECFEFF,#164E63,#000000,#000000,Electric cyan + eco green [Accent adjusted from #22C55E],0.111,0.134,0.170,0.019,8.76,5.70,6.37,7.28,no,yes
+26,Subscription Box Service,#D946EF,#E879F9,#EA580C,#FDF4FF,#86198F,#000000,#000000,Excitement purple + urgency orange [Accent adjusted from #F97316],0.259,0.207,0.194,0.017,7.67,6.07,5.90,7.06,no,yes
+27,Podcast Platform,#1E1B4B,#312E81,#F97316,#0F0F23,#F8FAFC,#FFFFFF,#0F172A,Dark audio + warm accent,0.086,0.135,0.187,0.040,18.03,15.99,6.37,7.36,yes,yes
+28,Dating App,#E11D48,#FB7185,#EA580C,#FFF1F2,#881337,#FFFFFF,#000000,Romantic rose + warm orange [Accent adjusted from #F97316],0.222,0.169,0.194,0.015,8.71,4.70,5.90,6.90,no,yes
+29,Micro-Credentials/Badges Platform,#0369A1,#0EA5E9,#A16207,#F0F9FF,#0C4A6E,#FFFFFF,#FFFFFF,Trust blue + achievement gold [Accent adjusted from #CA8A04],0.119,0.148,0.121,0.012,8.87,5.93,4.92,7.11,no,yes
+30,Knowledge Base/Documentation,#475569,#64748B,#2563EB,#F8FAFC,#1E293B,#FFFFFF,#FFFFFF,Neutral grey + link blue,0.037,0.041,0.215,0.003,13.98,7.58,5.17,7.24,no,yes
+31,Hyperlocal Services,#059669,#10B981,#EA580C,#ECFDF5,#064E3B,#000000,#000000,Location green + action orange [Accent adjusted from #F97316],0.127,0.149,0.194,0.021,9.23,5.57,5.90,7.19,no,yes
+32,Beauty/Spa/Wellness Service,#EC4899,#F9A8D4,#8B5CF6,#FDF2F8,#831843,#000000,#000000,Soft pink + lavender luxury,0.212,0.110,0.219,0.014,8.84,5.95,4.96,6.94,no,yes
+33,Luxury/Premium Brand,#1C1917,#44403C,#A16207,#FAFAF9,#0C0A09,#FFFFFF,#FFFFFF,Premium black + gold accent [Accent adjusted from #CA8A04],0.006,0.009,0.121,0.001,18.92,17.49,4.92,7.26,no,yes
+34,Restaurant/Food Service,#DC2626,#F87171,#A16207,#FEF2F2,#450A0A,#FFFFFF,#FFFFFF,Appetizing red + warm gold [Accent adjusted from #CA8A04],0.215,0.166,0.121,0.013,14.76,4.83,4.92,6.93,no,yes
+35,Fitness/Gym App,#F97316,#FB923C,#22C55E,#1F2937,#F8FAFC,#0F172A,#0F172A,Energy orange + success green,0.187,0.159,0.192,0.030,14.03,6.37,7.83,9.89,yes,yes
+36,Real Estate/Property,#0F766E,#14B8A6,#0369A1,#F0FDFA,#134E4A,#FFFFFF,#FFFFFF,Trust teal + professional blue,0.086,0.123,0.119,0.014,9.09,5.47,5.93,7.27,no,yes
+37,Travel/Tourism Agency,#0EA5E9,#38BDF8,#EA580C,#F0F9FF,#0C4A6E,#0F172A,#000000,Sky blue + adventure orange [Accent adjusted from #F97316],0.148,0.139,0.194,0.012,8.87,6.44,5.90,7.11,no,yes
+38,Hotel/Hospitality,#1E3A8A,#3B82F6,#A16207,#F8FAFC,#1E40AF,#FFFFFF,#FFFFFF,Luxury navy + gold service [Accent adjusted from #CA8A04],0.138,0.188,0.121,0.003,8.34,10.36,4.92,7.24,no,yes
+39,Wedding/Event Planning,#DB2777,#F472B6,#A16207,#FDF2F8,#831843,#FFFFFF,#FFFFFF,Romantic pink + elegant gold [Accent adjusted from #CA8A04],0.218,0.175,0.121,0.014,8.84,4.60,4.92,6.94,no,yes
+40,Legal Services,#1E3A8A,#1E40AF,#B45309,#F8FAFC,#0F172A,#FFFFFF,#FFFFFF,Authority navy + trust gold,0.138,0.181,0.146,0.003,17.06,10.36,5.02,7.24,no,yes
+41,Insurance Platform,#0369A1,#0EA5E9,#16A34A,#F0F9FF,#0C4A6E,#FFFFFF,#000000,Security blue + protected green [Accent adjusted from #22C55E],0.119,0.148,0.170,0.012,8.87,5.93,6.37,7.11,no,yes
+42,Banking/Traditional Finance,#0F172A,#1E3A8A,#A16207,#F8FAFC,#020617,#FFFFFF,#FFFFFF,Trust navy + premium gold [Accent adjusted from #CA8A04],0.040,0.138,0.121,0.003,19.28,17.85,4.92,7.24,no,yes
+43,Online Course/E-learning,#0D9488,#2DD4BF,#EA580C,#F0FDFA,#134E4A,#000000,#000000,Progress teal + achievement orange [Accent adjusted from #F97316],0.104,0.133,0.194,0.014,9.09,5.61,5.90,7.27,no,yes
+44,Non-profit/Charity,#0891B2,#22D3EE,#EA580C,#ECFEFF,#164E63,#000000,#000000,Compassion blue + action orange [Accent adjusted from #F97316],0.111,0.134,0.194,0.019,8.76,5.70,5.90,7.28,no,yes
+45,Music Streaming,#1E1B4B,#4338CA,#22C55E,#0F0F23,#F8FAFC,#FFFFFF,#0F172A,Dark audio + play green,0.086,0.215,0.192,0.040,18.03,15.99,7.83,7.36,yes,yes
+46,Video Streaming/OTT,#0F0F23,#1E1B4B,#E11D48,#000000,#F8FAFC,#FFFFFF,#FFFFFF,Cinema dark + play red,0.040,0.086,0.222,0.000,20.07,18.87,4.70,8.19,yes,yes
+47,Job Board/Recruitment,#0369A1,#0EA5E9,#16A34A,#F0F9FF,#0C4A6E,#FFFFFF,#000000,Professional blue + success green [Accent adjusted from #22C55E],0.119,0.148,0.170,0.012,8.87,5.93,6.37,7.11,no,yes
+48,Marketplace (P2P),#7C3AED,#A78BFA,#16A34A,#FAF5FF,#4C1D95,#FFFFFF,#000000,Trust purple + transaction green [Accent adjusted from #22C55E],0.247,0.159,0.170,0.014,10.21,5.70,6.37,7.06,no,yes
+49,Logistics/Delivery,#2563EB,#3B82F6,#EA580C,#EFF6FF,#1E40AF,#FFFFFF,#000000,Tracking blue + delivery orange [Accent adjusted from #F97316],0.215,0.188,0.194,0.014,8.01,5.17,5.90,6.96,no,yes
+50,Agriculture/Farm Tech,#15803D,#22C55E,#A16207,#F0FDF4,#14532D,#FFFFFF,#FFFFFF,Earth green + harvest gold [Accent adjusted from #CA8A04],0.137,0.192,0.121,0.018,8.70,5.02,4.92,7.24,no,yes
+51,Construction/Architecture,#64748B,#94A3B8,#EA580C,#F8FAFC,#334155,#FFFFFF,#000000,Industrial grey + safety orange [Accent adjusted from #F97316],0.041,0.035,0.194,0.003,9.90,4.76,5.90,7.24,no,yes
+52,Automotive/Car Dealership,#1E293B,#334155,#DC2626,#F8FAFC,#0F172A,#FFFFFF,#FFFFFF,Premium dark + action red,0.037,0.039,0.215,0.003,17.06,14.63,4.83,7.24,no,yes
+53,Photography Studio,#18181B,#27272A,#F8FAFC,#000000,#FAFAFA,#FFFFFF,#0F172A,Pure black + white contrast,0.006,0.005,0.003,0.000,20.12,17.72,17.06,8.19,yes,yes
+54,Coworking Space,#F59E0B,#FBBF24,#2563EB,#FFFBEB,#78350F,#0F172A,#FFFFFF,Energetic amber + booking blue,0.165,0.164,0.215,0.021,8.75,8.31,5.17,7.31,no,yes
+55,Home Services (Plumber/Electrician),#1E40AF,#3B82F6,#EA580C,#EFF6FF,#1E3A8A,#FFFFFF,#000000,Professional blue + urgent orange [Accent adjusted from #F97316],0.181,0.188,0.194,0.014,9.52,8.72,5.90,6.96,no,yes
+56,Childcare/Daycare,#F472B6,#FBCFE8,#16A34A,#FDF2F8,#9D174D,#0F172A,#000000,Soft pink + safe green [Accent adjusted from #22C55E],0.175,0.059,0.170,0.014,7.22,6.74,6.37,6.94,no,yes
+57,Senior Care/Elderly,#0369A1,#38BDF8,#16A34A,#F0F9FF,#0C4A6E,#FFFFFF,#000000,Calm blue + reassuring green [Accent adjusted from #22C55E],0.119,0.139,0.170,0.012,8.87,5.93,6.37,7.11,no,yes
+58,Medical Clinic,#0891B2,#22D3EE,#16A34A,#F0FDFA,#134E4A,#000000,#000000,Medical teal + health green [Accent adjusted from #22C55E],0.111,0.134,0.170,0.014,9.09,5.70,6.37,7.27,no,yes
+59,Pharmacy/Drug Store,#15803D,#22C55E,#0369A1,#F0FDF4,#14532D,#FFFFFF,#FFFFFF,Pharmacy green + trust blue,0.137,0.192,0.119,0.018,8.70,5.02,5.93,7.24,no,yes
+60,Dental Practice,#0EA5E9,#38BDF8,#0EA5E9,#F0F9FF,#0C4A6E,#0F172A,#0F172A,Fresh blue + smile yellow [Accent adjusted from #FBBF24],0.148,0.139,0.148,0.012,8.87,6.44,6.44,7.11,no,yes
+61,Veterinary Clinic,#0D9488,#14B8A6,#EA580C,#F0FDFA,#134E4A,#000000,#000000,Caring teal + warm orange [Accent adjusted from #F97316],0.104,0.123,0.194,0.014,9.09,5.61,5.90,7.27,no,yes
+62,Florist/Plant Shop,#15803D,#22C55E,#EC4899,#F0FDF4,#14532D,#FFFFFF,#000000,Natural green + floral pink,0.137,0.192,0.212,0.018,8.70,5.02,5.95,7.24,no,yes
+63,Bakery/Cafe,#92400E,#B45309,#92400E,#FEF3C7,#78350F,#FFFFFF,#FFFFFF,Warm brown + cream white [Accent adjusted from #F8FAFC],0.125,0.146,0.125,0.058,8.15,7.09,7.09,6.81,no,yes
+64,Brewery/Winery,#7C2D12,#B91C1C,#A16207,#FEF2F2,#450A0A,#FFFFFF,#FFFFFF,Deep burgundy + craft gold [Accent adjusted from #CA8A04],0.116,0.190,0.121,0.013,14.76,9.37,4.92,6.93,no,yes
+65,Airline,#1E3A8A,#3B82F6,#EA580C,#EFF6FF,#1E40AF,#FFFFFF,#000000,Sky blue + booking orange [Accent adjusted from #F97316],0.138,0.188,0.194,0.014,8.01,10.36,5.90,6.96,no,yes
+66,News/Media Platform,#DC2626,#EF4444,#1E40AF,#FEF2F2,#450A0A,#FFFFFF,#FFFFFF,Breaking red + link blue,0.215,0.208,0.181,0.013,14.76,4.83,8.72,6.93,no,yes
+67,Magazine/Blog,#18181B,#3F3F46,#EC4899,#FAFAFA,#09090B,#FFFFFF,#000000,Editorial black + accent pink,0.006,0.012,0.212,0.000,19.06,17.72,5.95,7.26,no,yes
+68,Freelancer Platform,#6366F1,#818CF8,#16A34A,#EEF2FF,#312E81,#000000,#000000,Creative indigo + hire green [Accent adjusted from #22C55E],0.204,0.158,0.170,0.018,10.22,4.70,6.37,6.78,no,yes
+69,Marketing Agency,#EC4899,#F472B6,#0891B2,#FDF2F8,#831843,#000000,#000000,Bold pink + creative cyan [Accent adjusted from #06B6D4],0.212,0.175,0.111,0.014,8.84,5.95,5.70,6.94,no,yes
+70,Event Management,#7C3AED,#A78BFA,#EA580C,#FAF5FF,#4C1D95,#FFFFFF,#000000,Excitement purple + action orange [Accent adjusted from #F97316],0.247,0.159,0.194,0.014,10.21,5.70,5.90,7.06,no,yes
+71,Membership/Community,#7C3AED,#A78BFA,#16A34A,#FAF5FF,#4C1D95,#FFFFFF,#000000,Community purple + join green [Accent adjusted from #22C55E],0.247,0.159,0.170,0.014,10.21,5.70,6.37,7.06,no,yes
+72,Newsletter Platform,#0369A1,#0EA5E9,#EA580C,#F0F9FF,#0C4A6E,#FFFFFF,#000000,Trust blue + subscribe orange [Accent adjusted from #F97316],0.119,0.148,0.194,0.012,8.87,5.93,5.90,7.11,no,yes
+73,Digital Products/Downloads,#6366F1,#818CF8,#16A34A,#EEF2FF,#312E81,#000000,#000000,Digital indigo + buy green [Accent adjusted from #22C55E],0.204,0.158,0.170,0.018,10.22,4.70,6.37,6.78,no,yes
+74,Church/Religious Organization,#7C3AED,#A78BFA,#A16207,#FAF5FF,#4C1D95,#FFFFFF,#FFFFFF,Spiritual purple + warm gold [Accent adjusted from #CA8A04],0.247,0.159,0.121,0.014,10.21,5.70,4.92,7.06,no,yes
+75,Sports Team/Club,#DC2626,#EF4444,#DC2626,#FEF2F2,#7F1D1D,#FFFFFF,#FFFFFF,Team red + championship gold [Accent adjusted from #FBBF24],0.215,0.208,0.215,0.013,9.16,4.83,4.83,6.93,no,yes
+76,Museum/Gallery,#18181B,#27272A,#18181B,#FAFAFA,#09090B,#FFFFFF,#FFFFFF,Gallery black + white space [Accent adjusted from #F8FAFC],0.006,0.005,0.006,0.000,19.06,17.72,17.72,7.26,no,yes
+77,Theater/Cinema,#1E1B4B,#312E81,#CA8A04,#0F0F23,#F8FAFC,#FFFFFF,#0F172A,Dramatic dark + spotlight gold,0.086,0.135,0.142,0.040,18.03,15.99,6.08,7.36,yes,yes
+78,Language Learning App,#4F46E5,#818CF8,#16A34A,#EEF2FF,#312E81,#FFFFFF,#000000,Learning indigo + progress green [Accent adjusted from #22C55E],0.230,0.158,0.170,0.018,10.22,6.29,6.37,6.78,no,yes
+79,Coding Bootcamp,#0F172A,#1E293B,#22C55E,#020617,#F8FAFC,#FFFFFF,#0F172A,Terminal dark + success green,0.040,0.037,0.192,0.041,19.28,17.85,7.83,7.87,yes,yes
+80,Cybersecurity Platform,#00FF41,#0D0D0D,#FF3333,#000000,#E0E0E0,#0F172A,#000000,Matrix green + alert red,0.278,0.000,0.237,0.000,15.91,13.08,5.77,8.19,yes,yes
+81,Developer Tool / IDE,#1E293B,#334155,#22C55E,#0F172A,#F8FAFC,#FFFFFF,#0F172A,Code dark + run green,0.037,0.039,0.192,0.040,17.06,14.63,7.83,6.96,yes,yes
+82,Biotech / Life Sciences,#0EA5E9,#0284C7,#059669,#F0F9FF,#0C4A6E,#0F172A,#000000,DNA blue + life green [Accent adjusted from #10B981],0.148,0.139,0.127,0.012,8.87,6.44,5.57,7.11,no,yes
+83,Space Tech / Aerospace,#F8FAFC,#94A3B8,#3B82F6,#0B0B10,#F8FAFC,#0F172A,#000000,Star white + launch blue,0.003,0.035,0.188,0.011,18.77,17.06,5.71,7.66,yes,yes
+84,Architecture / Interior,#171717,#404040,#A16207,#FFFFFF,#171717,#FFFFFF,#FFFFFF,Minimal black + accent gold [Accent adjusted from #D4AF37],0.000,0.000,0.121,0.000,17.93,17.93,4.92,7.58,no,yes
+85,Quantum Computing Interface,#00FFFF,#7B61FF,#FF00FF,#050510,#E0E0FF,#0F172A,#000000,Quantum cyan + interference purple,0.155,0.224,0.322,0.027,15.72,14.24,6.70,7.91,yes,yes
+86,Biohacking / Longevity App,#FF4D4D,#4D94FF,#059669,#F5F5F7,#1C1C1E,#000000,#000000,Bio red/blue + vitality green [Accent adjusted from #00E676],0.215,0.174,0.127,0.003,15.63,6.42,5.57,6.96,no,yes
+87,Autonomous Drone Fleet Manager,#00FF41,#008F11,#FF3333,#0D1117,#E6EDF3,#0F172A,#000000,Terminal green + alert red,0.278,0.187,0.237,0.014,16.02,13.08,5.77,7.38,yes,yes
+88,Generative Art Platform,#18181B,#3F3F46,#EC4899,#FAFAFA,#09090B,#FFFFFF,#000000,Canvas neutral + creative pink,0.006,0.012,0.212,0.000,19.06,17.72,5.95,7.26,no,yes
+89,Spatial Computing OS / App,#FFFFFF,#E5E5E5,#FFFFFF,#888888,#000000,#0F172A,#0F172A,Glass white + system blue [Accent adjusted from #007AFF],0.000,0.000,0.000,0.000,5.92,17.85,17.85,1.63,no,no
+90,Sustainable Energy / Climate Tech,#059669,#10B981,#059669,#ECFDF5,#064E3B,#000000,#000000,Nature green + solar gold [Accent adjusted from #FBBF24],0.127,0.149,0.127,0.021,9.23,5.57,5.57,7.19,no,yes
+91,Personal Finance Tracker,#1E40AF,#3B82F6,#059669,#0F172A,#FFFFFF,#FFFFFF,#000000,Trust blue + profit green on dark,0.181,0.188,0.127,0.040,17.85,8.72,5.57,6.96,yes,yes
+92,Chat & Messaging App,#2563EB,#6366F1,#059669,#FFFFFF,#0F172A,#FFFFFF,#000000,Messenger blue + online green,0.215,0.204,0.127,0.000,17.85,5.17,5.57,7.58,no,yes
+93,Notes & Writing App,#78716C,#A8A29E,#D97706,#FFFBEB,#0F172A,#FFFFFF,#000000,Warm ink + amber accent on cream,0.012,0.009,0.157,0.021,17.22,4.80,6.59,7.31,no,yes
+94,Habit Tracker,#D97706,#F59E0B,#059669,#FFFBEB,#0F172A,#000000,#000000,Streak amber + habit green,0.157,0.165,0.127,0.021,17.22,6.59,5.57,7.31,no,yes
+95,Food Delivery / On-Demand,#EA580C,#F97316,#2563EB,#FFF7ED,#0F172A,#000000,#FFFFFF,Appetizing orange + trust blue,0.194,0.187,0.215,0.016,16.81,5.90,5.17,7.14,no,yes
+96,Ride Hailing / Transportation,#1E293B,#334155,#2563EB,#0F172A,#FFFFFF,#FFFFFF,#FFFFFF,Map dark + route blue,0.037,0.039,0.215,0.040,17.85,14.63,5.17,6.96,yes,yes
+97,Recipe & Cooking App,#9A3412,#C2410C,#059669,#FFFBEB,#0F172A,#FFFFFF,#000000,Warm terracotta + fresh green,0.143,0.174,0.127,0.021,17.22,7.31,5.57,7.31,no,yes
+98,Meditation & Mindfulness,#7C3AED,#8B5CF6,#059669,#FAF5FF,#0F172A,#FFFFFF,#000000,Calm lavender + mindful green,0.247,0.219,0.127,0.014,16.64,5.70,5.57,7.06,no,yes
+99,Weather App,#0284C7,#0EA5E9,#F59E0B,#F0F9FF,#0F172A,#000000,#0F172A,Sky blue + sun amber,0.139,0.148,0.165,0.012,16.75,5.13,8.31,7.11,no,yes
+100,Diary & Journal App,#92400E,#A16207,#6366F1,#FFFBEB,#0F172A,#FFFFFF,#000000,Warm journal brown + ink violet,0.125,0.121,0.204,0.021,17.22,7.09,4.70,7.31,no,yes
+101,CRM & Client Management,#2563EB,#3B82F6,#059669,#F8FAFC,#0F172A,#FFFFFF,#000000,Professional blue + deal green,0.215,0.188,0.127,0.003,17.06,5.17,5.57,7.24,no,yes
+102,Inventory & Stock Management,#334155,#475569,#059669,#F8FAFC,#0F172A,#FFFFFF,#000000,Industrial slate + stock green,0.039,0.037,0.127,0.003,17.06,10.35,5.57,7.24,no,yes
+103,Flashcard & Study Tool,#7C3AED,#8B5CF6,#059669,#FAF5FF,#0F172A,#FFFFFF,#000000,Study purple + correct green,0.247,0.219,0.127,0.014,16.64,5.70,5.57,7.06,no,yes
+104,Booking & Appointment App,#0284C7,#0EA5E9,#059669,#F0F9FF,#0F172A,#000000,#000000,Calendar blue + available green,0.139,0.148,0.127,0.012,16.75,5.13,5.57,7.11,no,yes
+105,Invoice & Billing Tool,#1E3A5F,#2563EB,#059669,#F8FAFC,#0F172A,#FFFFFF,#000000,Navy professional + paid green,0.074,0.215,0.127,0.003,17.06,11.50,5.57,7.24,no,yes
+106,Grocery & Shopping List,#059669,#10B981,#D97706,#ECFDF5,#0F172A,#000000,#000000,Fresh green + food amber,0.127,0.149,0.157,0.021,16.95,5.57,6.59,7.19,no,yes
+107,Timer & Pomodoro,#DC2626,#EF4444,#059669,#0F172A,#FFFFFF,#FFFFFF,#000000,Focus red on dark + break green,0.215,0.208,0.127,0.040,17.85,4.83,5.57,6.96,yes,yes
+108,Parenting & Baby Tracker,#EC4899,#F472B6,#0284C7,#FDF2F8,#0F172A,#000000,#000000,Soft pink + trust blue,0.212,0.175,0.139,0.014,16.35,5.95,5.13,6.94,no,yes
+109,Scanner & Document Manager,#1E293B,#334155,#2563EB,#F8FAFC,#0F172A,#FFFFFF,#FFFFFF,Document grey + scan blue,0.037,0.039,0.215,0.003,17.06,14.63,5.17,7.24,no,yes
+110,Calendar & Scheduling App,#2563EB,#3B82F6,#059669,#F8FAFC,#0F172A,#FFFFFF,#000000,Calendar blue + event green,0.215,0.188,0.127,0.003,17.06,5.17,5.57,7.24,no,yes
+111,Password Manager,#1E3A5F,#334155,#059669,#0F172A,#FFFFFF,#FFFFFF,#000000,Vault dark blue + secure green,0.074,0.039,0.127,0.040,17.85,11.50,5.57,6.96,yes,yes
+112,Expense Splitter / Bill Split,#059669,#10B981,#DC2626,#F8FAFC,#0F172A,#000000,#FFFFFF,Balance green + owe red,0.127,0.149,0.215,0.003,17.06,5.57,4.83,7.24,no,yes
+113,Voice Recorder & Memo,#DC2626,#EF4444,#2563EB,#FFFFFF,#0F172A,#FFFFFF,#FFFFFF,Recording red + waveform blue,0.215,0.208,0.215,0.000,17.85,4.83,5.17,7.58,no,yes
+114,Bookmark & Read-Later,#D97706,#F59E0B,#2563EB,#FFFBEB,#0F172A,#000000,#FFFFFF,Warm amber + link blue,0.157,0.165,0.215,0.021,17.22,6.59,5.17,7.31,no,yes
+115,Translator App,#2563EB,#0891B2,#EA580C,#F8FAFC,#0F172A,#FFFFFF,#000000,Global blue + teal + accent orange,0.215,0.111,0.194,0.003,17.06,5.17,5.90,7.24,no,yes
+116,Calculator & Unit Converter,#EA580C,#F97316,#2563EB,#1C1917,#FFFFFF,#000000,#FFFFFF,Operation orange on dark,0.194,0.187,0.215,0.006,17.49,5.90,5.17,6.82,yes,yes
+117,Alarm & World Clock,#D97706,#F59E0B,#6366F1,#0F172A,#FFFFFF,#000000,#000000,Time amber + night indigo on dark,0.157,0.165,0.204,0.040,17.85,6.59,4.70,6.96,yes,yes
+118,File Manager & Transfer,#2563EB,#3B82F6,#D97706,#F8FAFC,#0F172A,#FFFFFF,#000000,Folder blue + file amber,0.215,0.188,0.157,0.003,17.06,5.17,6.59,7.24,no,yes
+119,Email Client,#2563EB,#3B82F6,#DC2626,#FFFFFF,#0F172A,#FFFFFF,#FFFFFF,Inbox blue + priority red,0.215,0.188,0.215,0.000,17.85,5.17,4.83,7.58,no,yes
+120,Casual Puzzle Game,#EC4899,#8B5CF6,#F59E0B,#FDF2F8,#0F172A,#000000,#0F172A,Cheerful pink + reward gold,0.212,0.219,0.165,0.014,16.35,5.95,8.31,6.94,no,yes
+121,Trivia & Quiz Game,#2563EB,#7C3AED,#F59E0B,#EFF6FF,#0F172A,#FFFFFF,#0F172A,Quiz blue + gold leaderboard,0.215,0.247,0.165,0.014,16.40,5.17,8.31,6.96,no,yes
+122,Card & Board Game,#15803D,#166534,#D97706,#0F172A,#FFFFFF,#FFFFFF,#000000,Felt green + gold on dark,0.137,0.108,0.157,0.040,17.85,5.02,6.59,6.96,yes,yes
+123,Idle & Clicker Game,#D97706,#F59E0B,#7C3AED,#FFFBEB,#0F172A,#000000,#FFFFFF,Coin gold + prestige purple,0.157,0.165,0.247,0.021,17.22,6.59,5.70,7.31,no,yes
+124,Word & Crossword Game,#15803D,#059669,#D97706,#FFFFFF,#0F172A,#FFFFFF,#000000,Word green + letter amber,0.137,0.127,0.157,0.000,17.85,5.02,6.59,7.58,no,yes
+125,Arcade & Retro Game,#DC2626,#2563EB,#22C55E,#0F172A,#FFFFFF,#FFFFFF,#0F172A,Neon red+blue on dark + score green,0.215,0.215,0.192,0.040,17.85,4.83,7.83,6.96,yes,yes
+126,Photo Editor & Filters,#7C3AED,#6366F1,#0891B2,#0F172A,#FFFFFF,#FFFFFF,#000000,Editor violet + filter cyan on dark,0.247,0.204,0.111,0.040,17.85,5.70,5.70,6.96,yes,yes
+127,Short Video Editor,#EC4899,#DB2777,#2563EB,#0F172A,#FFFFFF,#000000,#FFFFFF,Video pink on dark + timeline blue,0.212,0.218,0.215,0.040,17.85,5.95,5.17,6.96,yes,yes
+128,Drawing & Sketching Canvas,#7C3AED,#8B5CF6,#0891B2,#1C1917,#FFFFFF,#FFFFFF,#000000,Canvas purple + tool teal on dark,0.247,0.219,0.111,0.006,17.49,5.70,5.70,6.82,yes,yes
+129,Music Creation & Beat Maker,#7C3AED,#6366F1,#22C55E,#0F172A,#FFFFFF,#FFFFFF,#0F172A,Studio purple + waveform green on dark,0.247,0.204,0.192,0.040,17.85,5.70,7.83,6.96,yes,yes
+130,Meme & Sticker Maker,#EC4899,#F59E0B,#2563EB,#FFFFFF,#0F172A,#000000,#FFFFFF,Viral pink + comedy yellow + share blue,0.212,0.165,0.215,0.000,17.85,5.95,5.17,7.58,no,yes
+131,AI Photo & Avatar Generator,#7C3AED,#6366F1,#EC4899,#FAF5FF,#0F172A,#FFFFFF,#000000,AI purple + generation pink,0.247,0.204,0.212,0.014,16.64,5.70,5.95,7.06,no,yes
+132,Link-in-Bio Page Builder,#2563EB,#7C3AED,#EC4899,#FFFFFF,#0F172A,#FFFFFF,#000000,Brand blue + creator purple,0.215,0.247,0.212,0.000,17.85,5.17,5.95,7.58,no,yes
+133,Wardrobe & Outfit Planner,#BE185D,#EC4899,#D97706,#FDF2F8,#0F172A,#FFFFFF,#000000,Fashion rose + gold accent,0.199,0.212,0.157,0.014,16.35,6.04,6.59,6.94,no,yes
+134,Plant Care Tracker,#15803D,#059669,#D97706,#F0FDF4,#0F172A,#FFFFFF,#000000,Nature green + sun yellow,0.137,0.127,0.157,0.018,17.05,5.02,6.59,7.24,no,yes
+135,Book & Reading Tracker,#78716C,#92400E,#D97706,#FFFBEB,#0F172A,#FFFFFF,#000000,Book brown + page amber,0.012,0.125,0.157,0.021,17.22,4.80,6.59,7.31,no,yes
+136,Couple & Relationship App,#BE185D,#EC4899,#DC2626,#FDF2F8,#0F172A,#FFFFFF,#FFFFFF,Romance rose + love red,0.199,0.212,0.215,0.014,16.35,6.04,4.83,6.94,no,yes
+137,Family Calendar & Chores,#2563EB,#059669,#D97706,#F8FAFC,#0F172A,#FFFFFF,#000000,Family blue + chore green,0.215,0.127,0.157,0.003,17.06,5.17,6.59,7.24,no,yes
+138,Mood Tracker,#7C3AED,#6366F1,#D97706,#FAF5FF,#0F172A,#FFFFFF,#000000,Mood purple + insight amber,0.247,0.204,0.157,0.014,16.64,5.70,6.59,7.06,no,yes
+139,Gift & Wishlist,#DC2626,#D97706,#EC4899,#FFF1F2,#0F172A,#FFFFFF,#000000,Gift red + gold + surprise pink,0.215,0.157,0.212,0.015,16.25,4.83,5.95,6.90,no,yes
+140,Running & Cycling GPS,#EA580C,#F97316,#059669,#0F172A,#FFFFFF,#000000,#000000,Energetic orange + pace green on dark,0.194,0.187,0.127,0.040,17.85,5.90,5.57,6.96,yes,yes
+141,Yoga & Stretching Guide,#6B7280,#78716C,#0891B2,#F5F5F0,#0F172A,#FFFFFF,#000000,Sage neutral + calm teal,0.023,0.012,0.111,0.007,16.32,4.83,5.70,6.93,no,yes
+142,Sleep Tracker,#4338CA,#6366F1,#7C3AED,#0F172A,#FFFFFF,#FFFFFF,#FFFFFF,Night indigo + dream violet on dark,0.215,0.204,0.247,0.040,17.85,7.90,5.70,6.96,yes,yes
+143,Calorie & Nutrition Counter,#059669,#10B981,#EA580C,#ECFDF5,#0F172A,#000000,#000000,Healthy green + macro orange,0.127,0.149,0.194,0.021,16.95,5.57,5.90,7.19,no,yes
+144,Period & Cycle Tracker,#BE185D,#EC4899,#7C3AED,#FDF2F8,#0F172A,#FFFFFF,#FFFFFF,Blush rose + fertility lavender,0.199,0.212,0.247,0.014,16.35,6.04,5.70,6.94,no,yes
+145,Medication & Pill Reminder,#0284C7,#0891B2,#DC2626,#F0F9FF,#0F172A,#000000,#FFFFFF,Medical blue + alert red,0.139,0.111,0.215,0.012,16.75,5.13,4.83,7.11,no,yes
+146,Water & Hydration Reminder,#0284C7,#06B6D4,#0891B2,#F0F9FF,#0F172A,#000000,#000000,Refreshing blue + water cyan,0.139,0.126,0.111,0.012,16.75,5.13,5.70,7.11,no,yes
+147,Fasting & Intermittent Timer,#6366F1,#4338CA,#059669,#0F172A,#FFFFFF,#000000,#000000,Fasting indigo on dark + eating green,0.204,0.215,0.127,0.040,17.85,4.70,5.57,6.96,yes,yes
+148,Anonymous Community / Confession,#475569,#334155,#0891B2,#0F172A,#FFFFFF,#FFFFFF,#000000,Protective grey + subtle teal on dark,0.037,0.039,0.111,0.040,17.85,7.58,5.70,6.96,yes,yes
+149,Local Events & Discovery,#EA580C,#F97316,#2563EB,#FFF7ED,#0F172A,#000000,#FFFFFF,Event orange + map blue,0.194,0.187,0.215,0.016,16.81,5.90,5.17,7.14,no,yes
+150,Study Together / Virtual Coworking,#2563EB,#3B82F6,#059669,#F8FAFC,#0F172A,#FFFFFF,#000000,Focus blue + session green,0.215,0.188,0.127,0.003,17.06,5.17,5.57,7.24,no,yes
+151,Coding Challenge & Practice,#22C55E,#059669,#D97706,#0F172A,#FFFFFF,#0F172A,#000000,Code green + difficulty amber on dark,0.192,0.127,0.157,0.040,17.85,7.83,6.59,6.96,yes,yes
+152,Kids Learning (ABC & Math),#2563EB,#F59E0B,#EC4899,#EFF6FF,#0F172A,#FFFFFF,#000000,Learning blue + play yellow + fun pink,0.215,0.165,0.212,0.014,16.40,5.17,5.95,6.96,no,yes
+153,Music Instrument Learning,#DC2626,#9A3412,#D97706,#FFFBEB,#0F172A,#FFFFFF,#000000,Musical red + warm amber,0.215,0.143,0.157,0.021,17.22,4.83,6.59,7.31,no,yes
+154,Parking Finder,#2563EB,#059669,#DC2626,#F0F9FF,#0F172A,#FFFFFF,#FFFFFF,Available blue/green + occupied red,0.215,0.127,0.215,0.012,16.75,5.17,4.83,7.11,no,yes
+155,Public Transit Guide,#2563EB,#0891B2,#EA580C,#F8FAFC,#0F172A,#FFFFFF,#000000,Transit blue + line colors,0.215,0.111,0.194,0.003,17.06,5.17,5.90,7.24,no,yes
+156,Road Trip Planner,#EA580C,#0891B2,#D97706,#FFF7ED,#0F172A,#000000,#000000,Adventure orange + map teal,0.194,0.111,0.157,0.016,16.81,5.90,6.59,7.14,no,yes
+157,VPN & Privacy Tool,#1E3A5F,#334155,#22C55E,#0F172A,#FFFFFF,#FFFFFF,#0F172A,Shield dark + connected green,0.074,0.039,0.192,0.040,17.85,11.50,7.83,6.96,yes,yes
+158,Emergency SOS & Safety,#DC2626,#EF4444,#2563EB,#FFF1F2,#0F172A,#FFFFFF,#FFFFFF,Alert red + safety blue,0.215,0.208,0.215,0.015,16.25,4.83,5.17,6.90,no,yes
+159,Wallpaper & Theme App,#7C3AED,#EC4899,#2563EB,#FAF5FF,#0F172A,#FFFFFF,#FFFFFF,Aesthetic purple + trending pink,0.247,0.212,0.215,0.014,16.64,5.70,5.17,7.06,no,yes
+160,White Noise & Ambient Sound,#475569,#334155,#4338CA,#0F172A,#FFFFFF,#FFFFFF,#FFFFFF,Ambient grey + deep indigo on dark,0.037,0.039,0.215,0.040,17.85,7.58,7.90,6.96,yes,yes
+161,Home Decoration & Interior Design,#78716C,#A8A29E,#D97706,#FAF5F2,#0F172A,#FFFFFF,#000000,Interior warm grey + gold accent,0.012,0.009,0.157,0.007,16.50,4.80,6.59,7.00,no,yes
+162,Academic Journal / Scholarly Publishing,#1E3A5F,#334155,#B45309,#F8FAFC,#0F172A,#FFFFFF,#FFFFFF,Scholarly navy + citation gold + serif accent,0.074,0.039,0.146,0.003,17.06,11.50,5.02,7.24,no,yes
+163,API Developer Portal,#0F172A,#1E293B,#22C55E,#020617,#F8FAFC,#FFFFFF,#0F172A,Code dark + endpoint green + syntax colors,0.040,0.037,0.192,0.041,19.28,17.85,7.83,7.87,yes,yes
+164,Forum / Discussion Board,#475569,#64748B,#2563EB,#F8FAFC,#1E293B,#FFFFFF,#FFFFFF,Neutral grey + topic accent + unread indicator,0.037,0.041,0.215,0.003,13.98,7.58,5.17,7.24,no,yes
+165,Directory / Listing Site,#059669,#10B981,#D97706,#ECFDF5,#064E3B,#000000,#000000,Category green + verified badge + map accent,0.127,0.149,0.157,0.021,9.23,5.57,6.59,7.19,no,yes
+166,Status Page / Incident Management,#16A34A,#22C55E,#DC2626,#F0FDF4,#14532D,#000000,#FFFFFF,Operational green + incident red + maintenance amber,0.170,0.192,0.215,0.018,8.70,6.37,4.83,7.24,no,yes
+167,Wiki / Encyclopedia,#1E3A8A,#3B82F6,#7C3AED,#F8FAFC,#1E40AF,#FFFFFF,#FFFFFF,Knowledge blue + link purple + clean white,0.138,0.188,0.247,0.003,8.34,10.36,5.70,7.24,no,yes
+168,Auction Platform,#0F172A,#1E293B,#16A34A,#020617,#F8FAFC,#FFFFFF,#0F172A,Dark luxury + bid green + outbid red + urgency,0.040,0.037,0.170,0.041,19.28,17.85,5.42,7.87,yes,yes
+169,Changelog / Release Notes,#475569,#64748B,#059669,#F8FAFC,#1E293B,#FFFFFF,#000000,Feature green + fix blue + breaking red badges,0.037,0.041,0.127,0.003,13.98,7.58,5.57,7.24,no,yes
+170,Citizen Science Platform,#15803D,#22C55E,#D97706,#F0FDF4,#14532D,#FFFFFF,#000000,Discovery green + volunteer badge + data neutral,0.137,0.192,0.157,0.018,8.70,5.02,6.59,7.24,no,yes
+171,Classifieds / Buy-Sell,#2563EB,#3B82F6,#16A34A,#EFF6FF,#1E40AF,#FFFFFF,#000000,Listing blue + price green + seller badge,0.215,0.188,0.170,0.014,8.01,5.17,6.37,6.96,no,yes
+172,Conference / Symposium Landing Page,#1E3A5F,#2563EB,#A16207,#F8FAFC,#0F172A,#FFFFFF,#FFFFFF,Academic navy + gold keynote + track chips,0.074,0.215,0.121,0.003,17.06,11.50,4.92,7.24,no,yes
+173,Crowdfunding Platform,#D97706,#F59E0B,#16A34A,#FFFBEB,#0F172A,#000000,#000000,Funding progress amber + goal green + urgency,0.157,0.165,0.170,0.021,17.22,6.59,6.37,7.31,no,yes
+174,Digital Signage / Kiosk,#0F172A,#1E293B,#EF4444,#020617,#F8FAFC,#FFFFFF,#000000,High contrast dark + brand accent + large touch targets,0.040,0.037,0.208,0.041,19.28,17.85,5.58,7.87,yes,yes
+175,E-signature / Document Workflow,#1E3A5F,#2563EB,#16A34A,#F8FAFC,#0F172A,#FFFFFF,#000000,Trust navy + signature green + audit trail,0.074,0.215,0.170,0.003,17.06,11.50,6.37,7.24,no,yes
+176,Feature Flag / Config Management,#0F172A,#1E293B,#16A34A,#020617,#F8FAFC,#FFFFFF,#0F172A,Enabled green + disabled grey + experimental amber,0.040,0.037,0.170,0.041,19.28,17.85,5.42,7.87,yes,yes
+177,Government Portal / Civic Services,#1E40AF,#3B82F6,#16A34A,#EFF6FF,#1E3A8A,#FFFFFF,#000000,Professional blue + service green + accessibility,0.181,0.188,0.170,0.014,9.52,8.72,6.37,6.96,no,yes
+178,Grant / Funding Portal,#1E3A5F,#2563EB,#16A34A,#F8FAFC,#0F172A,#FFFFFF,#000000,Institution navy + funding green + deadline urgency,0.074,0.215,0.170,0.003,17.06,11.50,6.37,7.24,no,yes
+179,LMS (Learning Management System),#0D9488,#2DD4BF,#D97706,#F0FDFA,#134E4A,#000000,#000000,Education teal + course amber + grade green,0.104,0.133,0.157,0.014,9.09,5.61,6.59,7.27,no,yes
+180,No-code / Low-code Builder,#7C3AED,#A78BFA,#EC4899,#FAF5FF,#4C1D95,#FFFFFF,#000000,Builder purple + component pink + canvas neutral,0.247,0.159,0.212,0.014,10.21,5.70,5.95,7.06,no,yes
+181,Open Source Project Landing,#0F172A,#1E293B,#A16207,#020617,#F8FAFC,#FFFFFF,#FFFFFF,Dark code + star gold + fork silver + sponsor purple,0.040,0.037,0.121,0.041,19.28,17.85,4.92,7.87,yes,yes
+182,Patient Portal / Health Records,#0284C7,#0891B2,#16A34A,#F0F9FF,#0C4A6E,#000000,#000000,Clinical blue + health green + alert red,0.139,0.111,0.170,0.012,8.87,5.13,6.37,7.11,no,yes
+183,Patent / IP Database,#475569,#64748B,#A16207,#F8FAFC,#1E293B,#FFFFFF,#FFFFFF,Formal neutral + patent type chips + status badges,0.037,0.041,0.121,0.003,13.98,7.58,4.92,7.24,no,yes
+184,Q&A Community Platform,#2563EB,#0891B2,#D97706,#F8FAFC,#0F172A,#FFFFFF,#000000,Knowledge blue + accepted green + reputation gold,0.215,0.111,0.157,0.003,17.06,5.17,6.59,7.24,no,yes
+185,Research Lab / University Department,#1E3A5F,#2563EB,#A16207,#F8FAFC,#0F172A,#FFFFFF,#FFFFFF,Institutional navy + research accent + serif headings,0.074,0.215,0.121,0.003,17.06,11.50,4.92,7.24,no,yes
+186,Resume / CV Builder,#1E3A5F,#2563EB,#16A34A,#F8FAFC,#0F172A,#FFFFFF,#000000,Professional navy + section accent + success green,0.074,0.215,0.170,0.003,17.06,11.50,6.37,7.24,no,yes
+187,Review Platform,#F59E0B,#FBBF24,#16A34A,#FFFBEB,#0F172A,#0F172A,#000000,Star gold + positive green + negative red,0.165,0.164,0.170,0.021,17.22,8.31,6.37,7.31,no,yes
+188,RPA / Automation Dashboard,#0F172A,#1E293B,#16A34A,#020617,#F8FAFC,#FFFFFF,#0F172A,Dark terminal + running green + failed red + queued amber,0.040,0.037,0.170,0.041,19.28,17.85,5.42,7.87,yes,yes
+189,Survey / Form Builder,#0D9488,#2DD4BF,#D97706,#F0FDFA,#134E4A,#000000,#000000,Question teal + progress green + submit blue,0.104,0.133,0.157,0.014,9.09,5.61,6.59,7.27,no,yes
+190,Telemedicine Platform,#0891B2,#22D3EE,#16A34A,#F0FDFA,#134E4A,#000000,#000000,Medical teal + video green + waiting amber,0.111,0.134,0.170,0.014,9.09,5.70,6.37,7.27,no,yes
+191,Testimonial & Social Proof Widget,#7C3AED,#A78BFA,#F59E0B,#FAF5FF,#4C1D95,#FFFFFF,#0F172A,Trust purple + quote gold + verified blue,0.247,0.159,0.165,0.014,10.21,5.70,8.31,7.06,no,yes
+192,Ticketing / Box Office,#0F172A,#1E293B,#16A34A,#020617,#F8FAFC,#FFFFFF,#0F172A,Event theme colors + available green + sold-out red,0.040,0.037,0.170,0.041,19.28,17.85,5.42,7.87,yes,yes
+193,GIS / Web Map Dashboard,#0F766E,#334155,#EA580C,#F8FAFC,#0F172A,#FFFFFF,#000000,Teal chrome + orange selection accent; data layers use colorblind-safe ramps and keep these UI hues out of them,0.086,0.039,0.194,0.003,17.06,5.47,5.90,7.24,no,yes
+194,Earth Observation / Satellite Imagery Viewer,#38BDF8,#94A3B8,#FBBF24,#111318,#E5E7EB,#0F172A,#000000,Neutral dark-grey chrome (not pure black) so imagery colors read true + amber AOI and selection accent,0.139,0.035,0.164,0.011,15.01,8.33,12.58,7.25,yes,yes
